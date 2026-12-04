@@ -152,7 +152,7 @@ export default defineCreator({
         marca: 'Sandália',
         formato: 'Lifestyle',
         nicho: 'Moda',
-        duracao: '0:38',
+        duracao: '0:33',
       },
     ],
   },
