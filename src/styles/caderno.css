@@ -625,3 +625,85 @@ html.tema-caderno #perguntas-frequentes h2::after {
   font-size: 1.15em;
   line-height: 0;
 }
+
+/* ════ Página de links da bio (/links/) no mesmo estilo caderno ════ */
+html.tema-caderno .links-page { background: var(--papel-escuro); }
+@media (min-width: 600px) {
+  html.tema-caderno .links-page { border-radius: 0; box-shadow: var(--sombra-papel); }
+}
+html.tema-caderno .links-page .disponivel { font-family: var(--f-fina); font-weight: 400; font-size: 0.74rem; letter-spacing: 0.2em; }
+html.tema-caderno .links-page .cargo { font-family: var(--f-fina); font-weight: 400; letter-spacing: 0.3em; }
+html.tema-caderno .links-page .capa h1 {
+  font-family: var(--fonte-bodoni), serif;
+  font-style: italic;
+  font-weight: 500;
+  font-size: clamp(2.6rem, 12vw, 3.4rem);
+  letter-spacing: -0.045em;
+}
+/* Botões retos, como as etiquetas do portfólio. */
+html.tema-caderno .links-page .botao-link {
+  min-height: 3.3rem;
+  border-radius: 0;
+  font-family: var(--f-fina);
+  font-weight: 500;
+  font-size: 0.82rem;
+  letter-spacing: 0.16em;
+  box-shadow: 4px 4px 0 var(--nude);
+}
+html.tema-caderno .links-page .botao-link:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--nude); }
+html.tema-caderno .links-page .botao-link.destaque {
+  border-color: transparent;
+  background: rgb(214 194 178 / 0.6);
+  color: var(--cafe);
+  box-shadow: none;
+}
+html.tema-caderno .links-page .botao-link.destaque:hover { box-shadow: 4px 4px 0 rgb(75 53 43 / 0.15); }
+html.tema-caderno .links-page .nome-espacado {
+  font-family: var(--fonte-bodoni), serif;
+  font-style: italic;
+  font-size: 1.6rem;
+  letter-spacing: -0.03em;
+}
+html.tema-caderno .links-page .frase { font-weight: 300; }
+/* Fotos em polaroid. */
+html.tema-caderno .links-page .galeria { gap: 0.6rem; }
+html.tema-caderno .links-page .galeria img {
+  padding: 0.25rem 0.25rem 0.8rem;
+  border-radius: 0;
+  background: #FFFFFF;
+  box-shadow: var(--sombra-papel);
+}
+/* Cupom: bilhete branco preso com fita. */
+html.tema-caderno .links-page .rotulo { font-family: var(--f-fina); font-weight: 500; }
+html.tema-caderno .links-page .cupons h2 {
+  font-family: var(--fonte-bodoni), serif;
+  font-style: italic;
+  font-weight: 500;
+  font-size: 2.4rem;
+  letter-spacing: -0.045em;
+}
+html.tema-caderno .links-page .cupons ul { gap: 1.6rem; margin-top: 1.5rem; }
+html.tema-caderno .links-page .cupom {
+  padding: 1.5rem 1.1rem 1rem;
+  border: 0;
+  border-radius: 0;
+  background: var(--papel-claro);
+  box-shadow: var(--sombra-papel);
+}
+html.tema-caderno .links-page .cupom::before {
+  content: '';
+  position: absolute;
+  top: -0.7rem;
+  left: 50%;
+  width: 4.2rem;
+  height: 1.35rem;
+  background: rgb(214 194 178 / 0.65);
+  transform: translateX(-50%);
+}
+html.tema-caderno .links-page .marca { font-family: var(--fonte-bodoni), serif; font-style: italic; font-weight: 500; font-size: 1.3rem; letter-spacing: -0.02em; }
+html.tema-caderno .links-page .detalhe { font-weight: 300; }
+html.tema-caderno .links-page .codigo-linha { border-radius: 0; background: var(--papel-escuro); }
+html.tema-caderno .links-page .codigo-linha code { font-family: var(--f-fina); font-weight: 500; letter-spacing: 0.16em; }
+html.tema-caderno .links-page .copiar { border-radius: 0; background: rgb(214 194 178 / 0.6); font-family: var(--f-fina); font-weight: 500; letter-spacing: 0.08em; }
+html.tema-caderno .links-page .loja { border-radius: 0; font-family: var(--f-fina); font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; font-size: 0.8rem; }
+html.tema-caderno .links-page .assinatura-final { font-family: var(--f-fina); letter-spacing: 0.14em; }
