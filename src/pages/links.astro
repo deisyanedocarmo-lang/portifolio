@@ -21,7 +21,7 @@ type Botao = { texto: string; sub: string; href: string; icone: 'video' | 'conve
 const botoes = [
   c.campanha?.mostrar && { texto: `Quero conteúdos de ${c.campanha.nome}`, sub: c.campanha.chamada || 'Pacotes especiais da campanha', href: caminho('edicao-especial/'), icone: 'estrela' },
   { texto: 'Portfólio UGC', sub: 'Meus vídeos, fotos e pacotes', href: caminho(''), icone: 'video' },
-  { texto: `Quero criar com a ${primeiroNome}`, sub: 'Me chama no WhatsApp', href: linkDeContato('whatsapp', `Oi, ${primeiroNome}! Vim pelo seu link da bio e quero conversar sobre um conteúdo.`), icone: 'conversa', externo: true },
+  { texto: 'Vamos criar juntos', sub: 'Me chama no WhatsApp', href: linkDeContato('whatsapp', `Oi, ${primeiroNome}! Vim pelo seu link da bio e quero conversar sobre um conteúdo.`), icone: 'conversa', externo: true },
   cupons.length > 0 && { texto: 'Meus cupons', sub: 'Descontos nas marcas que eu indico', href: '#cupons', icone: 'cupom' },
 ].filter((b): b is Botao => !!b && !!b.href);
 
@@ -294,6 +294,8 @@ const fotos = (c.fotografias?.mostrar ? c.fotografias.lista : []).slice(0, 6).ma
     letter-spacing: 0.2em;
     text-transform: uppercase;
   }
+  /* Título alinhado com o texto de dentro do cupom. */
+  .cupons > .rotulo, .cupons > h2 { padding-inline: 1.1rem; }
   .cupons h2 { margin-top: 0.45rem; color: var(--marrom-profundo); font-size: 2rem; }
   .cupons ul { display: grid; gap: 0.8rem; margin-top: 0.9rem; padding: 0; list-style: none; }
   .cupom {

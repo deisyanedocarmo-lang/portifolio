@@ -166,6 +166,7 @@ export const traducoes: Record<string, string> = {
   'Ver na loja': 'Visit store',
   'Meus vídeos, fotos e pacotes': 'My videos, photos and packages',
   'Me chama no WhatsApp': 'Message me on WhatsApp',
+  'Vamos criar juntos': "Let's create together",
   'Descontos nas marcas que eu indico': 'Discounts at brands I recommend',
   'Pacotes especiais da campanha': 'Special campaign packages',
 
