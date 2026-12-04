@@ -42,16 +42,17 @@ export default defineCreator({
 
   // Visual do site. Para comparar, a faixa de demonstração no topo do site tem links para os 4.
   // Opções:
+  //   'caderno' → papel areia e marrom café, ar de caderno/revista com polaroids
   //   'revista' → creme e preto, ar de revista impressa
   //   'noite'   → quase preto com rosa-blush, ar de revista de moda
   //   'rosa'    → tons de rosa com ameixa
   //   'terra'   → linho, marrom e verde-oliva, ar natural
-  tema: 'revista',
+  tema: 'caderno',
 
   // Opcional: troca as cores do tema. Use o formato '#RRGGBB'.
   // O build confere se o texto continua fácil de ler (contraste) e avisa se não estiver.
   // Ex.: cores: { destaque: '#8A2BE2' },
-  cores: { fundo: '#FFFFFF', texto: '#302C29', destaque: '#8B7566' },
+  cores: {},
 
   // ── TOPO ───────────────────────────────────────────────────────────────────
   topo: {

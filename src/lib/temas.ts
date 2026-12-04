@@ -12,6 +12,8 @@ export const FONTES = {
   inter: { nome: 'Inter', pesos: [400, 600], italico: false, generica: 'sans-serif' },
   figtree: { nome: 'Figtree', pesos: [400, 600], italico: false, generica: 'sans-serif' },
   dmSans: { nome: 'DM Sans', pesos: [400, 600], italico: false, generica: 'sans-serif' },
+  jost: { nome: 'Jost', pesos: [300, 400, 500], italico: false, generica: 'sans-serif' },
+  assinatura: { nome: 'Mrs Saint Delafield', pesos: [400], italico: false, generica: 'cursive' },
 } as const;
 
 export type ChaveFonte = keyof typeof FONTES;
@@ -21,6 +23,12 @@ export type ChaveFonte = keyof typeof FONTES;
 // letra: largura média de uma letra do título (em "em"), usada para o nome nunca sair da tela.
 // topoNaCampanha: com a campanha ligada, o cabeçalho e o topo também podem ganhar a cor da campanha.
 export const TEMAS = {
+  // Caderno de creator: branco e off-white, marrom suave e serifa de revista, com polaroids, fitas,
+  // caixas com etiqueta e assinatura cursiva. Os detalhes ficam em src/styles/caderno.css.
+  caderno: {
+    fundo: '#FFFFFF', texto: '#302C29', destaque: '#8B7566', titulo: 'bodoni', corpo: 'jost',
+    peso: 500, caixa: 'none', espacamento: '-0.035em', raio: '2px', escala: 1.05, letra: 0.56, topoNaCampanha: false,
+  },
   // Branco, carvão e marrom suave: uma base luminosa e editorial para destacar os conteúdos.
   revista: {
     fundo: '#FFFFFF', texto: '#302C29', destaque: '#8B7566', titulo: 'fraunces', corpo: 'instrumentSans',

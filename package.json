@@ -21,6 +21,8 @@
     "@fontsource/fraunces": "^5.3.0",
     "@fontsource/instrument-sans": "^5.3.0",
     "@fontsource/inter": "^5.3.0",
+    "@fontsource/jost": "^5.3.0",
+    "@fontsource/mrs-saint-delafield": "^5.3.0",
     "@fontsource/young-serif": "^5.3.0",
     "astro": "^7.4.1",
     "satori": "^0.63.2",

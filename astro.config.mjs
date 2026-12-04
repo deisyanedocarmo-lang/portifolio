@@ -117,6 +117,7 @@ const previewShareApi = () => ({
 });
 
 export default defineConfig({
+  server: { allowedHosts: ['.trycloudflare.com'] },
   // Pasta do site no endereço. Na Cloudflare fica '/'. Na prévia do GitHub Pages, '/portifolio/'.
   base: process.env.SITE_BASE || '/',
   // Versão em inglês (/en/), montada no fim do build a partir das traduções de src/data/ingles.ts.
@@ -127,7 +128,9 @@ export default defineConfig({
     },
   ],
   vite: {
-    server: { allowedHosts: ['virginia-explanation-ought-attempt.trycloudflare.com'] },
+    // Libera os links temporários de prévia no celular (trycloudflare.com).
+    server: { allowedHosts: ['.trycloudflare.com'] },
+    preview: { allowedHosts: ['.trycloudflare.com'] },
     plugins: [previewShareApi()],
     optimizeDeps: { include: ['@ffmpeg/ffmpeg'] },
   },

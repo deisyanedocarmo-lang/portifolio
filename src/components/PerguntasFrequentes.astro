@@ -9,7 +9,7 @@ const faq = c.perguntasFrequentes!;
   <Cabecalho titulo={faq.titulo} id="perguntas-titulo" />
   <div class="lista">
     {faq.lista.map(({ pergunta, resposta }) => (
-      <details class="item">
+      <details class="item" open={c.tema === 'caderno'}>
         <summary>{pergunta}<span aria-hidden="true">+</span></summary>
         <p>{resposta}</p>
       </details>

@@ -4,6 +4,7 @@ import { Font } from 'astro:assets';
 import { c, caminho, visual as visualPadrao, endereco, tituloDaPagina, descricaoDaPagina, linkDeContato, nichosDosVideos, type Visual } from '../lib/site';
 import { TEMAS } from '../lib/temas';
 import Metricas from '../components/Metricas.astro';
+import '../styles/caderno.css';
 
 interface Props {
   /** Tema da página. Padrão: o escolhido em src/data/creator.ts. */
@@ -79,11 +80,11 @@ const pessoa = {
   ...(perfis.length > 0 && { sameAs: perfis }),
   ...(nichosDosVideos.length > 0 && { knowsAbout: nichosDosVideos }),
 };
-const nomesDosTemas: Record<string, string> = { revista: 'Revista', noite: 'Noite', rosa: 'Rosa', terra: 'Terra' };
+const nomesDosTemas: Record<string, string> = { caderno: 'Caderno', revista: 'Revista', noite: 'Noite', rosa: 'Rosa', terra: 'Terra' };
 ---
 
 <!doctype html>
-<html lang="pt-BR" style={estilo} class:list={[{ 'topo-na-campanha': topoNaCampanha }]}>
+<html lang="pt-BR" style={estilo} class:list={[`tema-${visual.nome}`, { 'topo-na-campanha': topoNaCampanha }]}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -120,6 +121,7 @@ const nomesDosTemas: Record<string, string> = { revista: 'Revista', noite: 'Noit
     <Font cssVariable={fontes.corpo.variavel as any} preload={[{ weight: 400, style: 'normal' }]} />
     <Font cssVariable="--fonte-bodoni" preload={[{ weight: 500, style: 'normal' }]} />
     <Font cssVariable="--fonte-dmSerif" preload={[{ weight: 400, style: 'normal' }]} />
+    {visual.nome === 'caderno' && <Font cssVariable="--fonte-assinatura" preload={[{ weight: 400, style: 'normal' }]} />}
   </head>
   <body>
     <a class="pular" href="#conteudo">Pular para o conteúdo</a>

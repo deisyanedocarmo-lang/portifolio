@@ -170,7 +170,15 @@ const { titulo, numeros, prints } = c.resultados!;
     const refresh = () => {
       const all = cards();
       if (activeIndex >= all.length) activeIndex = Math.max(0, all.length - 1);
+      // Tema caderno: os prints ficam todos juntos, num mural, sem carrossel.
+      const mural = document.documentElement.classList.contains('tema-caderno');
       all.forEach((card, index) => {
+        if (mural) {
+          card.dataset.position = 'mural';
+          card.removeAttribute('aria-hidden');
+          card.inert = false;
+          return;
+        }
         const length = all.length;
         let relative = length ? (index - activeIndex + length) % length : 0;
         if (length > 1 && relative > Math.floor(length / 2)) relative -= length;
@@ -178,7 +186,7 @@ const { titulo, numeros, prints } = c.resultados!;
         card.setAttribute('aria-hidden', String(card.dataset.position === 'hidden'));
         card.inert = card.dataset.position === 'hidden';
       });
-      const multiple = all.length > 1;
+      const multiple = all.length > 1 && !mural;
       if (previous) previous.hidden = !multiple;
       if (next) next.hidden = !multiple;
       carousel.setAttribute('aria-label', all.length ? 'Depoimentos. Use as setas ou deslize para navegar.' : 'Depoimentos');
