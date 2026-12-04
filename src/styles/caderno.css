@@ -640,30 +640,28 @@ html.tema-caderno .links-page .capa h1 {
   font-size: clamp(2.6rem, 12vw, 3.4rem);
   letter-spacing: -0.045em;
 }
-/* Botões retos, como as etiquetas do portfólio. */
-html.tema-caderno .links-page .botao-link {
-  min-height: 3.3rem;
-  border-radius: 0;
-  font-family: var(--f-fina);
-  font-weight: 500;
-  font-size: 0.82rem;
-  letter-spacing: 0.16em;
-  box-shadow: 4px 4px 0 var(--nude);
-}
-html.tema-caderno .links-page .botao-link:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--nude); }
-html.tema-caderno .links-page .botao-link.destaque {
-  border-color: transparent;
-  background: rgb(214 194 178 / 0.6);
-  color: var(--cafe);
-  box-shadow: none;
-}
-html.tema-caderno .links-page .botao-link.destaque:hover { box-shadow: 4px 4px 0 rgb(75 53 43 / 0.15); }
-html.tema-caderno .links-page .nome-espacado {
+/* Nome e botões com as mesmas letras do portfólio: Bodoni itálico nos títulos, Jost no resto. */
+html.tema-caderno .links-page .vitrine h1,
+html.tema-caderno .links-page .vitrine h1 span {
   font-family: var(--fonte-bodoni), serif;
   font-style: italic;
-  font-size: 1.6rem;
+  font-weight: 500;
+  letter-spacing: -0.045em;
+}
+html.tema-caderno .links-page .arroba { font-family: var(--f-fina); font-weight: 500; letter-spacing: 0.08em; }
+html.tema-caderno .links-page .botao-texto strong {
+  font-family: var(--fonte-bodoni), serif;
+  font-style: italic;
+  font-weight: 500;
+  font-size: 1.35rem;
   letter-spacing: -0.03em;
 }
+html.tema-caderno .links-page .botao-texto small { font-family: var(--f-fina); font-weight: 400; }
+/* Caixinha de proposta no mesmo estilo. */
+html.tema-caderno .proposta-titulo { font-family: var(--fonte-bodoni), serif; font-style: italic; font-weight: 500; letter-spacing: -0.03em; }
+html.tema-caderno .proposta .campo span,
+html.tema-caderno .proposta .enviar { font-family: var(--f-fina); letter-spacing: 0.14em; }
+html.tema-caderno .proposta .enviar { text-transform: uppercase; font-size: 0.85rem; }
 html.tema-caderno .links-page .frase { font-weight: 300; }
 /* Fotos em polaroid. */
 html.tema-caderno .links-page .galeria { gap: 0.6rem; }

@@ -9,6 +9,7 @@ import Marcas from './Marcas.astro';
 import Resultados from './Resultados.astro';
 import ComoTrabalho from './ComoTrabalho.astro';
 import Valores from './Valores.astro';
+import Proposta from './Proposta.astro';
 import Formatos from './Formatos.astro';
 import PerguntasFrequentes from './PerguntasFrequentes.astro';
 import Contato from './Contato.astro';
@@ -109,11 +110,12 @@ const secoes = [
     {c.modoExemplo && <p>Portfólio de exemplo, com dados fictícios</p>}
   </footer>
   {!paraPlataformas && (
-    <a class="cta-pacotes-fixo" href={linkDosPacotes} target="_blank" rel="noopener">
+    <a class="cta-pacotes-fixo" href={linkDosPacotes} target="_blank" rel="noopener" data-proposta="">
       <span data-preview-text-key="botao-fixo-pacotes">Valores e pacotes</span>
       <span class="cta-seta" aria-hidden="true">↗</span>
     </a>
   )}
+  {!paraPlataformas && <Proposta />}
   {!paraPlataformas && (import.meta.env.DEV || import.meta.env.MODE === 'preview') && <PreviewEditor />}
 </Base>
 

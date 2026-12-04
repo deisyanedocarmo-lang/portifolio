@@ -17,3 +17,6 @@ Thumbs.db
 
 # Ferramentas de teste
 .playwright-mcp/
+
+# Cache de pacotes (não vai pro GitHub)
+.pnpm-store/

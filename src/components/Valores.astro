@@ -24,7 +24,7 @@ const linkDoPacote = (nome: string) =>
             <h3>{p.nome}</h3>
             <p class="preco">{p.preco || 'Sob consulta'}</p>
             {p.descricao && <p class="descricao">{p.descricao}</p>}
-            <a class="botao" href={linkDoPacote(p.nome)} target="_blank" rel="noopener">
+            <a class="botao" href={linkDoPacote(p.nome)} target="_blank" rel="noopener" data-proposta={p.nome}>
               Quero esse pacote
             </a>
           </li>
@@ -49,7 +49,9 @@ const linkDoPacote = (nome: string) =>
   }
   {v.observacao && <p class="observacao">{v.observacao}</p>}
   </div>
+
 </section>
+
 
 <style>
   .valores {

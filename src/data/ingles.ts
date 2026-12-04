@@ -164,6 +164,28 @@ export const traducoes: Record<string, string> = {
   'Use meu cupom na loja.': 'Use my code at the store.',
   Copiar: 'Copy',
   'Ver na loja': 'Visit store',
+  'Meus vídeos, fotos e pacotes': 'My videos, photos and packages',
+  'Me chama no WhatsApp': 'Message me on WhatsApp',
+  'Descontos nas marcas que eu indico': 'Discounts at brands I recommend',
+  'Pacotes especiais da campanha': 'Special campaign packages',
+
+  // Caixinha de proposta (botão "Quero esse pacote")
+  Fechar: 'Close',
+  'Conte um pouco sobre a sua marca e o seu objetivo. Todos os campos são opcionais.': 'Tell me a little about your brand and your goal. All fields are optional.',
+  'Pacote:': 'Package:',
+  Pacote: 'Package',
+  Nome: 'Name',
+  'Seu nome': 'Your name',
+  'voce@marca.com': 'you@brand.com',
+  'Marca / Empresa': 'Brand / Company',
+  'Nome da marca': 'Brand name',
+  'Orçamento estimado': 'Estimated budget',
+  'Ex.: R$ 2.500': 'E.g. US$ 500',
+  'Conta sobre o projeto': 'Tell me about the project',
+  'Categoria, formato, prazo, objetivo da campanha...': 'Category, format, deadline, campaign goal...',
+  'Enviar mensagem': 'Send message',
+  'A mensagem abre pronta no WhatsApp.': 'The message opens ready to send on WhatsApp.',
+  'Oi! Vi seu portfólio e quero conversar sobre um conteúdo.': 'Hi! I saw your portfolio and would like to talk about content.',
 };
 
 /** Textos montados com partes que mudam (nome, marca, duração). */
