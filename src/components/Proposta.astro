@@ -49,55 +49,61 @@ const numeroWhats = c.contato.whatsapp?.numero ?? '';
     </dialog>
   )}
 
-<script>
-  // Botões com data-proposta ("Valores e pacotes", "Quero esse pacote") abrem a caixinha; "Enviar mensagem" monta o texto e abre o WhatsApp.
+<script is:inline>
+  // Fica "inline" (dentro da própria página) de propósito: assim a caixinha funciona assim que
+  // aparece na tela, sem esperar o resto da página baixar (no celular isso levava até 10 segundos).
+  // Botões com data-proposta ("Valores e pacotes", "Quero esse pacote") abrem a caixinha.
   // Os rótulos são lidos da própria página, então a versão em inglês já sai traduzida.
-  const dialogo = document.querySelector<HTMLDialogElement>('#proposta');
-  if (dialogo && typeof dialogo.showModal === 'function') {
-    const form = dialogo.querySelector('form')!;
-    const pacoteLinha = dialogo.querySelector<HTMLElement>('.pacote-escolhido')!;
-    const pacoteNome = dialogo.querySelector<HTMLElement>('[data-pacote-nome]')!;
-    let pacote = '';
-    let atualizar = () => {};
-
-    document.querySelectorAll<HTMLAnchorElement>('[data-proposta]').forEach((link) =>
-      link.addEventListener('click', (e) => {
-        e.preventDefault();
-        pacote = link.dataset.proposta || '';
-        pacoteNome.textContent = link.closest('.pacote')?.querySelector('h3')?.textContent?.trim() || pacote;
-        pacoteLinha.hidden = !pacote;
-        atualizar();
-        dialogo.showModal();
-      }),
-    );
-
-    dialogo.querySelector('[data-fechar]')?.addEventListener('click', () => dialogo.close());
-    // Tocar fora da caixinha também fecha.
-    dialogo.addEventListener('click', (e) => { if (e.target === dialogo) dialogo.close(); });
+  (function () {
+    var dialogo = document.getElementById('proposta');
+    if (!dialogo || typeof dialogo.showModal !== 'function') return;
+    var form = dialogo.querySelector('form');
+    var pacoteLinha = dialogo.querySelector('.pacote-escolhido');
+    var pacoteNome = dialogo.querySelector('[data-pacote-nome]');
+    var enviar = dialogo.querySelector('[data-enviar]');
+    var pacote = '';
+    var texto = function (sel) { var el = dialogo.querySelector(sel); return el ? el.textContent.trim() : ''; };
 
     // "Enviar mensagem" é um link de verdade (igual aos outros botões de WhatsApp do site),
-    // e o endereço dele é atualizado a cada letra digitada. Assim funciona até no navegador do Instagram.
-    const enviar = dialogo.querySelector<HTMLAnchorElement>('[data-enviar]')!;
-    atualizar = () => {
-      const texto = (sel: string) => dialogo.querySelector(sel)?.textContent?.trim() || '';
-      const linhas = [texto('[data-texto-oi]'), ''];
-      if (pacote) linhas.push(`*${texto('[data-texto-pacote]')}:* ${pacoteNome.textContent}`);
-      form.querySelectorAll<HTMLInputElement | HTMLTextAreaElement>('input, textarea').forEach((campo) => {
-        const valor = campo.value.trim();
-        const rotulo = campo.closest('label')?.querySelector('span')?.textContent?.trim();
-        if (valor && rotulo) linhas.push(`*${rotulo}:* ${valor}`);
+    // e o endereço dele é atualizado a cada letra digitada.
+    function atualizar() {
+      var linhas = [texto('[data-texto-oi]'), ''];
+      if (pacote) linhas.push('*' + texto('[data-texto-pacote]') + ':* ' + pacoteNome.textContent);
+      form.querySelectorAll('input, textarea').forEach(function (campo) {
+        var valor = campo.value.trim();
+        var span = campo.closest('label') && campo.closest('label').querySelector('span');
+        if (valor && span) linhas.push('*' + span.textContent.trim() + ':* ' + valor);
       });
-      enviar.href = `https://wa.me/${dialogo.dataset.numero}?text=${encodeURIComponent(linhas.join('\n').trim())}`;
-    };
+      enviar.href = 'https://wa.me/' + dialogo.dataset.numero + '?text=' + encodeURIComponent(linhas.join('\n').trim());
+    }
+
+    // Um só "ouvinte" na página toda: vale para qualquer botão com data-proposta, até os que
+    // ainda estão carregando.
+    document.addEventListener('click', function (e) {
+      var link = e.target.closest && e.target.closest('[data-proposta]');
+      if (!link) return;
+      e.preventDefault();
+      pacote = link.dataset.proposta || '';
+      var cartao = link.closest('.pacote');
+      var titulo = cartao && cartao.querySelector('h3');
+      pacoteNome.textContent = titulo ? titulo.textContent.trim() : pacote;
+      pacoteLinha.hidden = !pacote;
+      atualizar();
+      dialogo.showModal();
+    });
+
+    dialogo.querySelector('[data-fechar]').addEventListener('click', function () { dialogo.close(); });
+    // Tocar fora da caixinha também fecha.
+    dialogo.addEventListener('click', function (e) { if (e.target === dialogo) dialogo.close(); });
     form.addEventListener('input', atualizar);
     // Enter num campo não recarrega a página: só atualiza o link.
-    form.addEventListener('submit', (e) => { e.preventDefault(); atualizar(); });
-    enviar.addEventListener('click', () => {
+    form.addEventListener('submit', function (e) { e.preventDefault(); atualizar(); });
+    enviar.addEventListener('click', function () {
       atualizar();
       // Fecha e limpa depois que o WhatsApp já abriu.
-      window.setTimeout(() => { dialogo.close(); form.reset(); }, 400);
+      setTimeout(function () { dialogo.close(); form.reset(); }, 400);
     });
-  }
+  })();
 </script>
 
 <style>
