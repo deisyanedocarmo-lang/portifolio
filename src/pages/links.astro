@@ -1,8 +1,6 @@
 ---
 // Página de links para a bio do Instagram: aviso de disponível, foto que funde no marrom, nome, redes,
-// botões brancos com subtítulo,
-// cupons e uma grade de fotos que leva para o portfólio.
-import { existsSync } from 'node:fs';
+// botões brancos com subtítulo e cupons (se houver).
 import { Picture } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import Idioma from '../components/Idioma.astro';
@@ -38,12 +36,6 @@ const icones: Record<Botao['icone'], string> = {
   estrela: 'M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z',
   cupom: 'M3 8a2 2 0 0 0 0 4v4h18v-4a2 2 0 0 1 0-4V4H3zM10 4v12',
 };
-
-// Até 6 fotos do portfólio, na versão leve.
-const fotos = (c.fotografias?.mostrar ? c.fotografias.lista : []).slice(0, 6).map(({ arquivo, descricao }) => {
-  const leve = arquivo.replace(/(-carrossel)?\.\w+$/, '-mini.webp');
-  return { src: caminho(`fotografias/${existsSync(`public/fotografias/${leve}`) ? leve : arquivo}`), descricao };
-});
 ---
 
 <Base
@@ -99,12 +91,6 @@ const fotos = (c.fotografias?.mostrar ? c.fotografias.lista : []).slice(0, 6).ma
     </section>
 
     <div class="links-shell">
-      {fotos.length > 0 && (
-        <a class="galeria" href={`${caminho('')}#fotografias`} aria-label="Ver todas as fotos no portfólio">
-          {fotos.map((f) => <img src={f.src} alt={f.descricao} loading="lazy" decoding="async" width="520" height="650" />)}
-        </a>
-      )}
-
       {cupons.length > 0 && (
         <section class="cupons" id="cupons" aria-labelledby="cupons-titulo">
           <p class="rotulo">Benefícios</p>

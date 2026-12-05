@@ -358,8 +358,10 @@ export default defineCreator({
     foto: 'foto-links.jpg',
     fotoDescricao: 'Deisyane sorrindo de leve, com cabelo longo e blusa tomara que caia clara',
     frase: 'Conteúdo real, recomendações e novidades.',
+    // Cupons escondidos a pedido dela. Para voltar a mostrar, tire as duas barras do começo da linha da Triton.
     cupons: [
-      { marca: 'Triton', codigo: 'DEISYANE5', url: 'https://usetriton.com.br/', detalhe: 'Use meu cupom na loja Triton.' },    ],
+      // { marca: 'Triton', codigo: 'DEISYANE5', url: 'https://usetriton.com.br/', detalhe: 'Use meu cupom na loja Triton.' },
+    ],
   },
 
   // ── GOOGLE E COMPARTILHAMENTO ──────────────────────────────────────────────
