@@ -9,7 +9,7 @@
 #publico .pb-aba::after{content:'';position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--linha)}
 #publico .pb-aba[aria-selected=true]{color:var(--texto);font-weight:600}
 #publico .pb-tempo{position:absolute;left:0;bottom:0;z-index:1;height:2px;width:0;background:var(--cafe,var(--texto))}
-#publico .pb-aba[aria-selected=true] .pb-tempo{animation:pbtempo 10s linear forwards}
+#publico .pb-aba[aria-selected=true] .pb-tempo{animation:pbtempo 5s linear forwards}
 #publico .pb-card.pb-pausa .pb-tempo{animation-play-state:paused}
 @keyframes pbtempo{from{width:0}to{width:100%}}
 #publico .pb-aba:focus-visible{outline:2px solid var(--destaque);outline-offset:2px}
