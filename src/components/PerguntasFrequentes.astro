@@ -1,89 +1,280 @@
 ---
+// Perguntas frequentes em formato de conversa: a marca toca numa pergunta e a resposta aparece.
+// Os textos vêm de perguntasFrequentes em src/data/creator.ts.
+import { Picture } from 'astro:assets';
 import Cabecalho from './Cabecalho.astro';
-import { c } from '../lib/site';
+import { c, linkDeContato } from '../lib/site';
 
 const faq = c.perguntasFrequentes!;
+const whatsapp = linkDeContato('whatsapp');
 ---
 
 <section class="secao recuo perguntas" id="perguntas-frequentes" aria-labelledby="perguntas-titulo">
   <Cabecalho titulo={faq.titulo} id="perguntas-titulo" />
-  <div class="lista">
-    {faq.lista.map(({ pergunta, resposta }) => (
-      <details class="item" open={c.tema === 'caderno'}>
-        <summary>{pergunta}<span aria-hidden="true">+</span></summary>
-        <p>{resposta}</p>
-      </details>
-    ))}
+
+  <div class="conversa">
+    <div class="topo-conversa">
+      <Picture src={c.topo.foto} alt="" widths={[96]} sizes="48px" formats={['avif', 'webp']} class="avatar" loading="lazy" />
+      <div class="quem">
+        <b>{c.topo.nome}</b>
+        <span>UGC Creator</span>
+      </div>
+    </div>
+
+    <div class="mensagens" data-mensagens aria-live="polite">
+      {faq.abertura && (
+        <div class="msg resposta"><span class="mini-avatar" aria-hidden="true"></span><p>{faq.abertura}</p></div>
+      )}
+      {faq.lista.map(({ pergunta, resposta }, i) => (
+        <div class="par" data-par={i}>
+          <div class="msg pergunta"><p>{pergunta}</p></div>
+          <div class="msg resposta"><span class="mini-avatar" aria-hidden="true"></span><p>{resposta}</p></div>
+        </div>
+      ))}
+    </div>
+
+    <div class="escolher">
+      <small>Escolha uma pergunta</small>
+      <div class="opcoes">
+        {faq.lista.map(({ pergunta }, i) => (
+          <button type="button" class="opcao" data-pergunta={i} aria-pressed={i === 0 ? 'true' : 'false'}>{pergunta}</button>
+        ))}
+      </div>
+    </div>
   </div>
+
+  {whatsapp && (
+    <a class="ainda" href={whatsapp} target="_blank" rel="noopener">Ainda ficou com dúvida? Me chama no WhatsApp</a>
+  )}
 </section>
 
+<script>
+  document.querySelectorAll<HTMLElement>('#perguntas-frequentes').forEach((secao) => {
+    const caixa = secao.querySelector<HTMLElement>('[data-mensagens]');
+    if (!caixa) return;
+    const pares = [...caixa.querySelectorAll<HTMLElement>('[data-par]')];
+    const avatar = secao.querySelector<HTMLImageElement>('.avatar img, img.avatar');
+    // Coloca a fotinho ao lado de cada resposta.
+    if (avatar) {
+      caixa.querySelectorAll<HTMLElement>('.mini-avatar').forEach((m) => {
+        m.style.backgroundImage = `url("${avatar.currentSrc || avatar.src}")`;
+      });
+      avatar.addEventListener('load', () => {
+        caixa.querySelectorAll<HTMLElement>('.mini-avatar').forEach((m) => {
+          m.style.backgroundImage = `url("${avatar.currentSrc || avatar.src}")`;
+        });
+      }, { once: true });
+    }
+    // Sem JavaScript tudo fica à mostra. Com JavaScript, só a primeira pergunta abre.
+    pares.forEach((p, i) => { p.hidden = i !== 0; });
+    const calma = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let ocupado = false;
+
+    secao.querySelectorAll<HTMLButtonElement>('[data-pergunta]').forEach((botao) => {
+      botao.addEventListener('click', () => {
+        const par = pares[Number(botao.dataset.pergunta)];
+        if (!par) return;
+        if (!par.hidden) {
+          caixa.scrollTop = par.offsetTop - 12;
+          par.classList.add('destaque');
+          setTimeout(() => par.classList.remove('destaque'), 1400);
+          return;
+        }
+        if (ocupado) return;
+        ocupado = true;
+        botao.setAttribute('aria-pressed', 'true');
+        caixa.appendChild(par);
+        const resposta = par.querySelector<HTMLElement>('.resposta')!;
+        resposta.hidden = true;
+        par.hidden = false;
+        par.classList.add('entrando');
+        caixa.scrollTop = caixa.scrollHeight;
+        const terminar = () => {
+          secao.querySelector('.digitando')?.remove();
+          resposta.hidden = false;
+          resposta.classList.add('entrando');
+          caixa.scrollTop = par.offsetTop - 12;
+          ocupado = false;
+        };
+        if (calma) { terminar(); return; }
+        setTimeout(() => {
+          const d = document.createElement('div');
+          d.className = 'msg resposta digitando';
+          d.setAttribute('aria-hidden', 'true');
+          d.innerHTML = '<span class="mini-avatar"></span><p><i></i><i></i><i></i></p>';
+          const m = d.querySelector<HTMLElement>('.mini-avatar')!;
+          if (avatar) m.style.backgroundImage = `url("${avatar.currentSrc || avatar.src}")`;
+          par.appendChild(d);
+          caixa.scrollTop = caixa.scrollHeight;
+          setTimeout(terminar, 750);
+        }, 250);
+      });
+    });
+  });
+</script>
+
 <style>
-  .perguntas { position: relative; isolation: isolate; }
-  .perguntas::after {
-    content: '?';
-    position: absolute;
-    z-index: 0;
-    top: clamp(0.15rem, 1.2vw, 0.75rem);
-    right: clamp(2.25rem, 10vw, 9rem);
-    display: block;
-    color: var(--nude);
-    opacity: 0.28;
-    filter: blur(1.25px);
-    font-family: var(--f-titulo);
-    font-size: clamp(9rem, 19vw, 14rem);
-    line-height: 1;
-    overflow: visible;
-    pointer-events: none;
-  }
-  .perguntas > :global(*) { position: relative; z-index: 1; }
-  .lista { display: grid; gap: 1rem; max-width: 56rem; margin: 0; }
-  .item {
+  .perguntas { position: relative; }
+  .conversa {
+    position: relative;
+    max-width: 36rem;
+    margin-top: 0.8rem;
+    background: var(--papel-claro, #fff);
     border: 1px solid var(--linha);
-    border-radius: var(--raio, 1rem);
-    padding: 1.15rem 1.35rem;
-    background: var(--superficie);
-    transition: border-color 180ms ease, background-color 180ms ease;
+    box-shadow: var(--sombra-papel, 0 10px 26px -12px rgb(75 53 43 / 0.22));
   }
-  .item,
-  summary,
-  .item p { font-family: var(--f-corpo); }
-  .item[open] { border-color: var(--destaque); }
-  summary {
+  /* fita adesiva, igual aos bilhetes do caderno */
+  .conversa::before {
+    content: '';
+    position: absolute;
+    top: -0.7rem;
+    left: 50%;
+    z-index: 2;
+    width: 4.6rem;
+    height: 1.35rem;
+    background: rgb(214 194 178 / 0.7);
+    transform: translateX(-50%) rotate(-2deg);
+  }
+  .topo-conversa {
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    gap: 1rem;
-    cursor: pointer;
-    color: var(--texto);
-    font-size: 1rem;
-    font-weight: 600;
-    line-height: 1.45;
-    list-style: none;
+    gap: 0.8rem;
+    padding: 1.1rem 1.1rem 0.95rem;
+    border-bottom: 1px solid var(--linha);
   }
-  summary::-webkit-details-marker { display: none; }
-  summary span {
-    flex: 0 0 2rem;
-    display: grid;
-    width: 2rem;
-    aspect-ratio: 1;
-    place-items: center;
-    border: 1px solid var(--linha);
+  .topo-conversa :global(.avatar),
+  .topo-conversa :global(.avatar img) {
+    width: 3rem;
+    height: 3rem;
     border-radius: 50%;
-    color: var(--destaque);
+    object-fit: cover;
+    object-position: 50% 18%;
+    flex: none;
+  }
+  .topo-conversa :global(picture) { flex: none; display: block; width: 3rem; height: 3rem; }
+  .quem b {
+    display: block;
+    color: var(--texto);
+    font-family: var(--fonte-bodoni, var(--f-titulo)), serif;
+    font-style: italic;
+    font-weight: 500;
     font-size: 1.25rem;
-    font-weight: 400;
-    transition: transform 180ms ease;
+    line-height: 1.1;
   }
-  .item[open] summary span { transform: rotate(45deg); }
-  summary:focus-visible { outline: 2px solid var(--destaque); outline-offset: 4px; }
-  .item p { max-width: 46rem; padding: 0.75rem 3rem 0.1rem 0; color: var(--suave); font-size: 0.94rem; line-height: 1.65; }
-  @media (max-width: 759px) {
-    .perguntas::after {
-      top: 0.1rem;
-      right: 2.6rem;
-      font-size: 8rem;
-      line-height: 1;
-    }
+  .quem span {
+    font-family: var(--f-fina, var(--f-corpo));
+    font-size: 0.68rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--suave);
   }
-  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: 0.01ms !important; } }
+  .mensagens {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+    height: min(26rem, 60vh);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 1.1rem 0.9rem;
+    background: var(--papel-escuro, #F7F5F2);
+  }
+  .par { display: flex; flex-direction: column; gap: 0.65rem; }
+  .par[hidden], .msg[hidden] { display: none; }
+  .msg { display: flex; align-items: flex-end; gap: 0.5rem; max-width: 88%; }
+  .msg p {
+    margin: 0;
+    padding: 0.7rem 0.95rem;
+    font-family: var(--f-corpo);
+    font-size: 0.94rem;
+    line-height: 1.5;
+  }
+  .pergunta { align-self: flex-end; }
+  .pergunta p {
+    background: var(--cafe, var(--texto));
+    color: var(--papel-claro, #fff);
+    border-radius: 1.1rem 1.1rem 0.25rem 1.1rem;
+    font-weight: 500;
+  }
+  .resposta { align-self: flex-start; }
+  .resposta p {
+    background: var(--papel-claro, #fff);
+    color: var(--texto);
+    border: 1px solid var(--nude, var(--linha));
+    border-radius: 1.1rem 1.1rem 1.1rem 0.25rem;
+  }
+  .mini-avatar {
+    flex: none;
+    width: 1.75rem;
+    height: 1.75rem;
+    border-radius: 50%;
+    background: var(--nude, #D6C2B2) center 18% / cover no-repeat;
+  }
+  .destaque .pergunta p { outline: 2px solid var(--nude, var(--destaque)); outline-offset: 2px; }
+  .digitando p { display: flex; gap: 0.3rem; align-items: center; min-height: 2.6rem; }
+  .digitando i {
+    width: 0.42rem;
+    height: 0.42rem;
+    border-radius: 50%;
+    background: var(--nude, var(--suave));
+    animation: pontinho 1s infinite ease-in-out;
+  }
+  .digitando i:nth-child(2) { animation-delay: 0.15s; }
+  .digitando i:nth-child(3) { animation-delay: 0.3s; }
+  @keyframes pontinho {
+    0%, 80%, 100% { opacity: 0.4; transform: translateY(0); }
+    40% { opacity: 1; transform: translateY(-3px); }
+  }
+  .entrando { animation: entrar 0.25s ease-out; }
+  @keyframes entrar { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  .escolher { padding: 0.8rem 0 0.95rem; border-top: 1px solid var(--linha); }
+  .escolher small {
+    display: block;
+    padding: 0 1.1rem 0.55rem;
+    font-family: var(--f-fina, var(--f-corpo));
+    font-size: 0.68rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--suave);
+  }
+  .opcoes {
+    display: grid;
+    grid-template-rows: repeat(2, auto);
+    grid-auto-flow: column;
+    grid-auto-columns: max-content;
+    gap: 0.5rem;
+    overflow-x: auto;
+    padding: 0 1.1rem 0.2rem;
+    scrollbar-width: none;
+  }
+  .opcoes::-webkit-scrollbar { display: none; }
+  .opcao {
+    min-height: 2.5rem;
+    padding: 0 1rem;
+    border: 1px solid var(--cafe, var(--texto));
+    border-radius: 999px;
+    background: transparent;
+    color: var(--texto);
+    font-family: var(--f-corpo);
+    font-size: 0.85rem;
+    white-space: nowrap;
+    cursor: pointer;
+  }
+  .opcao[aria-pressed='true'] { background: var(--nude, var(--linha)); border-color: var(--nude, var(--linha)); }
+  .opcao:focus-visible, .ainda:focus-visible { outline: 2px solid var(--destaque); outline-offset: 3px; }
+  .ainda {
+    display: inline-block;
+    margin-top: 1.4rem;
+    padding-bottom: 0.2rem;
+    border-bottom: 1px solid var(--nude, var(--destaque));
+    color: var(--texto);
+    font-family: var(--f-fina, var(--f-corpo));
+    font-size: 0.78rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    text-decoration: none;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .digitando i, .entrando { animation: none; }
+  }
 </style>

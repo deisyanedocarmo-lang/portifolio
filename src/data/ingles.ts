@@ -122,6 +122,30 @@ export const traducoes: Record<string, string> = {
     '50% is paid via Pix to book the date and the remaining 50% on delivery. Card payments are also accepted.',
   'Você emite nota fiscal?': 'Do you issue invoices?',
   'Sim, emito nota fiscal.': 'Yes, I issue invoices.',
+  'Oi! Que bom ter você por aqui. Toque em uma das perguntas aqui embaixo que eu te respondo.': "Hi! So glad you're here. Tap one of the questions below and I'll answer.",
+  'Escolha uma pergunta': 'Pick a question',
+  'Ainda ficou com dúvida? Me chama no WhatsApp': 'Still have a question? Message me on WhatsApp',
+  'O que é conteúdo UGC?': 'What is UGC content?',
+  'É o conteúdo feito por uma pessoa real usando o seu produto no dia a dia. Ele tem cara de indicação de amiga e não de propaganda, por isso passa mais confiança e costuma converter bem nos anúncios e no orgânico.':
+    "It's content made by a real person using your product in everyday life. It feels like a friend's recommendation, not an ad, so it builds more trust and usually converts well in ads and organic posts.",
+  'Você posta os vídeos no seu perfil?': 'Do you post the videos on your profile?',
+  'No UGC eu crio e entrego os vídeos pra sua marca usar onde quiser: no perfil, no site, na loja ou nos anúncios. Se você quiser que o conteúdo apareça também no meu Instagram, dá pra fazer uma Collab, que é a publicação em parceria que aparece nos dois perfis.':
+    "With UGC I create and deliver the videos for your brand to use wherever you want: your profile, website, store or ads. If you'd like the content on my Instagram too, we can do a Collab, a joint post that shows up on both profiles.",
+  'Quem cria o roteiro?': 'Who writes the script?',
+  'Fica a seu critério. Se preferir, eu crio o roteiro a partir do seu briefing e te envio pra aprovar antes de gravar. Se a marca já tiver um roteiro pronto, é só me mandar que eu gravo seguindo ele.':
+    "It's up to you. I can write the script from your briefing and send it for approval before filming. If your brand already has a script, just send it and I'll follow it.",
+  'Preciso enviar o produto?': 'Do I need to send the product?',
+  'Sim, exceto se for um produto digital, como aplicativo, curso ou serviço online. Eu gosto de usar o produto de verdade antes e durante a gravação, porque é assim que o conteúdo fica sincero. O envio a gente combina junto com a proposta.':
+    "Yes, unless it's a digital product like an app, course or online service. I like to really use the product before and during filming, that's what makes the content honest. We arrange shipping together with the proposal.",
+  'Você também entrega fotos?': 'Do you deliver photos too?',
+  'Sim. Os pacotes já vêm com fotos junto com os vídeos, prontas pro site, pro e-commerce e pras redes da marca.':
+    'Yes. The packages come with photos along with the videos, ready for your website, e-commerce and social media.',
+  'Quais nichos você atende?': 'Which niches do you work with?',
+  'Eu crio pra beleza, moda, fitness, casa e muito mais. O que muda de uma marca pra outra é a linguagem, e eu adapto o conteúdo ao seu público e ao objetivo da campanha.':
+    'I create for beauty, fashion, fitness, home and much more. What changes from brand to brand is the tone, and I adapt the content to your audience and campaign goal.',
+  'Como peço um orçamento?': 'How do I ask for a quote?',
+  'É só me chamar no WhatsApp ou no e-mail contando sobre o produto e o que você precisa. Eu volto com ideias e uma proposta pensada pra sua marca.':
+    "Just message me on WhatsApp or email and tell me about the product and what you need. I'll get back with ideas and a proposal made for your brand.",
 
   // Contato e rodapé
   'Vamos criar juntos?': "Let's create together?",

@@ -204,6 +204,7 @@ export const esquema = z
     }),
 
     perguntasFrequentes: secao('Perguntas frequentes', {
+      abertura: opcional,
       lista: z.array(z.strictObject({
         pergunta: texto('faltou a pergunta do {item}'),
         resposta: texto('faltou a resposta do {item}'),
