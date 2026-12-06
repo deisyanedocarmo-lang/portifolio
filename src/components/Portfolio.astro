@@ -2,6 +2,7 @@
 // A página inteira. A ordem das seções está aqui; o conteúdo vem de src/data/creator.ts.
 import Base from '../layouts/Base.astro';
 import Topo from './Topo.astro';
+import Publico from './Publico.astro';
 import Videos from './Videos.astro';
 import Fotografias from './Fotografias.astro';
 import Diferenciais from './Diferenciais.astro';
@@ -100,6 +101,7 @@ const secoes = [
     ) : (
       <>
         <Topo />
+        {!paraPlataformas && <Publico />}
         {tem(c.marcas, c.marcas?.lista ?? []) && <Marcas />}
         {secoes.map(({ Componente }) => <Componente />)}
       </>
