@@ -245,6 +245,7 @@ export default defineCreator({
       { imagem: 'feedback-criatividade.jpeg', legenda: 'Print de feedback real recebido por mensagem.' },
       { imagem: 'feedback-adoramos.jpeg', legenda: 'Print de feedback real recebido por mensagem.' },
       { imagem: 'feedback-aprovado.jpeg', legenda: 'Print de feedback real recebido por mensagem.' },
+      { imagem: 'feedback-aprovadissimo.jpeg', legenda: 'Print de feedback real recebido por mensagem.' },
     ],
     depoimentos: [],
   },
