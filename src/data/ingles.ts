@@ -148,8 +148,8 @@ export const traducoes: Record<string, string> = {
   'Fica a seu critério. Se preferir, eu crio o roteiro a partir do seu briefing e te envio pra aprovar antes de gravar. Se a marca já tiver um roteiro pronto, é só me mandar que eu gravo seguindo ele.':
     "It's up to you. I can write the script from your briefing and send it for approval before filming. If your brand already has a script, just send it and I'll follow it.",
   'Preciso enviar o produto?': 'Do I need to send the product?',
-  'Sim, exceto se for um produto digital, como aplicativo, curso ou serviço online. Eu gosto de usar o produto de verdade antes e durante a gravação, porque é assim que o conteúdo fica sincero. O envio a gente combina junto com a proposta.':
-    "Yes, unless it's a digital product like an app, course or online service. I like to really use the product before and during filming, that's what makes the content honest. We arrange shipping together with the proposal.",
+  'Sim, exceto se for um produto digital, como aplicativo, curso ou serviço online.':
+    "Yes, unless it's a digital product like an app, course or online service.",
   'Você também entrega fotos?': 'Do you deliver photos too?',
   'Sim. Os pacotes já vêm com fotos junto com os vídeos, prontas pro site, pro e-commerce e pras redes da marca.':
     'Yes. The packages come with photos along with the videos, ready for your website, e-commerce and social media.',
