@@ -46,6 +46,7 @@ const secoes = [
   { Componente: Videos, id: 'videos', link: 'Vídeos', mostrar: tem(c.videos, videosDaGrade) },
   { Componente: Fotografias, id: 'fotografias', link: 'Fotos', mostrar: tem(c.fotografias, c.fotografias?.lista ?? []) },
   { Componente: Valores, id: 'valores', link: 'Pacotes', mostrar: !paraPlataformas && tem(c.valores, c.valores?.pacotes ?? [], c.valores?.avulsos ?? []) },
+  { Componente: Publico, id: 'publico', mostrar: !paraPlataformas },
   { Componente: Formatos, id: 'formatos', link: 'Formatos', mostrar: tem(c.formatos, c.formatos?.lista ?? []) },
   {
     Componente: ComoTrabalho,
@@ -101,7 +102,6 @@ const secoes = [
     ) : (
       <>
         <Topo />
-        {!paraPlataformas && <Publico />}
         {tem(c.marcas, c.marcas?.lista ?? []) && <Marcas />}
         {secoes.map(({ Componente }) => <Componente />)}
       </>
