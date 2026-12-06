@@ -134,7 +134,6 @@ export const traducoes: Record<string, string> = {
   Homens: 'Men',
   'estão no Brasil': 'are in Brazil',
   Brasil: 'Brazil',
-  'Falam português': 'Speak Portuguese',
   'Também tem gente me acompanhando na Espanha, nos Estados Unidos, em Angola e em Moçambique.': 'I also have followers in Spain, the United States, Angola and Mozambique.',
   'Dados do Instagram · 06/12/2026': 'Instagram data · 12/06/2026',
   'Ainda ficou com dúvida? Me chama no WhatsApp': 'Still have a question? Message me on WhatsApp',
