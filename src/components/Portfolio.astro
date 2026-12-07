@@ -45,8 +45,9 @@ const secoes = [
   },
   { Componente: Videos, id: 'videos', link: 'Vídeos', mostrar: tem(c.videos, videosDaGrade) },
   { Componente: Fotografias, id: 'fotografias', link: 'Fotos', mostrar: tem(c.fotografias, c.fotografias?.lista ?? []) },
-  { Componente: Valores, id: 'valores', link: 'Pacotes', mostrar: !paraPlataformas && tem(c.valores, c.valores?.pacotes ?? [], c.valores?.avulsos ?? []) },
   { Componente: Publico, id: 'publico', mostrar: !paraPlataformas },
+  // Pacotes logo depois do público do Instagram (pedido dela, 07/12/2026).
+  { Componente: Valores, id: 'valores', link: 'Pacotes', mostrar: !paraPlataformas && tem(c.valores, c.valores?.pacotes ?? [], c.valores?.avulsos ?? []) },
   { Componente: Formatos, id: 'formatos', link: 'Formatos', mostrar: tem(c.formatos, c.formatos?.lista ?? []) },
   {
     Componente: ComoTrabalho,

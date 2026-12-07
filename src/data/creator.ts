@@ -292,7 +292,7 @@ export default defineCreator({
   // Pacotes com preço: a marca decide mais rápido quando já sabe quanto custa.
   // Cada pacote tem um botão que abre o WhatsApp já falando daquele pacote.
   valores: {
-    mostrar: false,
+    mostrar: true,
     titulo: 'Pacotes e valores',
     // Opcional: uma frase antes dos pacotes.
     texto: 'Pacotes pensados para diferentes objetivos de conteúdo.',
@@ -300,34 +300,21 @@ export default defineCreator({
       // nome: o que a marca recebe. detalhe: a identificação editorial do pacote.
       // preco: se ficar vazio, aparece "Sob consulta".
       // etiqueta (opcional): destaca visualmente um pacote.
-      { nome: '1 vídeo + 2 fotos', detalhe: 'Pacote 1', preco: 'R$ 250,00' },
-      {
-        nome: '2 vídeos + 3 fotos',
-        detalhe: 'Pacote 2',
-        preco: 'R$ 450,00',
-      },
-      {
-        nome: '3 vídeos + 6 fotos',
-        detalhe: 'Pacote 3',
-        preco: 'R$ 650,00',
-        etiqueta: 'Mais pedido',
-      },
-      {
-        nome: '4 vídeos + 8 fotos',
-        detalhe: 'Pacote 4',
-        preco: 'R$ 850,00',
-      },
+      { nome: '1 vídeo + 2 fotos', detalhe: 'Pacote 01 · Primeiro teste', preco: 'R$ 300,00', descricao: 'Para conhecer meu trabalho e testar o formato UGC.' },
+      { nome: '2 vídeos + 3 fotos', detalhe: 'Pacote 02 · Comparar criativos', preco: 'R$ 550,00', descricao: 'Para explorar diferentes abordagens criativas.' },
+      { nome: '3 vídeos + 6 fotos', detalhe: 'Pacote 03 · Avançado', preco: 'R$ 650,00', descricao: 'Mais possibilidades para testar criativos e apresentar o produto.', etiqueta: 'Destaque' },
+      { nome: '4 vídeos + 8 fotos', detalhe: 'Pacote 04 · Campanha', preco: 'R$ 950,00', descricao: 'Uma sequência de conteúdos para fortalecer a campanha da marca.' },
     ],
-    // Extras opcionais, em uma apresentação mais discreta que os pacotes.
+    // Extras escondidos a pedido dela (07/12/2026): por enquanto só os pacotes aparecem.
+    // Para voltar a mostrar, tire as duas barras do começo das linhas.
     avulsos: [
-      { nome: 'Vídeo extra', preco: 'R$ 200', descricao: 'Roteiro, gravação e edição de um novo vídeo.' },
-      { nome: 'Foto extra', preco: 'R$ 35', descricao: 'Foto de produto ou lifestyle com tratamento básico.' },
-      { nome: 'Story extra', preco: 'R$ 40', descricao: 'Conteúdo curto para publicação no seu perfil.' },
-      { nome: 'Collab no meu perfil', preco: 'R$ 100', descricao: 'Publicação em colaboração no Instagram, conforme combinado.' },
+      // { nome: 'Vídeo extra', preco: 'R$ 200', descricao: 'Roteiro, gravação e edição de um novo vídeo.' },
+      // { nome: 'Foto extra', preco: 'R$ 35', descricao: 'Foto de produto ou lifestyle com tratamento básico.' },
+      // { nome: 'Story extra', preco: 'R$ 40', descricao: 'Conteúdo curto para publicação no seu perfil.' },
+      // { nome: 'Collab no meu perfil', preco: 'R$ 100', descricao: 'Publicação em colaboração no Instagram, conforme combinado.' },
     ],
     // Texto do botão de cada pacote.
     botao: 'Quero esse pacote',
-    // Opcional: uma observação no fim da seção.
   },
 
   formatos: {
