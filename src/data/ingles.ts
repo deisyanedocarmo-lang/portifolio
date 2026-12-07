@@ -28,8 +28,8 @@ export const traducoes: Record<string, string> = {
   'Vídeos UGC naturais que mostram seu produto na vida real, prontos para anúncios e redes sociais.':
     'Natural UGC videos that show your product in real life, ready for ads and social media.',
   'Prazer, eu sou a Deisyane.': "Hi, I'm Deisyane.",
-  'Mineira, casada, mãe da Laura e apaixonada por beleza, autocuidado, moda e lifestyle. Transformo momentos simples em conteúdos leves, autênticos e sofisticados, que conectam marcas e pessoas de forma genuína.':
-    'Brazilian creator from Minas Gerais, wife, mom to Laura and passionate about beauty, self-care, fashion and lifestyle. I turn simple moments into light, authentic and sophisticated content that genuinely connects brands and people.',
+  'Mineira, casada, mãe da Laura e apaixonada por criar. Faço vídeos UGC que unem demonstração, storytelling e situações reais de consumo para mostrar o seu produto de um jeito que desperta desejo e confiança.':
+    'Brazilian creator from Minas Gerais, wife, mom to Laura and passionate about creating. I make UGC videos that combine product demos, storytelling and real-life use to show your product in a way that sparks desire and trust.',
 
   // Marcas e depoimentos
   'Marcas trabalhadas': 'Brands I have worked with',
