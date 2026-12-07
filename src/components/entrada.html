@@ -32,4 +32,4 @@ html.com-entrada #entrada{position:fixed;inset:0;z-index:9999;display:grid;place
 try{ver=!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash;}catch(e){}
 if(ver){h.classList.add('com-entrada');
 var fim=function(){var el=document.getElementById('entrada');if(!el||el.classList.contains('saindo'))return;el.classList.add('saindo');setTimeout(function(){h.classList.remove('com-entrada');el.remove();},600);};
-setTimeout(fim,2300);document.addEventListener('click',function c(e){if(e.target.closest&&e.target.closest('#entrada')){fim();document.removeEventListener('click',c);}});}})();</script>
+setTimeout(fim,matchMedia('(min-width:900px)').matches?3800:2300);document.addEventListener('click',function c(e){if(e.target.closest&&e.target.closest('#entrada')){fim();document.removeEventListener('click',c);}});}})();</script>
