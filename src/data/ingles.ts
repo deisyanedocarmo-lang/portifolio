@@ -164,7 +164,7 @@ export const traducoes: Record<string, string> = {
   'Me conte o produto, o prazo e onde o vídeo vai rodar. Respondo em até um dia útil.':
     'Tell me about the product, the deadline and where the video will run. I reply within one business day.',
   'E-mail': 'Email',
-  'Deisyane em um retrato com blusa acetinada': 'Portrait of Deisyane in a satin blouse',
+  'Deisyane sorrindo enquanto trabalha no notebook': 'Deisyane smiling while working on her laptop',
   'Valores e pacotes': 'Rates and packages',
 
   // Aviso de medição (Google Analytics)
