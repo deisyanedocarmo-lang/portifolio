@@ -132,7 +132,7 @@ export default defineCreator({
       },
       {
         arquivo: 'look-lifestyle-moda.mp4',
-        capa: 'look-lifestyle-moda-capa-v2.jpg',
+        capa: 'look-lifestyle-moda-capa-v3.jpg',
         marca: 'Sandália',
         formato: 'Lifestyle',
         nicho: 'Moda',
