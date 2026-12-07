@@ -81,7 +81,8 @@ html.tema-caderno .barra {
 html.tema-caderno .barra .nome {
   color: var(--cafe);
   font-family: var(--fonte-bodoni), serif;
-  font-style: italic;
+  /* Nome e sobrenome no mesmo estilo, sem itálico (pedido dela, 07/12/2026). */
+  font-style: normal;
   font-weight: 500;
   font-size: 1.15rem;
 }
