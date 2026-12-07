@@ -15,6 +15,8 @@ html.com-entrada #entrada{position:fixed;inset:0;z-index:9999;display:grid;place
 #entrada .f1{top:0;left:0;--r:-8deg;animation-delay:.75s}
 #entrada .f2{top:4%;right:0;--r:7deg;animation-delay:.9s}
 #entrada .f3{bottom:0;left:50%;margin-left:calc(clamp(5.4rem,24vw,8rem)/-2);--r:-3deg;animation-delay:1.05s}
+html.menu-auto .barra{position:fixed!important;top:0;left:0;right:0;z-index:60;transform:translateY(-110%);transition:transform .35s ease}
+html.menu-auto.menu-visivel .barra,html.menu-auto .barra:focus-within{transform:none}
 @media (min-width:700px){#entrada .en-palco{height:min(88vh,40rem)}}
 @keyframes enLetra{to{opacity:1;transform:none}}
 @keyframes enSobe{from{opacity:0;transform:translateY(.4rem)}to{opacity:1;transform:none}}
@@ -32,4 +34,6 @@ html.com-entrada #entrada{position:fixed;inset:0;z-index:9999;display:grid;place
 try{ver=!localStorage.getItem(k)&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash;}catch(e){}
 if(ver){h.classList.add('com-entrada');try{localStorage.setItem(k,'1')}catch(e){}
 var fim=function(){var el=document.getElementById('entrada');if(!el||el.classList.contains('saindo'))return;el.classList.add('saindo');setTimeout(function(){h.classList.remove('com-entrada');el.remove();},600);};
-setTimeout(fim,2300);document.addEventListener('click',function c(e){if(e.target.closest&&e.target.closest('#entrada')){fim();document.removeEventListener('click',c);}});}})();</script>
+setTimeout(fim,2300);document.addEventListener('click',function c(e){if(e.target.closest&&e.target.closest('#entrada')){fim();document.removeEventListener('click',c);}});}
+h.classList.add('menu-auto');var marca=function(){h.classList.toggle('menu-visivel',scrollY>80);};marca();addEventListener('scroll',marca,{passive:true});
+addEventListener('hashchange',function(){h.classList.add('menu-visivel');});})();</script>
