@@ -19,8 +19,6 @@ html.com-entrada #entrada{position:fixed;inset:0;z-index:9999;display:grid;place
 @keyframes enLetra{to{opacity:1;transform:none}}
 @keyframes enSobe{from{opacity:0;transform:translateY(.4rem)}to{opacity:1;transform:none}}
 @keyframes enCai{from{opacity:0;transform:translateY(-2.5rem) rotate(calc(var(--r) - 10deg)) scale(1.05)}to{opacity:1;transform:rotate(var(--r))}}
-html.menu-auto .barra{position:fixed!important;top:0;left:0;right:0;z-index:60;transform:translateY(-110%);transition:transform .35s ease}
-html.menu-auto.menu-visivel .barra,html.menu-auto .barra:focus-within{transform:none}
 </style>
 <div id="entrada" aria-hidden="true">
 <div class="en-palco">
@@ -34,6 +32,4 @@ html.menu-auto.menu-visivel .barra,html.menu-auto .barra:focus-within{transform:
 try{ver=!localStorage.getItem(k)&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash;}catch(e){}
 if(ver){h.classList.add('com-entrada');try{localStorage.setItem(k,'1')}catch(e){}
 var fim=function(){var el=document.getElementById('entrada');if(!el||el.classList.contains('saindo'))return;el.classList.add('saindo');setTimeout(function(){h.classList.remove('com-entrada');el.remove();},600);};
-setTimeout(fim,2300);document.addEventListener('click',function c(e){if(e.target.closest&&e.target.closest('#entrada')){fim();document.removeEventListener('click',c);}});}
-h.classList.add('menu-auto');var marca=function(){h.classList.toggle('menu-visivel',scrollY>80);};marca();addEventListener('scroll',marca,{passive:true});
-addEventListener('hashchange',function(){h.classList.add('menu-visivel');});})();</script>
+setTimeout(fim,2300);document.addEventListener('click',function c(e){if(e.target.closest&&e.target.closest('#entrada')){fim();document.removeEventListener('click',c);}});}})();</script>
