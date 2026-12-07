@@ -275,6 +275,8 @@ export default defineCreator({
     // A primeira pergunta da lista já aparece respondida quando a página abre.
     lista: [
       { pergunta: 'O que é conteúdo UGC?', resposta: 'É o conteúdo feito por uma pessoa real usando o seu produto no dia a dia. Ele tem cara de indicação de amiga e não de propaganda, por isso passa mais confiança e costuma converter bem nos anúncios e no orgânico.' },
+      { pergunta: 'Como funciona o pagamento?', resposta: 'O pagamento é feito em 50% via Pix para reservar a data e os 50% restantes na entrega. Também aceito cartão.' },
+      { pergunta: 'Você emite nota fiscal?', resposta: 'Sim, emito nota fiscal.' },
       { pergunta: 'Em quanto tempo recebo os vídeos?', resposta: 'Os vídeos são entregues em até 7 dias úteis.' },
       { pergunta: 'Posso usar os vídeos em anúncios?', resposta: 'Sim. Todos os pacotes incluem uso em anúncios por 3 meses e uso orgânico permanente.' },
       { pergunta: 'Você posta os vídeos no seu perfil?', resposta: 'No UGC eu crio e entrego os vídeos pra sua marca usar onde quiser: no perfil, no site, na loja ou nos anúncios. Se você quiser que o conteúdo apareça também no meu Instagram, dá pra fazer uma Collab, que é a publicação em parceria que aparece nos dois perfis.' },
@@ -282,9 +284,7 @@ export default defineCreator({
       { pergunta: 'Preciso enviar o produto?', resposta: 'Sim, exceto se for um produto digital, como aplicativo, curso ou serviço online.' },
       { pergunta: 'Você também entrega fotos?', resposta: 'Sim. Os pacotes já vêm com fotos junto com os vídeos, prontas pro site, pro e-commerce e pras redes da marca.' },
       { pergunta: 'Quais nichos você atende?', resposta: 'Eu crio pra beleza, moda, fitness, casa e muito mais. O que muda de uma marca pra outra é a linguagem, e eu adapto o conteúdo ao seu público e ao objetivo da campanha.' },
-      { pergunta: 'Como funciona o pagamento?', resposta: 'O pagamento é feito em 50% via Pix para reservar a data e os 50% restantes na entrega. Também aceito cartão.' },
-      { pergunta: 'Você emite nota fiscal?', resposta: 'Sim, emito nota fiscal.' },
-      { pergunta: 'Como peço um orçamento?', resposta: 'É só me chamar no WhatsApp ou no e-mail contando sobre o produto e o que você precisa. Eu volto com ideias e uma proposta pensada pra sua marca.' },
+      // Tirada a pedido dela (07/12/2026): { pergunta: 'Como peço um orçamento?', resposta: 'É só me chamar no WhatsApp ou no e-mail contando sobre o produto e o que você precisa. Eu volto com ideias e uma proposta pensada pra sua marca.' },
     ],
   },
 
