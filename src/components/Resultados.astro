@@ -1,4 +1,5 @@
 ---
+import carrossel from './resultados-carrossel.html?raw';
 // Prints reais de feedback em um carrossel editorial com visualização ampliada.
 import { Image } from 'astro:assets';
 import Cabecalho from './Cabecalho.astro';
@@ -67,6 +68,7 @@ const { titulo, numeros, prints } = c.resultados!;
     <button class="lightbox-seta lightbox-proxima" type="button" data-lightbox-next aria-label="Ver próximo print">›</button>
     <p data-lightbox-status aria-live="polite"></p>
   </dialog>
+  <Fragment set:html={carrossel} />
 </section>
 
 <style>
