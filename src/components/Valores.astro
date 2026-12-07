@@ -58,9 +58,8 @@ const linkDoPacote = (nome: string) =>
     width: 100%;
     background: var(--fundo-suave);
   }
-  /* Menos espaço entre o cartão da audiência e os pacotes (pedido dela, 07/12/2026). */
-  section.valores.secao { padding-top: 0.75rem; }
-  :global(section#publico.secao) { padding-bottom: 1.5rem; }
+  /* Espaço entre o cartão da audiência e os pacotes: o mesmo de cima do cartão (pedido dela, 07/12/2026). */
+  :global(section#publico.secao) { padding-bottom: clamp(1rem, 3vw, 2rem); }
   .conteudo { width: min(100% - 2 * clamp(1rem, 5vw, 3rem), 76rem); }
   .texto {
     max-width: 34rem;
