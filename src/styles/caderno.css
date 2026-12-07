@@ -295,8 +295,11 @@ html.tema-caderno #resultados .depoimentos-trilho {
   max-width: 60rem;
   margin-inline: auto;
 }
+/* Computador: 3 prints por linha e a última linha centralizada, pra nunca sobrar um print sozinho no canto (pedido dela, 07/12/2026). */
 @media (min-width: 760px) {
-  html.tema-caderno #resultados .depoimentos-trilho { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2.5rem 1.75rem; }
+  html.tema-caderno #resultados .depoimentos-trilho { display: flex; flex-wrap: wrap; justify-content: center; gap: 2.8rem 2rem; max-width: 62rem; }
+  html.tema-caderno #resultados .depoimentos-trilho > .print-card { flex: 0 0 calc((100% - 4rem) / 3); }
+  html.tema-caderno #resultados .print-card:nth-child(5) { transform: rotate(1.4deg) translateY(.4rem); }
 }
 html.tema-caderno #resultados .print-card {
   grid-area: auto;
