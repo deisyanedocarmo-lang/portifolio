@@ -22,10 +22,10 @@ const linkDoPacote = (nome: string) =>
               {p.etiqueta && <span class="etiqueta">{p.etiqueta}</span>}
             </div>
             <h3>{p.nome}</h3>
-            <p class="preco">{p.preco || 'Sob consulta'}</p>
+            {p.preco && <p class="preco">{p.preco}</p>}
             {p.descricao && <p class="descricao">{p.descricao}</p>}
             <a class="botao" href={linkDoPacote(p.nome)} target="_blank" rel="noopener" data-proposta={p.nome}>
-              Quero esse pacote
+              {v.botao ?? 'Quero esse pacote'}
             </a>
           </li>
         ))}
@@ -58,6 +58,9 @@ const linkDoPacote = (nome: string) =>
     width: 100%;
     background: var(--fundo-suave);
   }
+  /* Menos espaço entre o cartão da audiência e os pacotes (pedido dela, 07/12/2026). */
+  section.valores.secao { padding-top: 0.75rem; }
+  :global(section#publico.secao) { padding-bottom: 1.5rem; }
   .conteudo { width: min(100% - 2 * clamp(1rem, 5vw, 3rem), 76rem); }
   .texto {
     max-width: 34rem;
@@ -83,7 +86,8 @@ const linkDoPacote = (nome: string) =>
     display: flex;
     flex-direction: column;
     gap: 0.55rem;
-    min-height: 16.5rem;
+    /* Sem preço no cartão, a altura acompanha o conteúdo. */
+    min-height: 0;
     padding: 1.1rem 1rem 1rem;
     border: 1px solid var(--linha);
     border-radius: max(var(--raio), 16px);

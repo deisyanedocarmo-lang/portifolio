@@ -210,6 +210,7 @@ export const traducoes: Record<string, string> = {
   'Pacotes e valores': 'Packages and rates',
   Investimento: 'Investment',
   Pacotes: 'Packages',
+  'Quero conhecer esse pacote': 'I want to know more about this package',
   Destaque: 'Featured',
   'Quero esse pacote': 'I want this package',
   'Pacotes pensados para diferentes objetivos de conteúdo.': 'Packages designed for different content goals.',
