@@ -1,0 +1,34 @@
+<style>
+#contato.ct{position:relative;overflow:hidden}
+#contato .ct-grade{position:relative;display:grid;grid-template-columns:1fr;gap:2.2rem;align-items:start}
+#contato .ct-texto{position:relative;isolation:isolate;padding-top:.2rem}
+#contato .ct-texto::before{content:'';position:absolute;z-index:-1;top:-1.5rem;right:-1.25rem;width:min(62%,15rem);aspect-ratio:3/4;background:url('%BASE%fotografias/contato-notebook.webp') center 20%/cover no-repeat;opacity:.2;filter:grayscale(.35);-webkit-mask-image:linear-gradient(to left,#000 35%,transparent),linear-gradient(to bottom,#000 55%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(to left,#000 35%,transparent),linear-gradient(to bottom,#000 55%,transparent);mask-composite:intersect;pointer-events:none}
+#contato .ct-kicker{display:flex;align-items:center;gap:.7rem;margin:0;color:var(--suave);font-family:var(--f-fina,var(--f-corpo));font-size:.72rem;font-weight:500;letter-spacing:.22em;text-transform:uppercase}
+#contato .ct-kicker::before{content:'';width:1.8rem;height:1px;background:currentColor}
+#contato h2{margin:.7rem 0 0;font-size:calc(clamp(2.25rem,7vw,4.25rem)*var(--escala,1));line-height:1}
+#contato .ct-sub{max-width:30rem;margin:1.1rem 0 0;color:var(--texto);line-height:1.6}
+#contato .ct-nota{max-width:30rem;margin:.5rem 0 0;color:var(--suave);font-size:.9rem;line-height:1.55}
+#contato .ct-redes{display:grid;gap:.7rem;margin:1.8rem 0 0;padding:0;list-style:none}
+#contato .ct-redes a{display:inline-flex;align-items:center;gap:.8rem;color:var(--texto);text-decoration:none;font-size:.95rem;word-break:break-word}
+#contato .ct-redes a:hover span{color:var(--destaque)}
+#contato .ct-icone{display:grid;place-items:center;flex:0 0 2.6rem;width:2.6rem;height:2.6rem;border:1px solid var(--linha);border-radius:50%;background:var(--superficie,#fff);color:var(--marrom-profundo,#4b352b)}
+#contato .ct-icone svg{width:1.05rem;height:1.05rem}
+#contato .ct-form{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.95rem .75rem;padding:1.6rem 1.15rem 1.3rem;background:var(--papel-claro,#fff);border:1px solid var(--linha);box-shadow:var(--sombra-papel,0 10px 26px -12px rgb(75 53 43/.22))}
+#contato .ct-form::before{content:'';position:absolute;top:-.7rem;left:50%;width:4.6rem;height:1.35rem;background:rgb(214 194 178/.7);transform:translateX(-50%) rotate(-2deg)}
+#contato .ct-campo{display:grid;gap:.4rem;min-width:0}
+#contato .ct-campo.inteiro{grid-column:1/-1}
+#contato .ct-campo span{color:var(--marrom-profundo,#4b352b);font-size:.68rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+#contato .ct-campo input,#contato .ct-campo textarea{box-sizing:border-box;width:100%;min-height:3rem;padding:.7rem 1rem;border:1px solid var(--linha);border-radius:999px;background:var(--fundo-suave,#f7f5f2);color:var(--texto);font:400 1rem var(--f-corpo)}
+#contato .ct-campo textarea{min-height:6rem;border-radius:1.1rem;resize:vertical}
+#contato .ct-campo input::placeholder,#contato .ct-campo textarea::placeholder{color:#a8998e}
+#contato .ct-campo input:focus-visible,#contato .ct-campo textarea:focus-visible{outline:2px solid var(--marrom-profundo,#4b352b);outline-offset:1px;border-color:transparent}
+#contato .ct-enviar{grid-column:1/-1;justify-self:start;margin-top:.3rem}
+#contato .ct-aviso{grid-column:1/-1;margin:0;color:var(--suave);font-size:.78rem}
+@media (max-width:400px){#contato .ct-form{grid-template-columns:1fr}}
+@media (min-width:900px){
+#contato .ct-grade{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(2.5rem,6vw,5rem)}
+#contato .ct-texto::before{top:-2.5rem;right:0;width:16rem}
+#contato .ct-form{padding:2rem 1.8rem 1.6rem}
+}
+</style>
+<script>(function(){var f=document.querySelector('[data-ct-form]');if(!f)return;var a=f.querySelector('[data-ct-enviar]'),oi=f.querySelector('[data-ct-oi]');function at(){var l=[oi.textContent.trim(),''];f.querySelectorAll('input,textarea').forEach(function(c){var v=c.value.trim(),s=c.closest('label').querySelector('span');if(v&&s)l.push('*'+s.textContent.trim()+':* '+v);});a.href='https://wa.me/'+f.dataset.numero+'?text='+encodeURIComponent(l.join('\n').trim());}f.addEventListener('input',at);f.addEventListener('submit',function(e){e.preventDefault();at();});a.addEventListener('click',at);at();})();</script>

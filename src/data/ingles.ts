@@ -226,6 +226,13 @@ export const traducoes: Record<string, string> = {
   'Para explorar diferentes abordagens criativas.': 'To explore different creative approaches.',
   'Mais possibilidades para testar criativos e apresentar o produto.': 'More options to test creatives and showcase the product.',
   'Uma sequência de conteúdos para fortalecer a campanha da marca.': 'A sequence of content to strengthen the brand campaign.',
+  // Contato com formulário e cartões de formatos (07/12/2026)
+  'O formulário abre uma conversa no meu WhatsApp com a sua mensagem.': 'The form opens a WhatsApp chat with your message.',
+  'Formulário de contato': 'Contact form',
+  'Enviar pelo WhatsApp': 'Send via WhatsApp',
+  'Todos os campos são opcionais.': 'All fields are optional.',
+  'Produto, formato, prazo, objetivo da campanha...': 'Product, format, deadline, campaign goal...',
+  'Vídeos com cara de indicação de amiga, mostrando a marca na rotina real.': 'Videos that feel like a friend’s recommendation, showing the brand in everyday life.',
   // Caixinha de proposta (botão "Quero esse pacote")
   Fechar: 'Close',
   'Conte um pouco sobre a sua marca e o seu objetivo. Todos os campos são opcionais.': 'Tell me a little about your brand and your goal. All fields are optional.',

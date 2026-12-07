@@ -322,7 +322,7 @@ export default defineCreator({
     mostrar: true,
     titulo: 'Conteúdo para cada objetivo',
     lista: [
-      { nome: 'Vídeo UGC', detalhe: 'Vídeos autênticos que apresentam a marca na rotina real.' },
+      { nome: 'Vídeo UGC', detalhe: 'Vídeos com cara de indicação de amiga, mostrando a marca na rotina real.' },
       { nome: 'Conteúdo para anúncios', detalhe: 'Roteiros e cortes pensados para prender a atenção e gerar ação.' },
       { nome: 'Fotos de produto', detalhe: 'Imagens lifestyle que mostram o produto em uso, com leveza e naturalidade.' },
       { nome: 'Stories', detalhe: 'Conteúdos rápidos para apresentar novidades e criar conversa.' },

@@ -1,0 +1,39 @@
+<style>
+#entrada{display:none}
+html.com-entrada{overflow:hidden}
+html.com-entrada #entrada{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:var(--fundo-suave,#f7f5f2);cursor:pointer;transition:opacity .55s ease,transform .7s cubic-bezier(.7,0,.3,1)}
+#entrada.saindo{opacity:0;transform:translateY(-4%)}
+#entrada .en-palco{position:relative;width:min(88vw,30rem);height:min(70vh,30rem);display:grid;place-items:center}
+#entrada .en-nome{position:relative;z-index:2;margin:0;text-align:center;color:var(--marrom-profundo,#4b352b);font-family:var(--f-titulo,serif);font-weight:500;line-height:.95}
+#entrada .en-primeiro{display:block;font-size:clamp(3rem,15vw,5.6rem)}
+#entrada .en-primeiro span{display:inline-block;opacity:0;transform:translateY(.35em);animation:enLetra .45s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:calc(var(--i)*70ms)}
+#entrada .en-sobrenome{display:block;margin-top:.05em;color:var(--destaque,#8b7566);font-style:italic;font-size:clamp(2.4rem,12vw,4.4rem);opacity:0;animation:enSobe .6s ease forwards .65s}
+#entrada .en-assina{display:block;margin-top:1rem;color:var(--suave,#787674);font-family:var(--f-fina,var(--f-corpo,sans-serif));font-size:.7rem;font-weight:500;letter-spacing:.32em;text-transform:uppercase;opacity:0;animation:enSobe .6s ease forwards .95s}
+#entrada .en-foto{position:absolute;z-index:1;width:clamp(5.4rem,24vw,8rem);margin:0;padding:.35rem .35rem 1.3rem;background:#fff;box-shadow:0 1px 2px #4b352b14,0 14px 30px -14px #4b352b55;opacity:0;animation:enCai .7s cubic-bezier(.2,.8,.25,1) forwards}
+#entrada .en-foto::before{content:'';position:absolute;top:-.55rem;left:50%;width:2.8rem;height:1rem;background:rgb(214 194 178/.75);transform:translateX(-50%) rotate(-3deg)}
+#entrada .en-foto img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+#entrada .f1{top:0;left:0;--r:-8deg;animation-delay:.75s}
+#entrada .f2{top:4%;right:0;--r:7deg;animation-delay:.9s}
+#entrada .f3{bottom:0;left:50%;margin-left:calc(clamp(5.4rem,24vw,8rem)/-2);--r:-3deg;animation-delay:1.05s}
+@media (min-width:700px){#entrada .en-palco{height:min(88vh,40rem)}}
+@keyframes enLetra{to{opacity:1;transform:none}}
+@keyframes enSobe{from{opacity:0;transform:translateY(.4rem)}to{opacity:1;transform:none}}
+@keyframes enCai{from{opacity:0;transform:translateY(-2.5rem) rotate(calc(var(--r) - 10deg)) scale(1.05)}to{opacity:1;transform:rotate(var(--r))}}
+html.menu-auto .barra{position:fixed!important;top:0;left:0;right:0;z-index:60;transform:translateY(-110%);transition:transform .35s ease}
+html.menu-auto.menu-visivel .barra,html.menu-auto .barra:focus-within{transform:none}
+</style>
+<div id="entrada" aria-hidden="true">
+<div class="en-palco">
+<figure class="en-foto f1"><img src="%BASE%fotografias/retrato-beleza-mini.webp" alt=""></figure>
+<figure class="en-foto f2"><img src="%BASE%fotografias/retrato-acessorios-mini.webp" alt=""></figure>
+<figure class="en-foto f3"><img src="%BASE%fotografias/cuidados-cabelos-mini.webp" alt=""></figure>
+<p class="en-nome"><span class="en-primeiro"><span style="--i:0">D</span><span style="--i:1">e</span><span style="--i:2">i</span><span style="--i:3">s</span><span style="--i:4">y</span><span style="--i:5">a</span><span style="--i:6">n</span><span style="--i:7">e</span></span><span class="en-sobrenome">Borges</span><span class="en-assina">Creator UGC</span></p>
+</div>
+</div>
+<script>(function(){var h=document.documentElement,k='entrada-vista-v1',ver=false;
+try{ver=!localStorage.getItem(k)&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash;}catch(e){}
+if(ver){h.classList.add('com-entrada');try{localStorage.setItem(k,'1')}catch(e){}
+var fim=function(){var el=document.getElementById('entrada');if(!el||el.classList.contains('saindo'))return;el.classList.add('saindo');setTimeout(function(){h.classList.remove('com-entrada');el.remove();},600);};
+setTimeout(fim,2300);document.addEventListener('click',function c(e){if(e.target.closest&&e.target.closest('#entrada')){fim();document.removeEventListener('click',c);}});}
+h.classList.add('menu-auto');var marca=function(){h.classList.toggle('menu-visivel',scrollY>80);};marca();addEventListener('scroll',marca,{passive:true});
+addEventListener('hashchange',function(){h.classList.add('menu-visivel');});})();</script>

@@ -18,6 +18,7 @@ import CampanhaEspecial from './CampanhaEspecial.astro';
 import { c, caminho, linkDeContato, linkPrincipal, videosDaGrade, type Visual } from '../lib/site';
 import PreviewEditor from './PreviewEditor.astro';
 import Idioma from './Idioma.astro';
+import Entrada from './Entrada.astro';
 
 interface Props {
   visual?: Visual;
@@ -62,6 +63,7 @@ const secoes = [
 ---
 
 <Base visual={visual} indexar={indexar} rota={paginaCampanha || paraPlataformas ? undefined : ''}>
+  {!paginaCampanha && !paraPlataformas && <Entrada />}
   <div class="faixa-rolante" aria-label="Mensagem e contato">
     <div class="faixa-movimento">
       {[0, 1, 2, 3].map((item) => (
