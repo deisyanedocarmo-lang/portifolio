@@ -121,7 +121,8 @@ var ini=Date.now(),min=matchMedia('(min-width:900px)').matches?3800:2300,falta=3
 #contato.ct{position:relative;overflow:hidden}
 #contato .ct-grade{position:relative;display:grid;grid-template-columns:1fr;gap:2.2rem;align-items:start}
 #contato .ct-texto{position:relative;isolation:isolate;padding-top:.2rem}
-#contato .ct-texto::before{content:'';position:absolute;z-index:-1;top:-1.5rem;right:-1.25rem;width:min(62%,15rem);aspect-ratio:3/4;background:url('/portifolio/fotografias/contato-notebook.webp') center 20%/cover no-repeat;opacity:.38;filter:grayscale(.15);-webkit-mask-image:linear-gradient(to left,#000 35%,transparent),linear-gradient(to bottom,#000 55%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(to left,#000 35%,transparent),linear-gradient(to bottom,#000 55%,transparent);mask-composite:intersect;pointer-events:none}
+#contato .ct-texto::before{content:'';position:absolute;z-index:-1;top:-1.5rem;right:-1.25rem;width:min(62%,15rem);aspect-ratio:3/4;background:url('/portifolio/fotografias/contato-notebook.webp') center 20%/cover no-repeat;opacity:.62;filter:none;-webkit-mask-image:linear-gradient(to left,#000 55%,transparent),linear-gradient(to bottom,transparent,#000 14%,#000 65%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(to left,#000 55%,transparent),linear-gradient(to bottom,transparent,#000 14%,#000 65%,transparent);mask-composite:intersect;pointer-events:none}
+#contato .ct-texto h2,#contato .ct-sub,#contato .ct-nota,#contato .ct-kicker{text-shadow:0 0 14px #fff,0 0 4px #fff}
 #contato .ct-kicker{display:flex;align-items:center;gap:.7rem;margin:0;color:var(--suave);font-family:var(--f-fina,var(--f-corpo));font-size:.72rem;font-weight:500;letter-spacing:.22em;text-transform:uppercase}
 #contato .ct-kicker::before{content:'';width:1.8rem;height:1px;background:currentColor}
 #contato h2{margin:.7rem 0 0;font-size:calc(clamp(2.25rem,7vw,4.25rem)*var(--escala,1));line-height:1}
