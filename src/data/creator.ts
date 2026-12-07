@@ -293,7 +293,7 @@ export default defineCreator({
   // Cada pacote tem um botão que abre o WhatsApp já falando daquele pacote.
   valores: {
     mostrar: true,
-    titulo: 'Pacotes',
+    titulo: 'Investimento',
     // Opcional: uma frase antes dos pacotes.
     texto: 'Pacotes pensados para diferentes objetivos de conteúdo.',
     pacotes: [
