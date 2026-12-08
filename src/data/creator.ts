@@ -91,6 +91,15 @@ export default defineCreator({
     previaAutomatica: false,
     lista: [
       {
+        arquivo: 'raid-essencial-multi-insetos.mp4',
+        capa: 'raid-essencial-multi-insetos-capa.jpg',
+        marca: 'Raid Essencial',
+        formato: 'Problema e solução',
+        nicho: 'Casa',
+        duracao: '0:24',
+        autoral: true,
+      },
+      {
         arquivo: 'sandalia-dourada-domidona.mp4',
         capa: 'sandalia-dourada-domidona-capa.jpg',
         marca: 'Domidona',

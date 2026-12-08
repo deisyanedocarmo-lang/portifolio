@@ -57,6 +57,8 @@ export const traducoes: Record<string, string> = {
   Casa: 'Home',
   'Detalhes do produto': 'Product details',
   Demonstração: 'Demo',
+  'Problema e solução': 'Problem and solution',
+  'Conteúdo autoral': 'Original content',
   'Rotina de haircare': 'Haircare routine',
   'Cafeteira Electrolux': 'Electrolux coffee maker',
   'Cuidados capilares': 'Hair care',
