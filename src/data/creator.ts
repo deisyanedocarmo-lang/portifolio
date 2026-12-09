@@ -322,10 +322,10 @@ export default defineCreator({
       // preco: valores escondidos a pedido dela (07/12/2026). Para mostrar de novo, escreva o preço,
       // ex.: preco: 'R$ 300,00' (os dela eram 300, 550, 650 e 950). Vazio = sem preço no cartão.
       // etiqueta (opcional): destaca visualmente um pacote.
-      { nome: '1 vídeo + 2 fotos', detalhe: 'Pacote 01 · Primeiro teste', preco: '', descricao: 'Para conhecer meu trabalho e testar o formato UGC.' },
-      { nome: '2 vídeos + 3 fotos', detalhe: 'Pacote 02 · Comparar criativos', preco: '', descricao: 'Para explorar diferentes abordagens criativas.' },
-      { nome: '3 vídeos + 6 fotos', detalhe: 'Pacote 03 · Avançado', preco: '', descricao: 'Mais possibilidades para testar criativos e apresentar o produto.', etiqueta: 'Destaque' },
-      { nome: '4 vídeos + 8 fotos', detalhe: 'Pacote 04 · Campanha', preco: '', descricao: 'Uma sequência de conteúdos para fortalecer a campanha da marca.' },
+      { nome: '1 vídeo + 2 fotos', detalhe: 'Pacote 01', preco: '', descricao: 'Para conhecer meu trabalho e testar o formato UGC.' },
+      { nome: '2 vídeos + 3 fotos', detalhe: 'Pacote 02', preco: '', descricao: 'Para explorar diferentes abordagens criativas.' },
+      { nome: '3 vídeos + 6 fotos', detalhe: 'Pacote 03', preco: '', descricao: 'Mais possibilidades para testar criativos e apresentar o produto.', etiqueta: 'Destaque' },
+      { nome: '4 vídeos + 8 fotos', detalhe: 'Pacote 04', preco: '', descricao: 'Uma sequência de conteúdos para fortalecer a campanha da marca.' },
     ],
     // Extras escondidos a pedido dela (07/12/2026): por enquanto só os pacotes aparecem.
     // Para voltar a mostrar, tire as duas barras do começo das linhas.
