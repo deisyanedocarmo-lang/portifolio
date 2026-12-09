@@ -249,6 +249,7 @@ export default defineCreator({
     numeros: [],
     // Prints de feedback: o arquivo vai em src/imagens.
     prints: [
+      { imagem: 'feedback-leveza.jpeg', legenda: 'Print de feedback real recebido de uma marca.' },
       { imagem: 'feedback-briefing.jpeg', legenda: 'Print de feedback real recebido por mensagem.' },
       { imagem: 'feedback-criatividade.jpeg', legenda: 'Print de feedback real recebido por mensagem.' },
       { imagem: 'feedback-adoramos.jpeg', legenda: 'Print de feedback real recebido por mensagem.' },
