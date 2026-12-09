@@ -84,7 +84,7 @@ export default defineCreator({
   // A ordem aqui é a ordem no site.
   videos: {
     mostrar: true,
-    titulo: 'Vídeos',
+    titulo: 'Meus conteúdos',
     // Opcional: uma frase antes dos vídeos.
     texto: 'Vídeos curtos para anúncio e redes sociais, separados por nicho.',
     // Os vídeos ficam na capa até a pessoa tocar para assistir.

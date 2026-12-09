@@ -18,6 +18,7 @@ export const traducoes: Record<string, string> = {
   'Seções do portfólio': 'Portfolio sections',
   Feedbacks: 'Feedback',
   Vídeos: 'Videos',
+  'Meus conteúdos': 'My content',
   Fotos: 'Photos',
   Formatos: 'Formats',
   Processo: 'Process',
