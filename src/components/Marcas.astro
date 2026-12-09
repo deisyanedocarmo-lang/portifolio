@@ -6,8 +6,8 @@ import { c } from '../lib/site';
 const marcas = c.marcas!;
 ---
 
-<section class="secao recuo marcas-trabalhadas" id="marcas" aria-labelledby="marcas-titulo">
-  <h2 class="rotulo-marcas" id="marcas-titulo">{marcas.titulo}</h2>
+{/* Título "Marcas trabalhadas" tirado a pedido dela (09/12/2026): só os logos aparecem. */}
+<section class="secao recuo marcas-trabalhadas" id="marcas" aria-label={marcas.titulo}>
   <div class="faixa-marcas" tabindex="0" aria-label="Logos das marcas com quem já trabalhei">
     <ul class="cartoes" data-brand-track>
       {marcas.lista.map((m) => (
