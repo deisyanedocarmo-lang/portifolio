@@ -97,7 +97,6 @@ export default defineCreator({
         formato: 'Problema e solução',
         nicho: 'Casa',
         duracao: '0:24',
-        autoral: true,
       },
       {
         arquivo: 'sandalia-dourada-domidona.mp4',
