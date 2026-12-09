@@ -1,5 +1,6 @@
 ---
 import carrossel from './resultados-carrossel.html?raw';
+import depoimentosTexto from './depoimentos-texto.html?raw';
 // Prints reais de feedback em um carrossel editorial com visualização ampliada.
 import { Image } from 'astro:assets';
 import Cabecalho from './Cabecalho.astro';
@@ -31,6 +32,7 @@ const { titulo, numeros, prints } = c.resultados!;
             data-testimonial-slide
             data-preview-media-key={`resultados-print-${index}-${print.legenda.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`}
             data-testimonial-id={`print-${index}`}
+            data-texto={print.texto || undefined}
             data-testimonial-brand={print.marca || undefined}
             data-testimonial-date={print.data || undefined}
           >
@@ -69,6 +71,7 @@ const { titulo, numeros, prints } = c.resultados!;
     <p data-lightbox-status aria-live="polite"></p>
   </dialog>
   <Fragment set:html={carrossel} />
+  <Fragment set:html={depoimentosTexto} />
 </section>
 
 <style>

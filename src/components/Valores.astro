@@ -1,6 +1,7 @@
 ---
 // Valores: pacotes com preço (cada um com botão para o WhatsApp) e itens avulsos.
 import Cabecalho from './Cabecalho.astro';
+import pacotesVisor from './pacotes-visor.html?raw';
 import { c, linkDeContato, linkPrincipal } from '../lib/site';
 
 const v = c.valores!;
@@ -49,7 +50,7 @@ const linkDoPacote = (nome: string) =>
   }
   {v.observacao && <p class="observacao">{v.observacao}</p>}
   </div>
-
+  <Fragment set:html={pacotesVisor} />
 </section>
 
 

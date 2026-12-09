@@ -87,6 +87,8 @@ export default defineCreator({
     titulo: 'Meus conteúdos',
     // Opcional: uma frase antes dos vídeos.
     texto: 'Vídeos curtos para anúncio e redes sociais, separados por nicho.',
+    // Abas: "categoria" é a aba principal (Beleza e bem-estar, Casa, Moda e lifestyle, Tech) e
+    // "nicho" é o subnicho que aparece embaixo (pedido dela, 09/12/2026). Use sempre os mesmos nomes.
     // Os vídeos ficam na capa até a pessoa tocar para assistir.
     previaAutomatica: false,
     lista: [
@@ -95,7 +97,8 @@ export default defineCreator({
         capa: 'raid-essencial-multi-insetos-capa.jpg',
         marca: 'Raid Essencial',
         formato: 'Problema e solução',
-        nicho: 'Casa',
+        categoria: 'Casa',
+        nicho: 'Limpeza',
         duracao: '0:24',
       },
       {
@@ -103,7 +106,8 @@ export default defineCreator({
         capa: 'sandalia-dourada-domidona-capa.jpg',
         marca: 'Domidona',
         formato: 'Detalhes do produto',
-        nicho: 'Moda',
+        categoria: 'Moda e lifestyle',
+        nicho: 'Calçados',
         duracao: '0:32',
       },
       {
@@ -111,7 +115,8 @@ export default defineCreator({
         capa: 'unboxing-lark-a1-hollyland-capa.jpg',
         marca: 'Hollyland Lark A1',
         formato: 'Unboxing',
-        nicho: 'Tech',
+        categoria: 'Tech',
+        nicho: 'Acessórios de gravação',
         duracao: '0:28',
       },
       {
@@ -119,6 +124,7 @@ export default defineCreator({
         capa: 'garrafa-triton-capa.jpg',
         marca: 'Triton',
         formato: 'Review',
+        categoria: 'Beleza e bem-estar',
         nicho: 'Fitness',
         duracao: '0:32',
       },
@@ -127,7 +133,8 @@ export default defineCreator({
         capa: 'epoca-black-friday-capa.jpg',
         marca: 'Época Cosméticos',
         formato: 'Black Friday',
-        nicho: 'Beleza',
+        categoria: 'Beleza e bem-estar',
+        nicho: 'Cosméticos',
         duracao: '0:26',
       },
       {
@@ -135,7 +142,8 @@ export default defineCreator({
         capa: 'camiseta-rosa-capa.jpg',
         marca: 'Amocianitas',
         formato: 'Review',
-        nicho: 'Moda',
+        categoria: 'Moda e lifestyle',
+        nicho: 'Roupas',
         duracao: '0:28',
       },
       {
@@ -143,7 +151,8 @@ export default defineCreator({
         capa: 'look-lifestyle-moda-capa-v3.jpg',
         marca: 'Sandália',
         formato: 'Lifestyle',
-        nicho: 'Moda',
+        categoria: 'Moda e lifestyle',
+        nicho: 'Calçados',
         duracao: '0:33',
       },
       {
@@ -151,7 +160,8 @@ export default defineCreator({
         capa: 'cafe-cafeteira-capa.jpg',
         marca: 'Cafeteira Electrolux',
         formato: 'Demonstração',
-        nicho: 'Casa',
+        categoria: 'Casa',
+        nicho: 'Cozinha',
         duracao: '0:18',
       },
       {
@@ -159,6 +169,7 @@ export default defineCreator({
         capa: 'rotina-autocuidado-capa.jpg',
         marca: 'Cuidados capilares',
         formato: 'Rotina de haircare',
+        categoria: 'Beleza e bem-estar',
         nicho: 'Haircare',
         duracao: '0:23',
       },
@@ -247,14 +258,15 @@ export default defineCreator({
     mostrar: true,
     titulo: 'O que as marcas dizem',
     numeros: [],
-    // Prints de feedback: o arquivo vai em src/imagens.
+    // Prints de feedback: o arquivo vai em src/imagens. "texto" é o depoimento escrito igual ao print:
+    // aparece no cartão com 5 estrelas e o botão "Ver print" abre o print (pedido dela, 09/12/2026).
     prints: [
-      { imagem: 'feedback-leveza.jpeg', legenda: 'Print de feedback real recebido de uma marca.' },
-      { imagem: 'feedback-briefing.jpeg', legenda: 'Print de feedback real recebido por mensagem.' },
-      { imagem: 'feedback-criatividade.jpeg', legenda: 'Print de feedback real recebido por mensagem.' },
-      { imagem: 'feedback-adoramos.jpeg', legenda: 'Print de feedback real recebido por mensagem.' },
-      { imagem: 'feedback-aprovado.jpeg', legenda: 'Print de feedback real recebido por mensagem.' },
-      { imagem: 'feedback-aprovadissimo.jpeg', legenda: 'Print de feedback real recebido por mensagem.' },
+      { imagem: 'feedback-leveza.jpeg', legenda: 'Print de feedback real recebido de uma marca.', texto: 'Seu conteúdo tem uma leveza que adoramos! Você consegue apresentar o produto de forma natural, mantendo-o em evidência e tornando o vídeo super agradável de assistir. Além disso, é uma UGC muito dedicada, organizada e sempre comprometida com os prazos. É muito bom contar com você nas nossas campanhas!' },
+      { imagem: 'feedback-briefing.jpeg', legenda: 'Print de feedback real recebido por mensagem.', texto: 'Seguiu todas as orientações do briefing, cumpriu o prazo combinado e demonstrou muito profissionalismo durante toda a campanha. É muito bom trabalhar com pessoas tão comprometidas e cuidadosas em cada etapa!' },
+      { imagem: 'feedback-criatividade.jpeg', legenda: 'Print de feedback real recebido por mensagem.', texto: 'Amamos a criatividade na execução! O conteúdo ficou leve, fluido e os takes externos valorizaram muito a proposta.' },
+      { imagem: 'feedback-adoramos.jpeg', legenda: 'Print de feedback real recebido por mensagem.', texto: 'Adoramosssssssssssss' },
+      { imagem: 'feedback-aprovado.jpeg', legenda: 'Print de feedback real recebido por mensagem.', texto: 'Ameiii aprovado!!!' },
+      { imagem: 'feedback-aprovadissimo.jpeg', legenda: 'Print de feedback real recebido por mensagem.', texto: 'Aprovadissimoooo' },
     ],
     depoimentos: [],
   },

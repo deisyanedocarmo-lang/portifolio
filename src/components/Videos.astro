@@ -2,6 +2,7 @@
 // Grade única de vídeos com filtros por nicho; todos aparecem inicialmente.
 import Cabecalho from './Cabecalho.astro';
 import VideoCard from './VideoCard.astro';
+import videosAbas from './videos-abas.html?raw';
 import { c, videosDaGrade, chaveDoNicho } from '../lib/site';
 
 const v = c.videos!;
@@ -23,11 +24,12 @@ const nichos = [...new Map(
   </nav>
   <ul class="grade">
     {videosDaGrade.map((video) => (
-      <li data-video-item data-nicho={video.nicho ? chaveDoNicho(video.nicho) : 'outros'}>
+      <li data-video-item data-nicho={video.nicho ? chaveDoNicho(video.nicho) : 'outros'} data-categoria={video.categoria || undefined} data-nicho-label={video.nicho || undefined}>
         <VideoCard video={video} />
       </li>
     ))}
   </ul>
+  <Fragment set:html={videosAbas} />
 </section>
 
 <script>

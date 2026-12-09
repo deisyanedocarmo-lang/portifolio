@@ -1,0 +1,47 @@
+<!-- "Investimento": cada pacote parece a tela da câmera gravando (visor com cantinhos, REC e bateria),
+     e o que vem no pacote aparece com ícone de vídeo e de foto (pedido dela, 09/12/2026).
+     Os textos continuam vindo de "valores" em src/data/creator.ts. -->
+<style>
+html.tema-caderno #valores .pacotes{gap:1.1rem}
+html.tema-caderno #valores .pacote.pv{position:relative;gap:.7rem;padding:1.35rem 1.35rem 1.25rem;border:1px solid rgb(75 53 43/.14);border-radius:18px;background-color:#fff;
+background-image:linear-gradient(90deg,transparent calc(33.33% - .5px),rgb(75 53 43/.05) calc(33.33% - .5px),rgb(75 53 43/.05) calc(33.33% + .5px),transparent calc(33.33% + .5px),transparent calc(66.66% - .5px),rgb(75 53 43/.05) calc(66.66% - .5px),rgb(75 53 43/.05) calc(66.66% + .5px),transparent calc(66.66% + .5px)),linear-gradient(180deg,transparent calc(33.33% - .5px),rgb(75 53 43/.05) calc(33.33% - .5px),rgb(75 53 43/.05) calc(33.33% + .5px),transparent calc(33.33% + .5px),transparent calc(66.66% - .5px),rgb(75 53 43/.05) calc(66.66% - .5px),rgb(75 53 43/.05) calc(66.66% + .5px),transparent calc(66.66% + .5px));
+box-shadow:0 10px 30px -14px rgb(75 53 43/.25);transition:transform .25s ease,box-shadow .25s ease}
+html.tema-caderno #valores .pacote.pv:hover{transform:translateY(-3px);box-shadow:0 16px 36px -14px rgb(75 53 43/.32)}
+#valores .pv-cantos{position:absolute;inset:.6rem;pointer-events:none;--c:rgb(75 53 43/.45);
+background:linear-gradient(var(--c),var(--c)) 0 0/16px 1.5px,linear-gradient(var(--c),var(--c)) 0 0/1.5px 16px,linear-gradient(var(--c),var(--c)) 100% 0/16px 1.5px,linear-gradient(var(--c),var(--c)) 100% 0/1.5px 16px,linear-gradient(var(--c),var(--c)) 0 100%/16px 1.5px,linear-gradient(var(--c),var(--c)) 0 100%/1.5px 16px,linear-gradient(var(--c),var(--c)) 100% 100%/16px 1.5px,linear-gradient(var(--c),var(--c)) 100% 100%/1.5px 16px;background-repeat:no-repeat}
+#valores .pv-barra{display:flex;align-items:center;justify-content:space-between;gap:.6rem;color:var(--suave);font-family:var(--f-fina,var(--f-corpo));font-size:.66rem;letter-spacing:.18em}
+#valores .pv-rec{display:inline-flex;align-items:center;gap:.45rem;font-weight:500}
+#valores .pv-ponto{width:.5rem;height:.5rem;border-radius:50%;background:#C4704F;animation:pv-pisca 1.6s ease-in-out infinite}
+#valores .pv-bateria{display:inline-flex;align-items:center;gap:.45rem}
+#valores .pv-bateria i{position:relative;display:inline-block;width:1.25rem;height:.6rem;border:1.2px solid currentColor;border-radius:2px}
+#valores .pv-bateria i::before{content:'';position:absolute;inset:1.5px;right:var(--vazio,30%);background:currentColor;border-radius:1px}
+#valores .pv-bateria i::after{content:'';position:absolute;top:50%;right:-3.5px;width:2px;height:.28rem;margin-top:-.14rem;background:currentColor;border-radius:0 1px 1px 0}
+#valores .pv-itens{display:flex;flex-wrap:wrap;gap:.5rem;margin:.15rem 0 .1rem}
+#valores .pv-item{display:inline-flex;align-items:center;gap:.5rem;padding:.5rem .85rem .5rem .6rem;border:1px solid rgb(75 53 43/.16);border-radius:999px;background:#FAF6F0;color:var(--cafe,#4B352B);font-family:var(--fonte-bodoni),serif;font-size:1.12rem;line-height:1}
+#valores .pv-item svg{width:1.15rem;height:1.15rem;flex:0 0 auto}
+#valores .pv-item b{font-weight:600}
+#valores .pv .pv-titulo-oculto{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+html.tema-caderno #valores .pacote.pv.destacado{border-color:var(--cafe,#4B352B);background-color:var(--cafe,#4B352B);color:#FAF6F0;
+background-image:linear-gradient(90deg,transparent calc(33.33% - .5px),rgb(255 255 255/.07) calc(33.33% - .5px),rgb(255 255 255/.07) calc(33.33% + .5px),transparent calc(33.33% + .5px),transparent calc(66.66% - .5px),rgb(255 255 255/.07) calc(66.66% - .5px),rgb(255 255 255/.07) calc(66.66% + .5px),transparent calc(66.66% + .5px)),linear-gradient(180deg,transparent calc(33.33% - .5px),rgb(255 255 255/.07) calc(33.33% - .5px),rgb(255 255 255/.07) calc(33.33% + .5px),transparent calc(33.33% + .5px),transparent calc(66.66% - .5px),rgb(255 255 255/.07) calc(66.66% - .5px),rgb(255 255 255/.07) calc(66.66% + .5px),transparent calc(66.66% + .5px))}
+#valores .pv.destacado .pv-cantos{--c:rgb(255 255 255/.55)}
+#valores .pv.destacado .pv-barra{color:rgb(250 246 240/.75)}
+#valores .pv.destacado .pv-item{border-color:rgb(255 255 255/.22);background:rgb(255 255 255/.08);color:#FAF6F0}
+@keyframes pv-pisca{50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){#valores .pv-ponto{animation:none}html.tema-caderno #valores .pacote.pv:hover{transform:none}}
+@media (min-width:760px) and (max-width:1099px){html.tema-caderno #valores .pacotes{grid-template-columns:repeat(2,1fr)}}
+</style>
+<script>(function(){var s=document.getElementById('valores');if(!s)return;var en=document.documentElement.lang==='en';
+var NS='http://www.w3.org/2000/svg';
+var icone=function(tipo){var v=document.createElementNS(NS,'svg');v.setAttribute('viewBox','0 0 24 24');v.setAttribute('fill','none');v.setAttribute('stroke','currentColor');v.setAttribute('stroke-width','1.5');v.setAttribute('stroke-linecap','round');v.setAttribute('stroke-linejoin','round');v.setAttribute('aria-hidden','true');
+v.innerHTML=tipo==='v'?'<rect x="2.5" y="6" width="13" height="12" rx="2.5"/><path d="M15.5 10.2l5-3v9.6l-5-3"/>':'<path d="M4 8.5h3l1.6-2.5h6.8L17 8.5h3a1.5 1.5 0 0 1 1.5 1.5v8A1.5 1.5 0 0 1 20 19.5H4A1.5 1.5 0 0 1 2.5 18v-8A1.5 1.5 0 0 1 4 8.5z"/><circle cx="12" cy="13.5" r="3.3"/>';return v;};
+[].forEach.call(s.querySelectorAll('.pacote'),function(p,i){if(p.classList.contains('pv'))return;var h=p.querySelector('h3');if(!h)return;
+var sc=p.getAttributeNames().find(function(n){return n.indexOf('data-astro-cid-')===0;});var mk=function(t,c,x){var e=document.createElement(t);e.className=c;if(x)e.textContent=x;if(sc)e.setAttribute(sc,'');return e;};
+var cantos=mk('span','pv-cantos');cantos.setAttribute('aria-hidden','true');
+var barra=mk('div','pv-barra');barra.setAttribute('aria-hidden','true');var rec=mk('span','pv-rec');rec.appendChild(mk('span','pv-ponto'));rec.appendChild(document.createTextNode('REC  00:0'+(i+1)));
+var bat=mk('span','pv-bateria');bat.appendChild(document.createTextNode('100%'));var ib=mk('i','');ib.style.setProperty('--vazio','8%');bat.appendChild(ib);barra.appendChild(rec);barra.appendChild(bat);
+var t=h.textContent,mv=t.match(/(\d+)\s*(v[ií]deos?|videos?)/i),mf=t.match(/(\d+)\s*(fotos?|photos?)/i);
+p.insertBefore(cantos,p.firstChild);p.insertBefore(barra,cantos.nextSibling);
+if(mv||mf){var itens=mk('div','pv-itens');itens.setAttribute('aria-hidden','true');
+[[mv,'v'],[mf,'f']].forEach(function(par){if(!par[0])return;var it=mk('span','pv-item');it.appendChild(icone(par[1]));var b=mk('b','',par[0][1]);it.appendChild(b);it.appendChild(document.createTextNode(' '+par[0][2].toLowerCase()));itens.appendChild(it);});
+h.classList.add('pv-titulo-oculto');h.parentNode.insertBefore(itens,h.nextSibling);}
+p.classList.add('pv');});})();</script>

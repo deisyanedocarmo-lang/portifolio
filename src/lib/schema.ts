@@ -93,6 +93,8 @@ const video = z
         'o campo "autoral" do {item} precisa ser true ou false, sem aspas',
       ),
     ).optional(),
+    // Aba principal em "Meus conteúdos" (ex.: 'Beleza e bem-estar'); o nicho vira o subnicho embaixo.
+    categoria: opcional,
     nicho: opcional,
     campanha: opcional,
   })
@@ -180,6 +182,8 @@ export const esquema = z
       prints: z.array(z.strictObject({
         imagem: imagem('do print'),
         legenda: texto('faltou a descrição acessível do {item}'),
+        // Texto do depoimento, escrito igual ao print. Aparece no cartão com 5 estrelas e "Ver print".
+        texto: opcional,
         marca: opcional,
         logo: imagem('do logo da marca').optional(),
         data: opcional,

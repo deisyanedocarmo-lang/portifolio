@@ -1,0 +1,35 @@
+<!-- "O que as marcas dizem" com o depoimento escrito, 5 estrelas e "Ver print" (pedido dela, 09/12/2026).
+     O texto de cada cartão vem do campo "texto" de cada print em src/data/creator.ts.
+     O print continua no cartão (escondido) e abre ampliado quando a marca toca em "Ver print". -->
+<style>
+html.tema-caderno #resultados .print-card.dt-pronto{display:flex;flex-direction:column;gap:.85rem;padding:1.5rem 1.4rem 1.3rem;background:#fff;text-align:left}
+html.tema-caderno #resultados .print-card.dt-pronto .print-moldura{display:none!important}
+/* Cartões retos pra ler bem; só a fitinha e o clipe ficam tortinhos. */
+html.tema-caderno #resultados .print-card.dt-pronto,html.tema-caderno #resultados .print-card.dt-pronto:hover{transform:none!important}
+#resultados .dt-aspas{margin:0;color:var(--nude,#D6C2B2);font-family:var(--fonte-bodoni),serif;font-size:3.2rem;font-style:italic;line-height:.6;height:1.6rem}
+#resultados .dt-linha{display:flex;align-items:center;justify-content:space-between;gap:.8rem;padding-top:.75rem;border-top:1px solid rgb(75 53 43/.12)}
+#resultados .dt-estrelas{color:#C9A15B;font-size:.9rem;letter-spacing:.12em;line-height:1}
+#resultados .dt-ver{padding:0;border:0;background:none;color:var(--cafe,#4B352B);font-family:var(--f-fina,var(--f-corpo));font-size:.74rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;text-decoration:underline;text-underline-offset:.25em;cursor:pointer}
+#resultados .dt-ver:hover{color:var(--destaque)}
+#resultados .dt-ver:focus-visible{outline:2px solid var(--cafe,#4B352B);outline-offset:3px}
+#resultados .dt-texto{flex:1;margin:0;color:var(--texto);font-size:.98rem;line-height:1.65}
+#resultados .dt-autor{margin:0;color:var(--suave);font-family:var(--f-fina,var(--f-corpo));font-size:.7rem;letter-spacing:.16em;text-transform:uppercase}
+@media (min-width:760px){
+html.tema-caderno #resultados .depoimentos-trilho{align-items:stretch!important}
+html.tema-caderno #resultados .print-card.dt-pronto{min-height:15rem}
+}
+@media (max-width:759px){
+html.tema-caderno #resultados .print-card.dt-pronto{min-height:17rem}
+}
+</style>
+<script>(function(){var s=document.getElementById('resultados');if(!s)return;var en=document.documentElement.lang==='en';
+s.querySelectorAll('.print-card[data-texto]').forEach(function(card){if(card.classList.contains('dt-pronto'))return;
+var img=card.querySelector('.print-imagem');var el=function(t,c,x){var e=document.createElement(t);e.className=c;if(x)e.textContent=x;return e;};
+var aspas=el('p','dt-aspas','“');aspas.setAttribute('aria-hidden','true');
+var linha=el('div','dt-linha');var est=el('span','dt-estrelas','★★★★★');est.setAttribute('role','img');est.setAttribute('aria-label',en?'5 stars':'5 estrelas');
+var ver=el('button','dt-ver',en?'See screenshot':'Ver print');ver.type='button';ver.setAttribute('aria-label',en?'See the conversation screenshot':'Ver o print da conversa');
+ver.addEventListener('click',function(){if(img)img.click();});linha.appendChild(est);linha.appendChild(ver);
+var txt=el('blockquote','dt-texto','“'+card.dataset.texto+'”');var autor=el('p','dt-autor',card.dataset.testimonialBrand||(en?'Partner brand':'Marca parceira'));
+var sc=card.getAttributeNames().find(function(n){return n.indexOf('data-astro-cid-')===0;});
+[aspas,linha,est,ver,txt,autor].forEach(function(e){if(sc)e.setAttribute(sc,'');});
+card.appendChild(aspas);card.appendChild(linha);card.appendChild(txt);card.appendChild(autor);card.classList.add('dt-pronto');});})();</script>
