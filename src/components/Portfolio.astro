@@ -76,7 +76,8 @@ const secoes = [
   </div>
   <header class="barra">
     <div class="recuo conteudo-barra">
-      <a class="nome" href={paginaCampanha ? '/' : '#'}>{nomePrincipal}{sobrenome.length > 0 && <span class="sobrenome"> {sobrenome.join(' ')}</span>}</a>
+      {/* Logo "DB" no lugar do nome escrito (pedido dela, 09/12/2026). */}
+      <a class="nome logo-db" href={paginaCampanha ? '/' : '#'} aria-label={c.topo.nome}><span aria-hidden="true">{nomePrincipal.charAt(0)}</span><span class="db-b" aria-hidden="true">{(sobrenome[sobrenome.length - 1] ?? '').charAt(0)}</span></a>
       <Idioma />
       <details class="menu-mobile">
         <summary>Menu <span aria-hidden="true">⌄</span></summary>

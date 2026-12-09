@@ -94,6 +94,9 @@ html.tema-caderno .barra .nome {
 @media (max-width: 420px) {
   html.tema-caderno .barra .nome { font-size: 0.95rem; letter-spacing: 0.08em; }
 }
+/* Só as iniciais "DB", como logo (pedido dela, 09/12/2026). */
+html.tema-caderno .barra .nome.logo-db { display: inline-flex; align-items: baseline; font-size: 1.75rem; letter-spacing: -0.06em; text-transform: none; line-height: 1; }
+html.tema-caderno .barra .nome.logo-db .db-b { margin-left: -0.08em; color: var(--cafe-suave); }
 html.tema-caderno .barra .assinatura { font-style: normal; font-family: var(--f-fina); font-size: 0.7rem; letter-spacing: 0.2em; }
 html.tema-caderno nav a,
 html.tema-caderno .links-mobile a { font-family: var(--f-fina); font-weight: 400; letter-spacing: 0.16em; }
