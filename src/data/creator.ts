@@ -264,7 +264,8 @@ export default defineCreator({
       { imagem: 'feedback-leveza.jpeg', legenda: 'Print de feedback real recebido de uma marca.', texto: 'Seu conteúdo tem uma leveza que adoramos! Você consegue apresentar o produto de forma natural, mantendo-o em evidência e tornando o vídeo super agradável de assistir. Além disso, é uma UGC muito dedicada, organizada e sempre comprometida com os prazos. É muito bom contar com você nas nossas campanhas!' },
       { imagem: 'feedback-briefing.jpeg', legenda: 'Print de feedback real recebido por mensagem.', texto: 'Seguiu todas as orientações do briefing, cumpriu o prazo combinado e demonstrou muito profissionalismo durante toda a campanha. É muito bom trabalhar com pessoas tão comprometidas e cuidadosas em cada etapa!' },
       { imagem: 'feedback-criatividade.jpeg', legenda: 'Print de feedback real recebido por mensagem.', texto: 'Amamos a criatividade na execução! O conteúdo ficou leve, fluido e os takes externos valorizaram muito a proposta.' },
-      { imagem: 'feedback-adoramos.jpeg', legenda: 'Print de feedback real recebido por mensagem.', texto: 'Adoramosssssssssssss' },
+      // Tirado a pedido dela (09/12/2026): já tinha outro feedback com "adoramos".
+      // { imagem: 'feedback-adoramos.jpeg', legenda: 'Print de feedback real recebido por mensagem.', texto: 'Adoramosssssssssssss' },
       { imagem: 'feedback-aprovado.jpeg', legenda: 'Print de feedback real recebido por mensagem.', texto: 'Ameiii aprovado!!!' },
       { imagem: 'feedback-aprovadissimo.jpeg', legenda: 'Print de feedback real recebido por mensagem.', texto: 'Aprovadissimoooo' },
     ],
