@@ -29,7 +29,7 @@ const legacyPhotoKeys: Record<string, string> = {
     <ul class="grade" data-photo-track data-photo-lane="topo">
       {galeria.lista.map(({ arquivo, descricao }, index) => (
         <li class="foto-item" data-photo-index={index} data-preview-media-key={arquivo === 'deisyane-triton.jpg' ? 'fotografias-triton' : legacyPhotoKeys[arquivo]}>
-          <figure><img src={caminho(`fotografias/${versaoLeve(arquivo)}`)} data-full={caminho(`fotografias/${arquivo}`)} alt={descricao} width="520" height="650" loading="eager" decoding="async" fetchpriority={index < 2 ? 'high' : 'auto'} /></figure>
+          <figure><img src={caminho(`fotografias/${versaoLeve(arquivo)}`)} data-full={caminho(`fotografias/${arquivo}`)} alt={descricao} width="520" height="650" loading="lazy" decoding="async" /></figure>
         </li>
       ))}
     </ul>

@@ -14,7 +14,7 @@ const previa = !!c.videos?.previaAutomatica;
   <div class="moldura">
     <video
       preload="none"
-      poster={urlDoArquivo(video.capa)}
+      data-poster={urlDoArquivo(video.capa)}
       data-src={urlDoArquivo(video.arquivo)}
       data-metrica-id={video.arquivo.replace(/\.[^.]+$/, '')}
       data-metrica-titulo={`${video.marca} — ${video.formato}`}

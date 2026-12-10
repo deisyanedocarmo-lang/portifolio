@@ -1,0 +1,8 @@
+<!-- Site mais leve (10/12/2026): as capas dos vídeos só carregam quando a pessoa chega perto delas,
+     pra foto da capa e a entrada abrirem rápido. -->
+<script>(function(){var vs=[].slice.call(document.querySelectorAll('video[data-poster]'));if(!vs.length)return;
+var poe=function(v){if(v.dataset.poster){v.poster=v.dataset.poster;v.removeAttribute('data-poster');}};
+if(!('IntersectionObserver' in window)){vs.forEach(poe);return;}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){poe(e.target);io.unobserve(e.target);}});},{rootMargin:'600px 0px'});
+var liga=function(){vs.forEach(function(v){io.observe(v);});};
+if(document.readyState==='complete')setTimeout(liga,300);else addEventListener('load',function(){setTimeout(liga,300);});})();</script>

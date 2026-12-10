@@ -20,6 +20,7 @@ import PreviewEditor from './PreviewEditor.astro';
 import Idioma from './Idioma.astro';
 import Entrada from './Entrada.astro';
 import { Image } from 'astro:assets';
+import postersLeves from './posters-leves.html?raw';
 
 interface Props {
   visual?: Visual;
@@ -116,6 +117,7 @@ const secoes = [
   )}
   {!paraPlataformas && <Proposta />}
   {!paraPlataformas && (import.meta.env.DEV || import.meta.env.MODE === 'preview') && <PreviewEditor />}
+  <Fragment set:html={postersLeves} />
 </Base>
 
 {!paraPlataformas && <script define:vars={{ campaignDefault: { active: c.campanha?.mostrar ?? false, name: c.campanha?.nome ?? 'Black Friday', start: c.campanha?.inicio ?? '', end: c.campanha?.fim ?? '' }, campaignPreview: import.meta.env.DEV || import.meta.env.MODE === 'preview', campaignPage: paginaCampanha }}>
