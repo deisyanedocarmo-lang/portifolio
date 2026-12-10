@@ -720,3 +720,10 @@ html.tema-caderno .links-page .codigo-linha code { font-family: var(--f-fina); f
 html.tema-caderno .links-page .copiar { border-radius: 0; background: rgb(214 194 178 / 0.6); font-family: var(--f-fina); font-weight: 500; letter-spacing: 0.08em; }
 html.tema-caderno .links-page .loja { border-radius: 0; font-family: var(--f-fina); font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; font-size: 0.8rem; }
 html.tema-caderno .links-page .assinatura-final { font-family: var(--f-fina); letter-spacing: 0.14em; }
+
+/* Logos das marcas menores no computador: estavam grandes demais ali; no celular continua igual (pedido dela, 09/12/2026). */
+@media (min-width: 760px) {
+  html.tema-caderno .marcas-trabalhadas .logo-marca { flex-basis: 4.5rem; width: 4.5rem; padding: 0.4rem; }
+  html.tema-caderno .marcas-trabalhadas .logo-marca.logo-horizontal { flex-basis: 7.75rem; width: 7.75rem; padding: 0.35rem; }
+  html.tema-caderno #conteudo .marcas-trabalhadas { padding-block: 2.75rem; }
+}
