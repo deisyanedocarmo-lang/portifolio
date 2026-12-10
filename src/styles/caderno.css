@@ -727,3 +727,9 @@ html.tema-caderno .links-page .assinatura-final { font-family: var(--f-fina); le
   html.tema-caderno .marcas-trabalhadas .logo-marca.logo-horizontal { flex-basis: 7.75rem; width: 7.75rem; padding: 0.35rem; }
   html.tema-caderno #conteudo .marcas-trabalhadas { padding-block: 2.75rem; }
 }
+/* No celular também menores (pedido dela, 09/12/2026). */
+@media (max-width: 759px) {
+  html.tema-caderno .marcas-trabalhadas .logo-marca { flex-basis: 3.9rem; width: 3.9rem; padding: 0.35rem; }
+  html.tema-caderno .marcas-trabalhadas .logo-marca.logo-horizontal { flex-basis: 6.75rem; width: 6.75rem; padding: 0.3rem; }
+  html.tema-caderno #conteudo .marcas-trabalhadas { padding-block: 2.25rem; }
+}
