@@ -69,3 +69,17 @@ addEventListener('pointerup',function(){if(!ini)return;ini=null;if(mexeu){var l=
 tr.addEventListener('click',function(e){if(mexeu){e.preventDefault();e.stopPropagation();mexeu=false;}},true);
 tr.addEventListener('dragstart',function(e){e.preventDefault();});
 marca();setTimeout(marca,400);addEventListener('load',marca);})();</script>
+<!-- Celular: o carrossel acompanha a altura do cartão que está aparecendo, sem vão grande embaixo dos depoimentos curtinhos (pedido dela, 09/12/2026). -->
+<style>
+@media (max-width:759px){
+html.tema-caderno #resultados .depoimentos-trilho{align-items:flex-start!important;transition:height .35s ease}
+html.tema-caderno #resultados .print-card.dt-pronto{min-height:0}
+html.tema-caderno #resultados .print-card.dt-pronto .dt-texto{flex:0 0 auto}
+html.tema-caderno #resultados .print-card.dt-pronto .dt-autor{margin-top:.6rem}
+}
+</style>
+<script>(function(){var s=document.getElementById('resultados');if(!s)return;var tr=s.querySelector('[data-testimonial-track]');if(!tr)return;var mq=matchMedia('(max-width:759px)');
+var ajusta=function(){if(!mq.matches){tr.style.height='';return;}var cs=[].slice.call(tr.querySelectorAll(':scope > .print-card')).filter(function(c){return !c.hidden;});if(!cs.length)return;
+var m=tr.scrollLeft+tr.clientWidth/2,b=cs[0],d=1e9;cs.forEach(function(c){var k=Math.abs(c.offsetLeft+c.offsetWidth/2-m);if(k<d){d=k;b=c;}});
+var st=getComputedStyle(tr);tr.style.height=(b.offsetHeight+parseFloat(st.paddingTop)+parseFloat(st.paddingBottom))+'px';};
+var t;tr.addEventListener('scroll',function(){clearTimeout(t);t=setTimeout(ajusta,80);},{passive:true});addEventListener('resize',ajusta);addEventListener('load',ajusta);ajusta();setTimeout(ajusta,400);})();</script>
