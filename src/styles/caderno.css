@@ -748,3 +748,12 @@ html.tema-caderno #conteudo section#publico.secao { padding-block: clamp(4rem, 1
   html.tema-caderno #conteudo .secao h2,
   html.tema-caderno #contato h2 { font-size: clamp(1.5rem, 7.2vw, 2.1rem) !important; }
 }
+/* Perguntas frequentes no computador mais compacta: perguntas na largura do texto, sem faixa branca sobrando,
+   e a conversa menor. O espaço do lado pode receber uma foto depois (pedido dela, 09/12/2026). */
+@media (min-width: 900px) {
+  html.tema-caderno #perguntas-frequentes .conversa { max-width: 52rem !important; grid-template-columns: minmax(0, 1fr) auto !important; }
+  html.tema-caderno #perguntas-frequentes .escolher { padding: 1.1rem 0 1rem !important; }
+  html.tema-caderno #perguntas-frequentes .opcoes { padding: 0 1.1rem !important; gap: 0.42rem !important; }
+  html.tema-caderno #perguntas-frequentes .opcao { min-height: 2.15rem !important; padding: 0 0.95rem !important; font-size: 0.8rem !important; white-space: nowrap !important; }
+  html.tema-caderno #perguntas-frequentes .msg { max-width: 92% !important; }
+}
