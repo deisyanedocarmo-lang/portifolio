@@ -725,7 +725,7 @@ html.tema-caderno .links-page .assinatura-final { font-family: var(--f-fina); le
 @media (min-width: 760px) {
   html.tema-caderno .marcas-trabalhadas .logo-marca { flex-basis: 3.9rem; width: 3.9rem; padding: 0.35rem; }
   html.tema-caderno .marcas-trabalhadas .logo-marca.logo-horizontal { flex-basis: 6.75rem; width: 6.75rem; padding: 0.3rem; }
-  html.tema-caderno #conteudo .marcas-trabalhadas { padding-block: 0.7rem; } /* faixa mais estreita no computador (09/12/2026) */
+  html.tema-caderno #conteudo .marcas-trabalhadas { padding-block: 0.45rem; } /* faixa mais estreita no computador (09/12/2026) */
 }
 /* No celular também menores (pedido dela, 09/12/2026). */
 @media (max-width: 759px) {

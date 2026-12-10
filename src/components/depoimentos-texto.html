@@ -36,3 +36,36 @@ var txt=el('blockquote','dt-texto','“'+card.dataset.texto+'”');var autor=el(
 var sc=card.getAttributeNames().find(function(n){return n.indexOf('data-astro-cid-')===0;});
 [aspas,linha,est,ver,txt,autor].forEach(function(e){if(sc)e.setAttribute(sc,'');});
 card.appendChild(aspas);card.appendChild(linha);card.appendChild(txt);card.appendChild(autor);card.classList.add('dt-pronto');});})();</script>
+<!-- No computador: carrossel igual ao celular, 3 cartões por vez, setinhas e arrastar com o mouse (pedido dela, 09/12/2026). -->
+<style>
+#resultados .dt-seta{display:none}
+@media (min-width:760px){
+html.tema-caderno #resultados .depoimentos-carousel{position:relative;box-sizing:border-box;max-width:70rem;margin:0 auto;padding:0 3.75rem;overflow:visible}
+html.tema-caderno #resultados .depoimentos-palco{padding-top:0}
+html.tema-caderno #resultados .depoimentos-trilho{display:flex!important;flex-wrap:nowrap!important;justify-content:flex-start!important;gap:1.5rem!important;max-width:none!important;margin:0!important;padding:1.6rem .25rem 1.6rem;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;cursor:grab;user-select:none}
+html.tema-caderno #resultados .depoimentos-trilho::-webkit-scrollbar{display:none}
+html.tema-caderno #resultados .depoimentos-trilho.dt-arrastando{cursor:grabbing;scroll-snap-type:none;scroll-behavior:auto}
+html.tema-caderno #resultados .depoimentos-trilho>.print-card{flex:0 0 calc((100% - 3rem)/3)!important;scroll-snap-align:start}
+#resultados .dt-seta{position:absolute;z-index:6;top:50%;display:grid;place-items:center;width:2.6rem;height:2.6rem;margin-top:-1.3rem;border:1px solid var(--linha);border-radius:50%;background:#fff;color:var(--cafe,#4B352B);box-shadow:0 4px 14px rgb(75 53 43/.12);font:300 1.6rem/1 var(--f-corpo);cursor:pointer;transition:opacity .2s,background .2s,color .2s}
+#resultados .dt-seta:hover:not([disabled]){background:var(--cafe,#4B352B);color:#fff}
+#resultados .dt-seta[disabled]{opacity:.3;cursor:default}
+#resultados .dt-seta:focus-visible{outline:2px solid var(--cafe,#4B352B);outline-offset:3px}
+#resultados .dt-ant{left:0}
+#resultados .dt-prox{right:0}
+}
+</style>
+<script>(function(){var s=document.getElementById('resultados');if(!s)return;var car=s.querySelector('[data-testimonial-carousel]'),tr=s.querySelector('[data-testimonial-track]');if(!car||!tr||car.querySelector('.dt-seta'))return;
+var en=document.documentElement.lang==='en',mq=matchMedia('(min-width:760px)');
+var mk=function(c,t,l){var b=document.createElement('button');b.type='button';b.className='dt-seta '+c;b.textContent=t;b.setAttribute('aria-label',l);car.appendChild(b);return b;};
+var ant=mk('dt-ant','‹',en?'Previous':'Anterior'),prox=mk('dt-prox','›',en?'Next':'Próximo');
+var passo=function(){var c=tr.querySelector(':scope > .print-card:not([hidden])');return c?c.offsetWidth+parseFloat(getComputedStyle(tr).columnGap||0):tr.clientWidth/3;};
+var marca=function(){var max=tr.scrollWidth-tr.clientWidth-2;ant.disabled=tr.scrollLeft<=10;prox.disabled=tr.scrollLeft>=max-8;};
+ant.addEventListener('click',function(){tr.scrollBy({left:-passo(),behavior:'smooth'});});prox.addEventListener('click',function(){tr.scrollBy({left:passo(),behavior:'smooth'});});
+var t;tr.addEventListener('scroll',function(){clearTimeout(t);t=setTimeout(marca,60);},{passive:true});addEventListener('resize',marca);
+var ini=null,mexeu=false;
+tr.addEventListener('pointerdown',function(e){if(!mq.matches||e.pointerType!=='mouse'||e.button!==0)return;ini={x:e.clientX,l:tr.scrollLeft};mexeu=false;});
+addEventListener('pointermove',function(e){if(!ini)return;var d=e.clientX-ini.x;if(Math.abs(d)>5){mexeu=true;tr.classList.add('dt-arrastando');}if(mexeu)tr.scrollLeft=ini.l-d;});
+addEventListener('pointerup',function(){if(!ini)return;ini=null;if(mexeu){var l=tr.scrollLeft;tr.classList.remove('dt-arrastando');var p=passo();tr.scrollTo({left:Math.round(l/p)*p,behavior:'smooth'});}});
+tr.addEventListener('click',function(e){if(mexeu){e.preventDefault();e.stopPropagation();mexeu=false;}},true);
+tr.addEventListener('dragstart',function(e){e.preventDefault();});
+marca();setTimeout(marca,400);addEventListener('load',marca);})();</script>
