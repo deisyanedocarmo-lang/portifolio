@@ -757,3 +757,12 @@ html.tema-caderno #conteudo section#publico.secao { padding-block: clamp(4rem, 1
   html.tema-caderno #perguntas-frequentes .opcao { min-height: 2.15rem !important; padding: 0 0.95rem !important; font-size: 0.8rem !important; white-space: nowrap !important; }
   html.tema-caderno #perguntas-frequentes .msg { max-width: 92% !important; }
 }
+/* Botão fixo "Orçamento no WhatsApp": pílula escura com a fotinha dela, aparece o tempo todo (09/12/2026). */
+html.tema-caderno .cta-pacotes-fixo.cta-zap { display: inline-flex; align-items: center; gap: 0.6rem; padding: 0.4rem 1.15rem 0.4rem 0.4rem !important; min-height: 0 !important; border: 0; border-radius: 999px !important; background: #2E211B; color: #FAF6F0; font: 500 0.86rem/1.2 var(--f-corpo); letter-spacing: 0.01em; box-shadow: 0 10px 26px -8px rgb(46 33 27 / 0.45); }
+html.tema-caderno .cta-pacotes-fixo.cta-zap.oculto { opacity: 1 !important; pointer-events: auto !important; transform: none !important; }
+html.tema-caderno .cta-pacotes-fixo.cta-zap .cta-foto { width: 2.35rem; height: 2.35rem; flex: none; border-radius: 50%; object-fit: cover; object-position: center 20%; border: 1.5px solid rgb(250 246 240 / 0.6); }
+html.tema-caderno .cta-pacotes-fixo.cta-zap:hover { background: var(--cafe, #4B352B); }
+@media (max-width: 759px) {
+  html.tema-caderno .cta-pacotes-fixo.cta-zap { font-size: 0.84rem; padding: 0.35rem 1rem 0.35rem 0.35rem !important; }
+  html.tema-caderno .cta-pacotes-fixo.cta-zap .cta-foto { width: 2.2rem; height: 2.2rem; }
+}

@@ -19,6 +19,7 @@ import { c, caminho, linkDeContato, linkPrincipal, videosDaGrade, type Visual } 
 import PreviewEditor from './PreviewEditor.astro';
 import Idioma from './Idioma.astro';
 import Entrada from './Entrada.astro';
+import { Image } from 'astro:assets';
 
 interface Props {
   visual?: Visual;
@@ -33,7 +34,8 @@ const tem = (secao: { mostrar: boolean } | undefined, ...listas: unknown[][]) =>
   !!secao?.mostrar && listas.some((lista) => lista.length > 0);
 const t = c.comoTrabalho;
 const [nomePrincipal, ...sobrenome] = c.topo.nome.trim().split(/\s+/);
-const linkDosPacotes = linkDeContato('whatsapp', 'Oi, Deisyane! Gostaria de saber mais sobre seus pacotes e valores.') ?? linkPrincipal;
+// Botão fixo "Orçamento no WhatsApp" com a fotinha dela, sempre visível (pedido dela, 09/12/2026).
+const linkDosPacotes = linkDeContato('whatsapp', 'Oi, Deisyane! Vi seu portfólio e gostaria de um orçamento.') ?? linkPrincipal;
 
 // `link`: aparece no menu do cabeçalho fixo.
 // Ordem pedida por ela (27/11/2026): marcas trabalhadas, depoimentos e só depois os vídeos.
@@ -58,7 +60,7 @@ const secoes = [
   },
   { Componente: Diferenciais, id: 'diferenciais', mostrar: tem(c.diferenciais, c.diferenciais?.lista ?? []) },
   { Componente: PerguntasFrequentes, id: 'perguntas-frequentes', link: 'Dúvidas', mostrar: tem(c.perguntasFrequentes, c.perguntasFrequentes?.lista ?? []) },
-  { Componente: Contato, id: 'contato', link: 'Contato', mostrar: true },
+  { Componente: Contato, id: 'contato', link: 'Orçamento', mostrar: true },
 ].filter((s) => s.mostrar);
 ---
 
@@ -107,9 +109,9 @@ const secoes = [
     {c.modoExemplo && <p>Portfólio de exemplo, com dados fictícios</p>}
   </footer>
   {!paraPlataformas && (
-    <a class="cta-pacotes-fixo" href={linkDosPacotes} target="_blank" rel="noopener" data-proposta="">
-      <span data-preview-text-key="botao-fixo-pacotes">Valores e pacotes</span>
-      <span class="cta-seta" aria-hidden="true">↗</span>
+    <a class="cta-pacotes-fixo cta-zap" href={linkDosPacotes} target="_blank" rel="noopener">
+      <Image class="cta-foto" src={c.topo.foto} alt="" width={96} height={96} />
+      <span data-preview-text-key="botao-fixo-pacotes">Orçamento no WhatsApp</span>
     </a>
   )}
   {!paraPlataformas && <Proposta />}
