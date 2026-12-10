@@ -743,3 +743,8 @@ html.tema-caderno .links-page .assinatura-final { font-family: var(--f-fina); le
 /* Audiência agora fica antes de "Meus conteúdos", com o mesmo respiro das outras seções (09/12/2026). */
 html.tema-caderno #conteudo section#publico.secao { padding-block: clamp(4rem, 11vw, 8rem) !important; }
 @media (min-width: 760px) { html.tema-caderno #conteudo section#publico.secao { padding-block: clamp(3rem, 4vw, 3.5rem) !important; } }
+/* Celular: títulos um pouco menores pra nenhum quebrar em duas linhas ("Conheça minha audiência", "Conteúdo para cada objetivo"), todos do mesmo tamanho (09/12/2026). */
+@media (max-width: 759px) {
+  html.tema-caderno #conteudo .secao h2,
+  html.tema-caderno #contato h2 { font-size: clamp(1.5rem, 7.2vw, 2.1rem) !important; }
+}
