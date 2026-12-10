@@ -27,8 +27,10 @@ background-image:linear-gradient(90deg,transparent calc(33.33% - .5px),rgb(255 2
 #valores .pv.destacado .pv-barra{color:rgb(250 246 240/.75)}
 #valores .pv.destacado .pv-item{border-color:rgb(255 255 255/.22);background:rgb(255 255 255/.08);color:#FAF6F0}
 @keyframes pv-pisca{50%{opacity:.25}}
+/* Botão numa linha só no computador (pedido dela, 09/12/2026). */
+@media (min-width:760px){html.tema-caderno #valores .pacote.pv .botao{white-space:nowrap;font-size:.68rem;letter-spacing:.1em;padding-inline:.7rem;text-align:center;justify-content:center}}
 @media (prefers-reduced-motion:reduce){#valores .pv-ponto{animation:none}html.tema-caderno #valores .pacote.pv:hover{transform:none}}
-@media (min-width:760px) and (max-width:1099px){html.tema-caderno #valores .pacotes{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:760px) and (max-width:1239px){html.tema-caderno #valores .pacotes{grid-template-columns:repeat(2,1fr)}}
 </style>
 <script>(function(){var s=document.getElementById('valores');if(!s)return;var en=document.documentElement.lang==='en';
 var NS='http://www.w3.org/2000/svg';
