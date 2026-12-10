@@ -733,3 +733,10 @@ html.tema-caderno .links-page .assinatura-final { font-family: var(--f-fina); le
   html.tema-caderno .marcas-trabalhadas .logo-marca.logo-horizontal { flex-basis: 6.75rem; width: 6.75rem; padding: 0.3rem; }
   html.tema-caderno #conteudo .marcas-trabalhadas { padding-block: 0.9rem; } /* faixa mais estreita no celular (09/12/2026) */
 }
+/* Celular: nome da capa centralizado certinho no meio (pedido dela, 09/12/2026). */
+@media (max-width: 759px) {
+  html.tema-caderno #sobre .titulo { align-items: center; text-align: center; }
+  html.tema-caderno #sobre h1 { text-align: center; }
+  html.tema-caderno #sobre h1 em { padding-left: 0; }
+  html.tema-caderno #sobre .kicker { align-self: center; text-align: center; margin-inline: auto; }
+}
