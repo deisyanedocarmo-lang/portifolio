@@ -102,7 +102,7 @@ export default defineCreator({
         duracao: '0:24',
       },
       {
-        arquivo: 'inoar-cacau-forte.mp4',
+        arquivo: 'inoar-cacau-forte-v2.mp4',
         capa: 'inoar-cacau-forte-capa.jpg',
         marca: 'Inoar Cacau Forte',
         formato: 'Rotina de haircare',
@@ -146,7 +146,7 @@ export default defineCreator({
         duracao: '0:26',
       },
       {
-        arquivo: 'locao-nuvem-cuide-se-bem.mp4',
+        arquivo: 'locao-nuvem-cuide-se-bem-v2.mp4',
         capa: 'locao-nuvem-cuide-se-bem-capa2.jpg',
         marca: 'Cuide-se Bem Nuvem',
         formato: 'Rotina de autocuidado',
