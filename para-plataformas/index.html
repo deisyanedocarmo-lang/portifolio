@@ -213,7 +213,15 @@ antigo.parentNode.insertBefore(abas,antigo);antigo.parentNode.insertBefore(subs,
 }
 </style>
 <script>(function(){var f=document.querySelector('[data-ct-form]');if(!f)return;var a=f.querySelector('[data-ct-enviar]'),oi=f.querySelector('[data-ct-oi]');function at(){var l=[oi.textContent.trim(),''];f.querySelectorAll('input,textarea').forEach(function(c){var v=c.value.trim(),s=c.closest('label').querySelector('span');if(v&&s)l.push('*'+s.textContent.trim()+':* '+v);});a.href='https://wa.me/'+f.dataset.numero+'?text='+encodeURIComponent(l.join('\n').trim());}f.addEventListener('input',at);f.addEventListener('submit',function(e){e.preventDefault();at();});a.addEventListener('click',at);at();})();</script>
-</main><footer class="recuo rodape" data-astro-cid-c6r7gr4v><p data-astro-cid-c6r7gr4v>© 2026 Deisyane Borges</p></footer><!-- Site mais leve (10/12/2026): as capas dos vídeos só carregam quando a pessoa chega perto delas,
+</main><footer class="recuo rodape" data-astro-cid-c6r7gr4v><p data-astro-cid-c6r7gr4v>© 2026 Deisyane Borges</p></footer><!-- Acabamento dos quadrados (pedido dela, 15/12/2026): a mesma linha fininha bege e a mesma sombra
+     dos cartões de "Conteúdo para cada objetivo" em todos os quadrados do site. -->
+<style>
+html.tema-caderno{--linha-cartao:#E8DED5}
+html.tema-caderno #conteudo :is(.capa,.print-card,.foto-item,.video,.pb-card,.ficha,.conversa,.ct-form){box-shadow:0 0 0 1px var(--linha-cartao),var(--sombra-papel)}
+html.tema-caderno #conteudo :is(.video,.pb-card,.conversa,.ct-form){border-color:transparent}
+html.tema-caderno #conteudo .logo-marca{border-color:var(--linha-cartao);box-shadow:0 1px 2px rgb(75 53 43/.06),0 5px 10px -5px rgb(75 53 43/.22)}
+</style>
+<!-- Site mais leve (10/12/2026): as capas dos vídeos só carregam quando a pessoa chega perto delas,
      pra foto da capa e a entrada abrirem rápido. -->
 <script>(function(){var vs=[].slice.call(document.querySelectorAll('video[data-poster]'));if(!vs.length)return;
 var poe=function(v){if(v.dataset.poster){v.poster=v.dataset.poster;v.removeAttribute('data-poster');}};
