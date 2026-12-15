@@ -1,0 +1,8 @@
+<!-- Acabamento dos quadrados (pedido dela, 15/12/2026): a mesma linha fininha bege e a mesma sombra
+     dos cartões de "Conteúdo para cada objetivo" em todos os quadrados do site. -->
+<style>
+html.tema-caderno{--linha-cartao:#E8DED5}
+html.tema-caderno #conteudo :is(.capa,.print-card,.foto-item,.video,.pb-card,.ficha,.conversa,.ct-form){box-shadow:0 0 0 1px var(--linha-cartao),var(--sombra-papel)}
+html.tema-caderno #conteudo :is(.video,.pb-card,.conversa,.ct-form){border-color:transparent}
+html.tema-caderno #conteudo .logo-marca{border-color:var(--linha-cartao);box-shadow:0 1px 2px rgb(75 53 43/.06),0 5px 10px -5px rgb(75 53 43/.22)}
+</style>
