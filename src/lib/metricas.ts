@@ -83,8 +83,9 @@ export function iniciarMetricas(id: string, origem: string) {
   });
   window.addEventListener('storage', (event) => { if (event.key === chave) aplicar(ler() === true); });
   const escolha = ler();
-  if (escolha === null) { if (painel) painel.hidden = false; }
-  else aplicar(escolha);
+  // O aviso não abre mais sozinho (pedido dela, 15/12/2026). Sem escolha salva, nada é medido;
+  // quem quiser permitir abre em "Privacidade e cookies", no fim da página.
+  if (escolha !== null) aplicar(escolha);
   const enviar = (nome: string, dados: Record<string, string | number>) => {
     if (permitido) w.gtag?.('event', nome, { ...dados, send_to: id });
   };

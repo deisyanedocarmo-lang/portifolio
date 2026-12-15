@@ -30,3 +30,7 @@ Os visitantes são estimativas de navegadores/identificadores. Pessoas que recus
 Ambientes locais, prévias temporárias, páginas de demonstração de temas e origens diferentes da configurada não iniciam a coleta. Não há painel administrativo dentro do portfólio.
 
 Referências: https://developers.google.com/tag-platform/security/concepts/consent-mode e https://developers.google.com/analytics/devguides/collection/ga4/events
+
+## 15/12/2026
+
+O aviso deixou de abrir sozinho, a pedido da proprietária. Só é medido quem já tinha aceitado ou quem aceitar em “Privacidade e cookies”. Os números do Analytics caem por isso.
