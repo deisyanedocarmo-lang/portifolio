@@ -318,7 +318,7 @@ export default defineCreator({
       { pergunta: 'Você emite nota fiscal?', resposta: 'Sim, emito nota fiscal.' },
       { pergunta: 'Em quanto tempo recebo os vídeos?', resposta: 'Os vídeos são entregues em até 7 dias úteis.' },
       { pergunta: 'Posso usar os vídeos em anúncios?', resposta: 'Sim. O direito de uso é definido em contrato.' },
-      { pergunta: 'Você posta os vídeos no seu perfil?', resposta: 'No UGC eu crio e entrego os vídeos pra sua marca usar onde quiser: no perfil, no site, na loja ou nos anúncios. Se você quiser que o conteúdo apareça também no meu Instagram, dá pra fazer uma Collab, que é a publicação em parceria que aparece nos dois perfis.' },
+      // Tirada a pedido dela (15/12/2026), o cartão da Collab já explica: { pergunta: 'Você posta os vídeos no seu perfil?', resposta: 'No UGC eu crio e entrego os vídeos pra sua marca usar onde quiser: no perfil, no site, na loja ou nos anúncios. Se você quiser que o conteúdo apareça também no meu Instagram, dá pra fazer uma Collab, que é a publicação em parceria que aparece nos dois perfis.' },
       { pergunta: 'Quem cria o roteiro?', resposta: 'Fica a seu critério. Se preferir, eu crio o roteiro a partir do seu briefing e te envio pra aprovar antes de gravar. Se a marca já tiver um roteiro pronto, é só me mandar que eu gravo seguindo ele.' },
       { pergunta: 'Preciso enviar o produto?', resposta: 'Sim, exceto se for um produto digital, como aplicativo, curso ou serviço online.' },
       // Tirada a pedido dela (07/12/2026): { pergunta: 'Você também entrega fotos?', resposta: 'Sim. Os pacotes já vêm com fotos junto com os vídeos, prontas pro site, pro e-commerce e pras redes da marca.' },
@@ -364,7 +364,7 @@ export default defineCreator({
     // icone: 'video', 'anuncio', 'foto' ou 'collab'. itens: as linhas com o certinho.
     lista: [
       { nome: 'Vídeo UGC', icone: 'video', detalhe: 'Vídeos com cara de indicação de amiga, mostrando a marca na rotina real.', itens: ['Rotina, unboxing e storytelling', 'Problema e solução', 'Uso orgânico permanente'] },
-      { nome: 'Vídeo para anúncios', icone: 'anuncio', detalhe: 'Roteiros e cortes pensados para prender a atenção e gerar ação.', itens: ['Criativos para tráfego pago', 'Opções de ganchos para testar', 'Direito de uso conforme contrato'] },
+      { nome: 'Vídeo para anúncios', icone: 'anuncio', detalhe: 'Roteiros e cortes pensados para prender a atenção e gerar ação.', itens: ['Criativos para tráfego pago', 'Direito de uso conforme contrato'] },
       { nome: 'Fotos e carrossel', icone: 'foto', detalhe: 'Imagens que mostram o produto em uso, com leveza e naturalidade.', itens: ['Fotos com o produto', 'Carrossel com os benefícios', 'Para site, loja e redes'] },
       { nome: 'Collab no meu perfil', icone: 'collab', detalhe: 'Publicação em parceria no meu Instagram, conectando a marca à minha comunidade.', itens: ['Post nos dois perfis', 'Conteúdo criado por mim', 'Aparece pro meu público'] },
     ],
