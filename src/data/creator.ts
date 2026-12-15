@@ -364,7 +364,7 @@ export default defineCreator({
     // icone: 'video', 'anuncio', 'foto' ou 'collab'. itens: as linhas com o certinho.
     lista: [
       { nome: 'Vídeo UGC', icone: 'video', detalhe: 'Vídeos com cara de indicação de amiga, mostrando a marca na rotina real.', itens: ['Rotina, unboxing e storytelling', 'Problema e solução', 'Uso orgânico permanente'] },
-      { nome: 'Vídeo para anúncios', icone: 'anuncio', detalhe: 'Roteiros e cortes pensados para prender a atenção e gerar ação.', itens: ['Edição com ou sem legenda', 'Demonstração do produto', 'Direito de uso conforme contrato'] },
+      { nome: 'Vídeo para anúncios', icone: 'anuncio', detalhe: 'Roteiros e cortes pensados para prender a atenção e gerar ação.', itens: ['Criativos para tráfego pago', 'Opções de ganchos para testar', 'Direito de uso conforme contrato'] },
       { nome: 'Fotos e carrossel', icone: 'foto', detalhe: 'Imagens que mostram o produto em uso, com leveza e naturalidade.', itens: ['Fotos com o produto', 'Carrossel com os benefícios', 'Para site, loja e redes'] },
       { nome: 'Collab no meu perfil', icone: 'collab', detalhe: 'Publicação em parceria no meu Instagram, conectando a marca à minha comunidade.', itens: ['Post nos dois perfis', 'Conteúdo criado por mim', 'Aparece pro meu público'] },
     ],
