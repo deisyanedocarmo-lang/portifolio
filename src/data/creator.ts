@@ -93,6 +93,14 @@ export default defineCreator({
     previaAutomatica: false,
     lista: [
       {
+        arquivo: 'locao-nuvem-cuide-se-bem.mp4',
+        capa: 'locao-nuvem-cuide-se-bem-capa.jpg',
+        marca: 'Cuide-se Bem Nuvem',
+        formato: 'Rotina de autocuidado',
+        nicho: 'Beleza',
+        duracao: '0:26',
+      },
+      {
         arquivo: 'raid-essencial-multi-insetos.mp4',
         capa: 'raid-essencial-multi-insetos-capa.jpg',
         marca: 'Raid Essencial',
@@ -100,6 +108,14 @@ export default defineCreator({
         categoria: 'Casa',
         nicho: 'Limpeza',
         duracao: '0:24',
+      },
+      {
+        arquivo: 'inoar-cacau-forte.mp4',
+        capa: 'inoar-cacau-forte-capa.jpg',
+        marca: 'Inoar Cacau Forte',
+        formato: 'Rotina de haircare',
+        nicho: 'Haircare',
+        duracao: '0:40',
       },
       {
         arquivo: 'sandalia-dourada-domidona.mp4',
