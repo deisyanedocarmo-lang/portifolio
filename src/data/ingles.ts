@@ -95,8 +95,8 @@ export const traducoes: Record<string, string> = {
   'Rotina, unboxing e storytelling': 'Routine, unboxing and storytelling',
   'Uso orgânico permanente': 'Permanent organic usage',
   'Edição com ou sem legenda': 'Editing with or without captions',
-  'Roteiro aprovado por você': 'Script approved by you',
-  'Uso em anúncios por 2 meses': '2 months of paid ad usage',
+  'Demonstração do produto': 'Product demonstration',
+  'Direito de uso conforme contrato': 'Usage rights as per contract',
   'Fotos com o produto': 'Photos with the product',
   'Carrossel com os benefícios': 'Carousel with the benefits',
   'Para site, loja e redes': 'For website, store and social',
@@ -130,15 +130,15 @@ export const traducoes: Record<string, string> = {
   'Edição com legenda ou sem, se a marca preferir': 'Editing with or without captions, as the brand prefers',
   'Uma rodada de ajuste incluída': 'One round of revisions included',
   'Direitos de uso': 'Usage rights',
-  'Todos os pacotes incluem uso em anúncios por 2 meses e uso orgânico permanente.':
-    'All packages include 2 months of paid ad usage and permanent organic usage.',
+  'Uso orgânico permanente. Demais usos conforme contrato.':
+    'Permanent organic usage. Other uses as agreed in the contract.',
 
   // Perguntas frequentes
   'Perguntas frequentes': 'Frequently asked questions',
   'Em quanto tempo recebo os vídeos?': 'How soon will I receive the videos?',
   'Posso usar os vídeos em anúncios?': 'Can I use the videos in ads?',
-  'Sim. Todos os pacotes incluem uso em anúncios por 2 meses e uso orgânico permanente.':
-    'Yes. All packages include 2 months of paid ad usage and permanent organic usage.',
+  'Sim. O direito de uso é definido em contrato.':
+    'Yes. Usage rights are set in the contract.',
   'Como funciona o pagamento?': 'How does payment work?',
   'O pagamento é feito em 50% via Pix para reservar a data e os 50% restantes na entrega. Também aceito cartão.':
     '50% is paid via Pix to book the date and the remaining 50% on delivery. Card payments are also accepted.',

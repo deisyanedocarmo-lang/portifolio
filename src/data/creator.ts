@@ -301,7 +301,7 @@ export default defineCreator({
       'Edição com legenda ou sem, se a marca preferir',
       'Uma rodada de ajuste incluída',
     ],
-    direitosDeUso: 'Todos os pacotes incluem uso em anúncios por 2 meses e uso orgânico permanente.',
+    direitosDeUso: 'Uso orgânico permanente. Demais usos conforme contrato.',
     observacao: '',
   },
 
@@ -317,7 +317,7 @@ export default defineCreator({
       { pergunta: 'Como funciona o pagamento?', resposta: 'O pagamento é feito em 50% via Pix para reservar a data e os 50% restantes na entrega. Também aceito cartão.' },
       { pergunta: 'Você emite nota fiscal?', resposta: 'Sim, emito nota fiscal.' },
       { pergunta: 'Em quanto tempo recebo os vídeos?', resposta: 'Os vídeos são entregues em até 7 dias úteis.' },
-      { pergunta: 'Posso usar os vídeos em anúncios?', resposta: 'Sim. Todos os pacotes incluem uso em anúncios por 2 meses e uso orgânico permanente.' },
+      { pergunta: 'Posso usar os vídeos em anúncios?', resposta: 'Sim. O direito de uso é definido em contrato.' },
       { pergunta: 'Você posta os vídeos no seu perfil?', resposta: 'No UGC eu crio e entrego os vídeos pra sua marca usar onde quiser: no perfil, no site, na loja ou nos anúncios. Se você quiser que o conteúdo apareça também no meu Instagram, dá pra fazer uma Collab, que é a publicação em parceria que aparece nos dois perfis.' },
       { pergunta: 'Quem cria o roteiro?', resposta: 'Fica a seu critério. Se preferir, eu crio o roteiro a partir do seu briefing e te envio pra aprovar antes de gravar. Se a marca já tiver um roteiro pronto, é só me mandar que eu gravo seguindo ele.' },
       { pergunta: 'Preciso enviar o produto?', resposta: 'Sim, exceto se for um produto digital, como aplicativo, curso ou serviço online.' },
@@ -364,7 +364,7 @@ export default defineCreator({
     // icone: 'video', 'anuncio', 'foto' ou 'collab'. itens: as linhas com o certinho.
     lista: [
       { nome: 'Vídeo UGC', icone: 'video', detalhe: 'Vídeos com cara de indicação de amiga, mostrando a marca na rotina real.', itens: ['Rotina, unboxing e storytelling', 'Problema e solução', 'Uso orgânico permanente'] },
-      { nome: 'Vídeo para anúncios', icone: 'anuncio', detalhe: 'Roteiros e cortes pensados para prender a atenção e gerar ação.', itens: ['Edição com ou sem legenda', 'Roteiro aprovado por você', 'Uso em anúncios por 2 meses'] },
+      { nome: 'Vídeo para anúncios', icone: 'anuncio', detalhe: 'Roteiros e cortes pensados para prender a atenção e gerar ação.', itens: ['Edição com ou sem legenda', 'Demonstração do produto', 'Direito de uso conforme contrato'] },
       { nome: 'Fotos e carrossel', icone: 'foto', detalhe: 'Imagens que mostram o produto em uso, com leveza e naturalidade.', itens: ['Fotos com o produto', 'Carrossel com os benefícios', 'Para site, loja e redes'] },
       { nome: 'Collab no meu perfil', icone: 'collab', detalhe: 'Publicação em parceria no meu Instagram, conectando a marca à minha comunidade.', itens: ['Post nos dois perfis', 'Conteúdo criado por mim', 'Aparece pro meu público'] },
     ],
