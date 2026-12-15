@@ -93,14 +93,6 @@ export default defineCreator({
     previaAutomatica: false,
     lista: [
       {
-        arquivo: 'locao-nuvem-cuide-se-bem.mp4',
-        capa: 'locao-nuvem-cuide-se-bem-capa.jpg',
-        marca: 'Cuide-se Bem Nuvem',
-        formato: 'Rotina de autocuidado',
-        nicho: 'Beleza',
-        duracao: '0:26',
-      },
-      {
         arquivo: 'raid-essencial-multi-insetos.mp4',
         capa: 'raid-essencial-multi-insetos-capa.jpg',
         marca: 'Raid Essencial',
@@ -151,6 +143,15 @@ export default defineCreator({
         formato: 'Black Friday',
         categoria: 'Beleza e bem-estar',
         nicho: 'Cosméticos',
+        duracao: '0:26',
+      },
+      {
+        arquivo: 'locao-nuvem-cuide-se-bem.mp4',
+        capa: 'locao-nuvem-cuide-se-bem-capa2.jpg',
+        marca: 'Cuide-se Bem Nuvem',
+        formato: 'Rotina de autocuidado',
+        categoria: 'Beleza e bem-estar',
+        nicho: 'Hidratação corporal',
         duracao: '0:26',
       },
       {
