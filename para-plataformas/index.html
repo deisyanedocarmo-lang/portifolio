@@ -220,6 +220,9 @@ html.tema-caderno{--linha-cartao:#E8DED5}
 html.tema-caderno #conteudo :is(.capa,.print-card,.foto-item,.video,.pb-card,.ficha,.conversa,.ct-form){box-shadow:0 0 0 1px var(--linha-cartao),var(--sombra-papel)}
 html.tema-caderno #conteudo :is(.video,.pb-card,.conversa,.ct-form){border-color:transparent}
 html.tema-caderno #conteudo .logo-marca{border-color:var(--linha-cartao);box-shadow:0 1px 2px rgb(75 53 43/.06),0 5px 10px -5px rgb(75 53 43/.22)}
+html.tema-caderno #conteudo :is(.print-card,.ct-form){box-shadow:var(--sombra-papel)}
+html.tema-caderno #conteudo .print-card{outline:1px solid var(--linha-cartao);outline-offset:-1px}
+html.tema-caderno #conteudo .ct-form{border-color:var(--linha-cartao)}
 </style>
 <!-- Site mais leve (10/12/2026): as capas dos vídeos só carregam quando a pessoa chega perto delas,
      pra foto da capa e a entrada abrirem rápido. -->
