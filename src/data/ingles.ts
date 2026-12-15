@@ -92,7 +92,7 @@ export const traducoes: Record<string, string> = {
   'Fotos e carrossel': 'Photos and carousel',
   'Imagens que mostram o produto em uso, com leveza e naturalidade.': 'Images that show the product in use, light and natural.',
   'Publicação em parceria no meu Instagram, conectando a marca à minha comunidade.': 'A collab post on my Instagram, connecting the brand with my community.',
-  'Rotina e storytelling': 'Routine and storytelling',
+  'Rotina, unboxing e storytelling': 'Routine, unboxing and storytelling',
   'Uso orgânico permanente': 'Permanent organic usage',
   'Gancho logo no começo': 'A hook right at the start',
   'Roteiro aprovado por você': 'Script approved by you',
