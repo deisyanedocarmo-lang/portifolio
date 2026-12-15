@@ -147,7 +147,12 @@ export const esquema = z
     }),
 
     formatos: secao('Formatos de conteúdo', {
-      lista: z.array(z.strictObject({ nome: texto('faltou o nome do {item}'), detalhe: opcional })).default([]),
+      lista: z.array(z.strictObject({
+        nome: texto('faltou o nome do {item}'),
+        detalhe: opcional,
+        icone: z.enum(['video', 'anuncio', 'foto', 'collab']).default('video'),
+        itens: z.array(z.string().trim().min(1)).default([]),
+      })).default([]),
     }),
 
     campanha: z

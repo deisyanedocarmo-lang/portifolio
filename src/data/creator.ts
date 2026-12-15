@@ -301,7 +301,7 @@ export default defineCreator({
       'Edição com legenda ou sem, se a marca preferir',
       'Uma rodada de ajuste incluída',
     ],
-    direitosDeUso: 'Todos os pacotes incluem uso em anúncios por 3 meses e uso orgânico permanente.',
+    direitosDeUso: 'Todos os pacotes incluem uso em anúncios por 2 meses e uso orgânico permanente.',
     observacao: '',
   },
 
@@ -317,7 +317,7 @@ export default defineCreator({
       { pergunta: 'Como funciona o pagamento?', resposta: 'O pagamento é feito em 50% via Pix para reservar a data e os 50% restantes na entrega. Também aceito cartão.' },
       { pergunta: 'Você emite nota fiscal?', resposta: 'Sim, emito nota fiscal.' },
       { pergunta: 'Em quanto tempo recebo os vídeos?', resposta: 'Os vídeos são entregues em até 7 dias úteis.' },
-      { pergunta: 'Posso usar os vídeos em anúncios?', resposta: 'Sim. Todos os pacotes incluem uso em anúncios por 3 meses e uso orgânico permanente.' },
+      { pergunta: 'Posso usar os vídeos em anúncios?', resposta: 'Sim. Todos os pacotes incluem uso em anúncios por 2 meses e uso orgânico permanente.' },
       { pergunta: 'Você posta os vídeos no seu perfil?', resposta: 'No UGC eu crio e entrego os vídeos pra sua marca usar onde quiser: no perfil, no site, na loja ou nos anúncios. Se você quiser que o conteúdo apareça também no meu Instagram, dá pra fazer uma Collab, que é a publicação em parceria que aparece nos dois perfis.' },
       { pergunta: 'Quem cria o roteiro?', resposta: 'Fica a seu critério. Se preferir, eu crio o roteiro a partir do seu briefing e te envio pra aprovar antes de gravar. Se a marca já tiver um roteiro pronto, é só me mandar que eu gravo seguindo ele.' },
       { pergunta: 'Preciso enviar o produto?', resposta: 'Sim, exceto se for um produto digital, como aplicativo, curso ou serviço online.' },
@@ -330,8 +330,9 @@ export default defineCreator({
   // ── VALORES ────────────────────────────────────────────────────────────────
   // Pacotes com preço: a marca decide mais rápido quando já sabe quanto custa.
   // Cada pacote tem um botão que abre o WhatsApp já falando daquele pacote.
+  // Escondido do site a pedido dela (15/12/2026): os pacotes com valores vão num link separado pras marcas.
   valores: {
-    mostrar: true,
+    mostrar: false,
     titulo: 'Investimento',
     // Opcional: uma frase antes dos pacotes.
     texto: 'Pacotes pensados para diferentes objetivos de conteúdo.',
@@ -360,13 +361,12 @@ export default defineCreator({
   formatos: {
     mostrar: true,
     titulo: 'Conteúdo para cada objetivo',
+    // icone: 'video', 'anuncio', 'foto' ou 'collab'. itens: as linhas com o certinho.
     lista: [
-      { nome: 'Vídeo UGC', detalhe: 'Vídeos com cara de indicação de amiga, mostrando a marca na rotina real.' },
-      { nome: 'Conteúdo para anúncios', detalhe: 'Roteiros e cortes pensados para prender a atenção e gerar ação.' },
-      { nome: 'Fotos de produto', detalhe: 'Imagens lifestyle que mostram o produto em uso, com leveza e naturalidade.' },
-      { nome: 'Stories', detalhe: 'Conteúdos rápidos para apresentar novidades e criar conversa.' },
-      { nome: 'Collab no meu perfil', detalhe: 'Publicação em parceria no meu Instagram ou TikTok, conectando a marca à minha comunidade.' },
-      { nome: 'Carrossel', detalhe: 'Uma sequência visual para explicar benefícios e contar a história do produto.' },
+      { nome: 'Vídeo UGC', icone: 'video', detalhe: 'Vídeos com cara de indicação de amiga, mostrando a marca na rotina real.', itens: ['Rotina e storytelling', 'Problema e solução', 'Uso orgânico permanente'] },
+      { nome: 'Vídeo para anúncios', icone: 'anuncio', detalhe: 'Roteiros e cortes pensados para prender a atenção e gerar ação.', itens: ['Gancho logo no começo', 'Roteiro aprovado por você', 'Uso em anúncios por 2 meses'] },
+      { nome: 'Fotos e carrossel', icone: 'foto', detalhe: 'Imagens que mostram o produto em uso, com leveza e naturalidade.', itens: ['Fotos com o produto', 'Carrossel com os benefícios', 'Para site, loja e redes'] },
+      { nome: 'Collab no meu perfil', icone: 'collab', detalhe: 'Publicação em parceria no meu Instagram, conectando a marca à minha comunidade.', itens: ['Post nos dois perfis', 'Conteúdo criado por mim', 'Aparece pro meu público'] },
     ],
   },
 

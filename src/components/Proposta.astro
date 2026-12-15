@@ -15,7 +15,7 @@ const numeroWhats = c.contato.whatsapp?.numero ?? '';
         </button>
         <h2 class="proposta-titulo" id="proposta-titulo"><span class="traco" aria-hidden="true"></span>Vamos criar juntos?</h2>
         <p class="proposta-texto">Conte um pouco sobre a sua marca e o seu objetivo. Todos os campos são opcionais.</p>
-        <p class="pacote-escolhido" hidden>Pacote: <strong data-pacote-nome></strong></p>
+        <p class="pacote-escolhido" hidden>Conteúdo: <strong data-pacote-nome></strong></p>
         <div class="campos">
           <label class="campo">
             <span>Nome</span>
@@ -44,7 +44,7 @@ const numeroWhats = c.contato.whatsapp?.numero ?? '';
         </a>
         <p class="aviso-whats">A mensagem abre pronta no WhatsApp.</p>
         <span hidden data-texto-oi>Oi! Vi seu portfólio e quero conversar sobre um conteúdo.</span>
-        <span hidden data-texto-pacote>Pacote</span>
+        <span hidden data-texto-pacote>Conteúdo</span>
       </form>
     </dialog>
   )}
@@ -84,7 +84,7 @@ const numeroWhats = c.contato.whatsapp?.numero ?? '';
       if (!link) return;
       e.preventDefault();
       pacote = link.dataset.proposta || '';
-      var cartao = link.closest('.pacote');
+      var cartao = link.closest('.pacote, .cj');
       var titulo = cartao && cartao.querySelector('h3');
       pacoteNome.textContent = titulo ? titulo.textContent.trim() : pacote;
       pacoteLinha.hidden = !pacote;

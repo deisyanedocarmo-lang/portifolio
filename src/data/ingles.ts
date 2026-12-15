@@ -88,6 +88,22 @@ export const traducoes: Record<string, string> = {
   'Ver próxima foto': 'Next photo',
 
   // Formatos
+  'Vídeo para anúncios': 'Video for ads',
+  'Fotos e carrossel': 'Photos and carousel',
+  'Imagens que mostram o produto em uso, com leveza e naturalidade.': 'Images that show the product in use, light and natural.',
+  'Publicação em parceria no meu Instagram, conectando a marca à minha comunidade.': 'A collab post on my Instagram, connecting the brand with my community.',
+  'Rotina e storytelling': 'Routine and storytelling',
+  'Uso orgânico permanente': 'Permanent organic usage',
+  'Gancho logo no começo': 'A hook right at the start',
+  'Roteiro aprovado por você': 'Script approved by you',
+  'Uso em anúncios por 2 meses': '2 months of paid ad usage',
+  'Fotos com o produto': 'Photos with the product',
+  'Carrossel com os benefícios': 'Carousel with the benefits',
+  'Para site, loja e redes': 'For website, store and social',
+  'Post nos dois perfis': 'Post on both profiles',
+  'Conteúdo criado por mim': 'Content created by me',
+  'Aparece pro meu público': 'Seen by my audience',
+  'Quero esse conteúdo': 'I want this content',
   Possibilidades: 'What I create',
   'Conteúdo para cada objetivo': 'Content for every goal',
   'Vídeo UGC': 'UGC video',
@@ -114,15 +130,15 @@ export const traducoes: Record<string, string> = {
   'Edição com legenda ou sem, se a marca preferir': 'Editing with or without captions, as the brand prefers',
   'Uma rodada de ajuste incluída': 'One round of revisions included',
   'Direitos de uso': 'Usage rights',
-  'Todos os pacotes incluem uso em anúncios por 3 meses e uso orgânico permanente.':
-    'All packages include 3 months of paid ad usage and permanent organic usage.',
+  'Todos os pacotes incluem uso em anúncios por 2 meses e uso orgânico permanente.':
+    'All packages include 2 months of paid ad usage and permanent organic usage.',
 
   // Perguntas frequentes
   'Perguntas frequentes': 'Frequently asked questions',
   'Em quanto tempo recebo os vídeos?': 'How soon will I receive the videos?',
   'Posso usar os vídeos em anúncios?': 'Can I use the videos in ads?',
-  'Sim. Todos os pacotes incluem uso em anúncios por 3 meses e uso orgânico permanente.':
-    'Yes. All packages include 3 months of paid ad usage and permanent organic usage.',
+  'Sim. Todos os pacotes incluem uso em anúncios por 2 meses e uso orgânico permanente.':
+    'Yes. All packages include 2 months of paid ad usage and permanent organic usage.',
   'Como funciona o pagamento?': 'How does payment work?',
   'O pagamento é feito em 50% via Pix para reservar a data e os 50% restantes na entrega. Também aceito cartão.':
     '50% is paid via Pix to book the date and the remaining 50% on delivery. Card payments are also accepted.',
@@ -242,8 +258,8 @@ export const traducoes: Record<string, string> = {
   // Caixinha de proposta (botão "Quero esse pacote")
   Fechar: 'Close',
   'Conte um pouco sobre a sua marca e o seu objetivo. Todos os campos são opcionais.': 'Tell me a little about your brand and your goal. All fields are optional.',
-  'Pacote:': 'Package:',
-  Pacote: 'Package',
+  'Conteúdo:': 'Content:',
+  Conteúdo: 'Content',
   Nome: 'Name',
   'Seu nome': 'Your name',
   'voce@marca.com': 'you@brand.com',

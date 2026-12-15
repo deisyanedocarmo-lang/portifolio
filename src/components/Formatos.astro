@@ -1,21 +1,42 @@
 ---
-// "Conteúdo para cada objetivo" em cartõezinhos de papel com fitinha (pedido dela, 07/12/2026):
-// 2 por linha no celular, 3 no computador. Estilo em formatos-estilo.html.
+// "Conteúdo para cada objetivo": um cartão por tipo de conteúdo (pedido dela, 15/12/2026).
+// Substituiu também a seção "Investimento": os pacotes com valores vão num link separado.
+// Textos em "formatos" no src/data/creator.ts. Estilo em formatos-estilo.html.
 import Cabecalho from './Cabecalho.astro';
 import estilo from './formatos-estilo.html?raw';
-import { c } from '../lib/site';
+import { c, linkDeContato, linkPrincipal } from '../lib/site';
 
 const formatos = c.formatos!;
+const icones = {
+  video: '<rect x="2.5" y="6" width="13" height="12" rx="2.5"/><path d="M15.5 10.2l5-3v9.6l-5-3"/>',
+  anuncio: '<path d="M4 10v4a1 1 0 0 0 1 1h3l9 4V5L8 9H5a1 1 0 0 0-1 1zM8 15l1.2 4.5h2.3L10.6 16M20 9.5v5"/>',
+  foto: '<path d="M4 8.5h3l1.6-2.5h6.8L17 8.5h3a1.5 1.5 0 0 1 1.5 1.5v8a1.5 1.5 0 0 1-1.5 1.5H4A1.5 1.5 0 0 1 2.5 18v-8A1.5 1.5 0 0 1 4 8.5z"/><circle cx="12" cy="13.5" r="3.3"/>',
+  collab: '<path d="M12 20C5 15.500 3 12 3 8.800A4.300 4.300 0 0 1 12 7a4.300 4.300 0 0 1 9 1.800C21 12 19 15.500 12 20z"/>',
+};
+const linkDoConteudo = (nome: string) =>
+  c.contato.whatsapp ? linkDeContato('whatsapp', `Oi! Vi seu portfólio e quero conversar sobre "${nome}".`) : linkPrincipal;
 ---
 
 <section class="secao recuo" id="formatos" aria-labelledby="formatos-titulo">
   <Cabecalho rotulo="Possibilidades" titulo={formatos.titulo} id="formatos-titulo" previewTextKey="formatos-titulo-v2" />
-  <ul class="fm-grade">
-    {formatos.lista.map(({ nome, detalhe }, index) => (
-      <li class="fm-item">
-        <span class="fm-num" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
-        <h3>{nome}</h3>
-        {detalhe && <p>{detalhe}</p>}
+  <ul class="cj-grade">
+    {formatos.lista.map(({ nome, detalhe, icone, itens }) => (
+      <li class="cj">
+        <div class="cj-topo">
+          <h3>{nome}</h3>
+          <svg viewBox="0 0 24 24" aria-hidden="true" set:html={icones[icone]} />
+        </div>
+        <div class="cj-corpo">
+          {detalhe && <p>{detalhe}</p>}
+          {itens.length > 0 && (
+            <ul>
+              {itens.map((item) => (
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg><span>{item}</span></li>
+              ))}
+            </ul>
+          )}
+          <a class="cj-botao" href={linkDoConteudo(nome)} target="_blank" rel="noopener" data-proposta={nome}><span>Quero esse conteúdo</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+        </div>
       </li>
     ))}
   </ul>
