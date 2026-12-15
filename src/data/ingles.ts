@@ -141,7 +141,7 @@ export const traducoes: Record<string, string> = {
   'estão no Brasil': 'are in Brazil',
   Brasil: 'Brazil',
   'Também tem gente me acompanhando na Espanha, nos Estados Unidos, em Angola e em Moçambique.': 'I also have followers in Spain, the United States, Angola and Mozambique.',
-  'Dados do Instagram · 06/12/2026': 'Instagram data · 12/06/2026',
+  'Dados do Instagram': 'Instagram data',
   'Ainda ficou com dúvida? Me chama no WhatsApp': 'Still have a question? Message me on WhatsApp',
   'O que é conteúdo UGC?': 'What is UGC content?',
   'É o conteúdo feito por uma pessoa real usando o seu produto no dia a dia. Ele tem cara de indicação de amiga e não de propaganda, por isso passa mais confiança e costuma converter bem nos anúncios e no orgânico.':
