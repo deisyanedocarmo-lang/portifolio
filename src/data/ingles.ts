@@ -94,7 +94,7 @@ export const traducoes: Record<string, string> = {
   'Publicação em parceria no meu Instagram, conectando a marca à minha comunidade.': 'A collab post on my Instagram, connecting the brand with my community.',
   'Rotina, unboxing e storytelling': 'Routine, unboxing and storytelling',
   'Uso orgânico permanente': 'Permanent organic usage',
-  'Gancho logo no começo': 'A hook right at the start',
+  'Edição com ou sem legenda': 'Editing with or without captions',
   'Roteiro aprovado por você': 'Script approved by you',
   'Uso em anúncios por 2 meses': '2 months of paid ad usage',
   'Fotos com o produto': 'Photos with the product',
