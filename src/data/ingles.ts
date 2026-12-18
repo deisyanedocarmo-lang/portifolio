@@ -60,6 +60,7 @@ export const traducoes: Record<string, string> = {
   Beleza: 'Beauty',
   Casa: 'Home',
   'Detalhes do produto': 'Product details',
+  'Unboxing e lifestyle': 'Unboxing and lifestyle',
   Demonstração: 'Demo',
   'Problema e solução': 'Problem and solution',
   'Conteúdo autoral': 'Original content',

@@ -110,6 +110,15 @@ export default defineCreator({
         duracao: '0:40',
       },
       {
+        arquivo: 'sandalia-espiral-strass-domidona.mp4',
+        capa: 'sandalia-espiral-strass-domidona-capa.jpg',
+        marca: 'Domidona',
+        formato: 'Unboxing e lifestyle',
+        categoria: 'Moda e lifestyle',
+        nicho: 'Calçados',
+        duracao: '0:30',
+      },
+      {
         arquivo: 'sandalia-dourada-domidona.mp4',
         capa: 'sandalia-dourada-domidona-capa.jpg',
         marca: 'Domidona',
