@@ -89,6 +89,9 @@ export default defineCreator({
     texto: 'Vídeos curtos para anúncio e redes sociais, separados por nicho.',
     // Abas: "categoria" é a aba principal (Beleza e bem-estar, Casa, Moda e lifestyle, Tech) e
     // "nicho" é o subnicho que aparece embaixo (pedido dela, 09/12/2026). Use sempre os mesmos nomes.
+    // Regra (19/12/2026): todo vídeo tem categoria (nenhuma aba sozinha só com um subnicho, ex.: Haircare
+    // fica dentro de Beleza e bem-estar), todo cartão mostra a marca e o nome da marca é igual ao da logo
+    // em todo lugar do site (ex.: Amocianitas).
     // Os vídeos ficam na capa até a pessoa tocar para assistir.
     previaAutomatica: false,
     lista: [
@@ -106,6 +109,7 @@ export default defineCreator({
         capa: 'inoar-cacau-forte-capa.jpg',
         marca: 'Inoar Cacau Forte',
         formato: 'Rotina de haircare',
+        categoria: 'Beleza e bem-estar',
         nicho: 'Haircare',
         duracao: '0:40',
       },
@@ -193,7 +197,7 @@ export default defineCreator({
       {
         arquivo: 'rotina-autocuidado.mp4',
         capa: 'rotina-autocuidado-capa.jpg',
-        marca: 'Cuidados capilares',
+        marca: 'DaBelle',
         formato: 'Rotina de haircare',
         categoria: 'Beleza e bem-estar',
         nicho: 'Haircare',
@@ -270,10 +274,10 @@ export default defineCreator({
     titulo: 'Marcas trabalhadas',
     lista: [
       { nome: 'Lumy Creator', logo: 'logo-lumy-creator.png' },
-      { nome: 'amoianitas', logo: 'logo-amoianitas.png' },
+      { nome: 'Amocianitas', logo: 'logo-amocianitas.png' },
       { nome: 'Domidona', logo: 'logo-domidona.png' },
       { nome: 'Triton', logo: 'logo-triton.jpg' },
-      { nome: 'Época', logo: 'logo-epoca.png' },
+      { nome: 'Época Cosméticos', logo: 'logo-epoca.png' },
     ],
   },
 
