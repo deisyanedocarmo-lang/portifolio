@@ -131,7 +131,7 @@ export default defineCreator({
         nicho: 'Calçados',
         duracao: '0:32',
         // Repostado pela Domidona: 1,1 mil visualizações e 144 compartilhamentos (prints dela, 19/12/2026).
-        resultado: 'Repostado pela marca · 144 compartilhamentos',
+        resultado: 'Repostado pela marca · 144\u00a0compartilhamentos',
       },
       {
         arquivo: 'unboxing-lark-a1-hollyland.mp4',

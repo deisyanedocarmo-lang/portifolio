@@ -69,7 +69,7 @@ export const traducoes: Record<string, string> = {
   'Cuidados capilares': 'Hair care',
   Sandália: 'Sandals',
   'Repostado pela marca': 'Reposted by the brand',
-  'Repostado pela marca · 144 compartilhamentos': 'Reposted by the brand · 144 shares',
+  'Repostado pela marca · 144\u00a0compartilhamentos': 'Reposted by the brand · 144\u00a0shares',
 
   // Fotografias
   Fotografias: 'Photography',
