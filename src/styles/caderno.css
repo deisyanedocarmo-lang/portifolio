@@ -294,6 +294,7 @@ html.tema-caderno .video figcaption strong {
   text-transform: uppercase;
 }
 html.tema-caderno .video figcaption span { font-family: var(--fonte-bodoni), serif; font-style: italic; font-size: 0.92rem; }
+html.tema-caderno .video figcaption span.resultado { font-family: var(--f-fina); font-style: normal; font-size: 0.66rem; letter-spacing: 0.08em; color: var(--cafe); }
 
 /* ── Feedbacks: mural café com os prints presos ── */
 /* Mural: todos os prints juntos, tortinhos, presos com clipe ou fita. */

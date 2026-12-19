@@ -130,6 +130,8 @@ export default defineCreator({
         categoria: 'Moda e lifestyle',
         nicho: 'Calçados',
         duracao: '0:32',
+        // Repostado pela Domidona: 1,1 mil visualizações e 144 compartilhamentos (prints dela, 19/12/2026).
+        resultado: 'Repostado pela marca · 144 compartilhamentos',
       },
       {
         arquivo: 'unboxing-lark-a1-hollyland.mp4',
@@ -179,11 +181,13 @@ export default defineCreator({
       {
         arquivo: 'look-lifestyle-moda.mp4',
         capa: 'look-lifestyle-moda-capa-v3.jpg',
-        marca: 'Sandália',
+        marca: 'Domidona',
         formato: 'Lifestyle',
         categoria: 'Moda e lifestyle',
         nicho: 'Calçados',
         duracao: '0:33',
+        // Sandália preta com laço, repostada pela Domidona (prints dela, 19/12/2026).
+        resultado: 'Repostado pela marca',
       },
       {
         arquivo: 'cafe-cafeteira.mp4',

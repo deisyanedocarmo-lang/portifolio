@@ -68,6 +68,8 @@ export const traducoes: Record<string, string> = {
   'Cafeteira Electrolux': 'Electrolux coffee maker',
   'Cuidados capilares': 'Hair care',
   Sandália: 'Sandals',
+  'Repostado pela marca': 'Reposted by the brand',
+  'Repostado pela marca · 144 compartilhamentos': 'Reposted by the brand · 144 shares',
 
   // Fotografias
   Fotografias: 'Photography',

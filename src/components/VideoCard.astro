@@ -48,6 +48,7 @@ const previa = !!c.videos?.previaAutomatica;
   <figcaption>
     <strong>{video.marca}</strong>
     <span>{video.formato}</span>
+    {video.resultado && <span class="resultado">{video.resultado}</span>}
   </figcaption>
 </figure>
 
@@ -241,6 +242,16 @@ const previa = !!c.videos?.previaAutomatica;
   figcaption span {
     font-size: 0.78rem;
     color: var(--suave);
+  }
+  /* Prova de resultado (ex.: "Repostado pela marca"), discreta, com linha reta em cima (19/12/2026). */
+  figcaption span.resultado {
+    margin-top: 0.3rem;
+    padding-top: 0.35rem;
+    border-top: 1px solid var(--linha);
+    font-size: 0.68rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--marrom-profundo, currentColor);
   }
   /* Tocando com som: some tudo o que está por cima, para os controles do vídeo ficarem livres. */
   .tocando .tocar,

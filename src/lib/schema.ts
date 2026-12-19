@@ -97,6 +97,8 @@ const video = z
     categoria: opcional,
     nicho: opcional,
     campanha: opcional,
+    // Opcional: prova de resultado embaixo do formato (ex.: 'Repostado pela marca').
+    resultado: opcional,
   })
   .transform((v) => ({ ...v, capa: v.capa || v.arquivo.replace(/\.mp4$/i, '.jpg') }));
 
