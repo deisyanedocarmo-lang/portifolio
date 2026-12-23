@@ -134,6 +134,15 @@ export default defineCreator({
         resultado: 'Repostado pela marca · 144\u00a0compartilhamentos',
       },
       {
+        arquivo: 'ritmini-app-controle-parental.mp4',
+        capa: 'ritmini-app-controle-parental-capa.jpg',
+        marca: 'Ritmini',
+        formato: 'Problema e solução',
+        categoria: 'Tech',
+        nicho: 'Aplicativos',
+        duracao: '0:30',
+      },
+      {
         arquivo: 'unboxing-lark-a1-hollyland.mp4',
         capa: 'unboxing-lark-a1-hollyland-capa.jpg',
         marca: 'Hollyland Lark A1',
