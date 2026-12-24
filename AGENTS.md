@@ -85,6 +85,10 @@ Resuma em uma ou duas frases ("Está tudo pronto" ou "Instalei o ffmpeg; feche e
 
 Para tirar um vídeo do site, apague o bloco dele da lista. No modo `'local'`, apague também o `.mp4` e o `.jpg` de `public/videos/` (confirme antes).
 
+### Capas leves (obrigatório em todo vídeo novo ou capa trocada)
+
+Rode `node scripts/capas-leves.mjs` depois de colocar o vídeo no `creator.ts`. Ele gera a capa leve (`-leve.webp`) e o borrão que aparece enquanto ela carrega. Se o build não puder rodar e a página do `gh-pages` for editada à mão, rode `node scripts/capas-leves.mjs <pasta do gh-pages>`: ele troca as capas pesadas pelas leves nas páginas prontas. Sem isso, o cartão do vídeo novo fica branco por alguns segundos no celular.
+
 ### Migrar de `'local'` para `'r2'`
 
 Quando ela ativar o R2:

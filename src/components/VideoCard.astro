@@ -1,12 +1,15 @@
 ---
 // Um vídeo vertical com marca, formato e duração por cima. Usado na grade de vídeos e na campanha.
 import { c, urlDoArquivo, type Video } from '../lib/site';
+import capasLeves from '../data/capas-leves.json';
 
 interface Props {
   video: Video;
 }
 const { video } = Astro.props;
 const descricao = `${video.formato} para ${video.marca}, ${video.duracao}`;
+// Versão leve da capa + borrão, feitos por scripts/capas-leves.mjs.
+const capaLeve = (capasLeves as Record<string, { leve: string; borrao: string }>)[video.capa];
 const previa = !!c.videos?.previaAutomatica;
 ---
 
@@ -14,7 +17,8 @@ const previa = !!c.videos?.previaAutomatica;
   <div class="moldura">
     <video
       preload="none"
-      data-poster={urlDoArquivo(video.capa)}
+      data-poster={urlDoArquivo(capaLeve?.leve ?? video.capa)}
+      style={capaLeve ? `background:url(${capaLeve.borrao}) center/cover` : undefined}
       data-src={urlDoArquivo(video.arquivo)}
       data-metrica-id={video.arquivo.replace(/\.[^.]+$/, '')}
       data-metrica-titulo={`${video.marca} — ${video.formato}`}

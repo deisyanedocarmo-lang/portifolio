@@ -6,10 +6,11 @@
   "scripts": {
     "predev": "node scripts/preparar-conversor.mjs",
     "dev": "astro dev",
-    "prebuild": "node scripts/preparar-conversor.mjs",
+    "prebuild": "node scripts/preparar-conversor.mjs && node scripts/capas-leves.mjs",
     "build": "astro build",
     "preview": "astro preview",
-    "comprimir": "node scripts/comprimir.mjs"
+    "comprimir": "node scripts/comprimir.mjs",
+    "capas": "node scripts/capas-leves.mjs"
   },
   "dependencies": {
     "@ffmpeg/core": "0.12.10",
