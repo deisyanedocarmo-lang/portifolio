@@ -114,6 +114,15 @@ export default defineCreator({
         duracao: '0:40',
       },
       {
+        arquivo: 'robe-cetim-ancollie.mp4',
+        capa: 'robe-cetim-ancollie-capa.jpg',
+        marca: 'Ancollie',
+        formato: 'Lifestyle',
+        categoria: 'Moda e lifestyle',
+        nicho: 'Roupas',
+        duracao: '0:31',
+      },
+      {
         arquivo: 'sandalia-espiral-strass-domidona.mp4',
         capa: 'sandalia-espiral-strass-domidona-capa.jpg',
         marca: 'Domidona',
