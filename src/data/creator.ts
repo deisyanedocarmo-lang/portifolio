@@ -300,6 +300,8 @@ export default defineCreator({
       { nome: 'Domidona', logo: 'logo-domidona.png' },
       { nome: 'Triton', logo: 'logo-triton.jpg' },
       { nome: 'Época Cosméticos', logo: 'logo-epoca.png' },
+      { nome: 'Ancollie', logo: 'logo-ancollie.png' },
+      { nome: 'Ritmini', logo: 'logo-ritmini.png' },
     ],
   },
 
