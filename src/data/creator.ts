@@ -242,7 +242,7 @@ export default defineCreator({
       { arquivo: 'retrato-beleza-carrossel.webp', descricao: 'Retrato de beleza de Deisyane.' },
       { arquivo: 'moda-lifestyle-carrossel.webp', descricao: 'Deisyane em um look escuro de lifestyle.' },
       { arquivo: 'look-acessorios-carrossel.webp', descricao: 'Deisyane em um look com acessórios.' },
-      { arquivo: 'oculos-estilo-carrossel.webp', descricao: 'Retrato de Deisyane usando óculos.' },
+      { arquivo: 'sandalia-strass-domidona.jpg', descricao: 'Deisyane sentada à mesa à noite, de pernas cruzadas, com sandália preta de strass Domidona.' },
       { arquivo: 'detalhe-moda-carrossel.webp', descricao: 'Detalhe de sandálias em um look de moda.' },
     ],
   },

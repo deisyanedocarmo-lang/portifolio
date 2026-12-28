@@ -77,6 +77,7 @@ export const traducoes: Record<string, string> = {
   'Galeria de fotografias em faixas contínuas. Deslize para os lados para ver as imagens.':
     'Photo gallery in continuous strips. Swipe sideways to see the images.',
   'Pernas cruzadas com sandália dourada de salto bloco e vestido off-white.': 'Crossed legs wearing gold block-heel sandals and an off-white dress.',
+  'Deisyane sentada à mesa à noite, de pernas cruzadas, com sandália preta de strass Domidona.': 'Deisyane sitting at a table at night, legs crossed, wearing black rhinestone Domidona sandals.',
   'Deisyane de robe branco de cetim com renda Ancollie, sentada na cama segurando o celular.': 'Deisyane in a white satin Ancollie robe with lace, sitting on the bed holding her phone.',
   'Deisyane apresenta uma garrafa Triton personalizada em ambiente externo.': 'Deisyane shows a personalized Triton bottle outdoors.',
   'Deisyane apresenta um tratamento capilar.': 'Deisyane presents a hair treatment.',
