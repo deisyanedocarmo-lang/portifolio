@@ -1,4 +1,8 @@
 {
+  "robe-cetim-ancollie-capa.jpg": {
+    "leve": "robe-cetim-ancollie-capa-leve.webp",
+    "borrao": "data:image/webp;base64,UklGRmoBAABXRUJQVlA4IF4BAABQDwCdASo2AGAAPv1sr1ArJiSmt/VcAWAfiWMAv7NS6NnChfby8LD8HPOVP1Qd7oWGKRajbaoGzrFvcwJ0VV9izqqc18KNzYno4ZcKNcpYXpDbTVBdPvtS/RCBdR8+0Yu57x0r44obDR/eX6Lq/VE69ID/kzr9OdRlSWTns2nuJuItqAD6Zw1RTcdJ4Qkbetsn66YT5Wispe7C3XRuzpa/fL/NW2UtDc2Rwg01f0SXP2iJhISl0LN0hNhiAqmPl7NhhezlbWJ40Ej1l1Y1eb8J2nooep+0xJdYMQKjZ4NCj5OFeFteyM1sr4LJQoXZYZgTn+3GCppGaXSeoP+T4MLgo6mKTewxrOlI3XpgL8CFhCzNrhzKcZeT6iK0ed7M/S1jrm7SSKLMwxGwwnSaHepn0wHXkQNq57E1M3TRbNwoMTLUnnUB2Ec6e4CZmM5KNG1IKCNooUG0sD6O9RAAAA=="
+  },
   "raid-essencial-multi-insetos-capa.jpg": {
     "leve": "raid-essencial-multi-insetos-capa-leve.webp",
     "borrao": "data:image/webp;base64,UklGRmwBAABXRUJQVlA4IGABAAAQDgCdASo2AGAAPu1kqFAppiQqPVdMAUAdiWUAxyhIpheCCVHmOyvepVx6sH3gZ+f0CifC/NE9nZEkZim6UMO0j2eMUFtTB868WSLwzQlxRPLZWq5iNXEh2Ekwpqp3u/u5oSRYIIDMQfJAQay5aMqUjSyDui6XhRKgAP7id8bF4qLDEZWFSkVxGbg2hNb4PthWhMKAguyHaboAsn1kV+9TN+W9uK1ODoID3KDpnkV1ZEAsD/XNNr+g+91x0LWWUAN4VgIxlturTO7pdUNEHGmXVH2KAuJzpEuZOGmImiSSxwAKbmskevPF31swGQXbkWK75QCat2sGVR+PzD7ExeShWO8qmYlv71OETKQxErq+gzWKCdm2oeQVNMu0ywQCuQylellS8KjtDBwujxUqBaPAojybvRk4r9iKQnnwggRpeakmo8qCu24YcZT5nwDgEIvyC5Lynfb8bS4Jr9s0AAAA"
@@ -6,10 +10,6 @@
   "inoar-cacau-forte-capa.jpg": {
     "leve": "inoar-cacau-forte-capa-leve.webp",
     "borrao": "data:image/webp;base64,UklGRmYBAABXRUJQVlA4IFoBAABwEACdASo2AGAAPwVwrFArpqQis/qqqXAgiWUAyJtRXPZAczQvTKToDRwYVTGBPWmx67v0yJTnILgmtB7nLJxhMW54D7rnpiw0ZmbB8Z70c4slEIb2X3QbeBHxpa6iMhrDy8cHTviz+omPWL68XO7BrKdDVK9PLKcg1/OFR4PZMNFN7fBmOfd0yF2WUAD+77A3dVDgnE3tQWRGjvUE8ID/f/oPAq8RTtR4PNOCazuiH/4zfzRoJ6vN+fjhTQZm9NN2v/NmEMBqfc/4Z5U9wY8cDwu/rVVLtTBejuPDjCCNz8c9RhBQDNlP6xJxw22O2e2uA6J0+Hyh5uwJL/ffYYjHlH3iHYHh1NUiWR3HjF/1Kvmvc5tzgC7cw8mhea/swoGgQEr+Lvv/1Tv+YAPCZdT4Q06HXaGVOen1BuyurnzZ7JsE6mBA5V7kF2eUC3znYcNejz2uAiLN9aAA"
-  },
-  "robe-cetim-ancollie-capa.jpg": {
-    "leve": "robe-cetim-ancollie-capa-leve.webp",
-    "borrao": "data:image/webp;base64,UklGRmoBAABXRUJQVlA4IF4BAABQDwCdASo2AGAAPv1sr1ArJiSmt/VcAWAfiWMAv7NS6NnChfby8LD8HPOVP1Qd7oWGKRajbaoGzrFvcwJ0VV9izqqc18KNzYno4ZcKNcpYXpDbTVBdPvtS/RCBdR8+0Yu57x0r44obDR/eX6Lq/VE69ID/kzr9OdRlSWTns2nuJuItqAD6Zw1RTcdJ4Qkbetsn66YT5Wispe7C3XRuzpa/fL/NW2UtDc2Rwg01f0SXP2iJhISl0LN0hNhiAqmPl7NhhezlbWJ40Ej1l1Y1eb8J2nooep+0xJdYMQKjZ4NCj5OFeFteyM1sr4LJQoXZYZgTn+3GCppGaXSeoP+T4MLgo6mKTewxrOlI3XpgL8CFhCzNrhzKcZeT6iK0ed7M/S1jrm7SSKLMwxGwwnSaHepn0wHXkQNq57E1M3TRbNwoMTLUnnUB2Ec6e4CZmM5KNG1IKCNooUG0sD6O9RAAAA=="
   },
   "sandalia-espiral-strass-domidona-capa.jpg": {
     "leve": "sandalia-espiral-strass-domidona-capa-leve.webp",

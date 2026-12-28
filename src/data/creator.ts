@@ -96,6 +96,15 @@ export default defineCreator({
     previaAutomatica: false,
     lista: [
       {
+        arquivo: 'robe-cetim-ancollie.mp4',
+        capa: 'robe-cetim-ancollie-capa.jpg',
+        marca: 'Ancollie',
+        formato: 'Lifestyle',
+        categoria: 'Moda e lifestyle',
+        nicho: 'Roupas',
+        duracao: '0:31',
+      },
+      {
         arquivo: 'raid-essencial-multi-insetos.mp4',
         capa: 'raid-essencial-multi-insetos-capa.jpg',
         marca: 'Raid Essencial',
@@ -112,15 +121,6 @@ export default defineCreator({
         categoria: 'Beleza e bem-estar',
         nicho: 'Haircare',
         duracao: '0:40',
-      },
-      {
-        arquivo: 'robe-cetim-ancollie.mp4',
-        capa: 'robe-cetim-ancollie-capa.jpg',
-        marca: 'Ancollie',
-        formato: 'Lifestyle',
-        categoria: 'Moda e lifestyle',
-        nicho: 'Roupas',
-        duracao: '0:31',
       },
       {
         arquivo: 'sandalia-espiral-strass-domidona.mp4',
