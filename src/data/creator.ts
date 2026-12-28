@@ -234,6 +234,7 @@ export default defineCreator({
     texto: 'Imagens pensadas para apresentar produtos com leveza e autenticidade.',
     lista: [
       { arquivo: 'sandalia-dourada-domidona.jpg', descricao: 'Pernas cruzadas com sandália dourada de salto bloco e vestido off-white.' },
+      { arquivo: 'robe-ancollie-cama.jpg', descricao: 'Deisyane de robe branco de cetim com renda Ancollie, sentada na cama segurando o celular.' },
       { arquivo: 'deisyane-triton.jpg', descricao: 'Deisyane apresenta uma garrafa Triton personalizada em ambiente externo.' },
       { arquivo: 'cuidados-cabelos-carrossel.webp', descricao: 'Deisyane apresenta um tratamento capilar.' },
       { arquivo: 'protetor-solar-carrossel.webp', descricao: 'Deisyane mostra um protetor solar facial.' },
