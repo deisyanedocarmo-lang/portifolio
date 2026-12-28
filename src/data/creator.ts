@@ -235,6 +235,9 @@ export default defineCreator({
     lista: [
       { arquivo: 'sandalia-dourada-domidona.jpg', descricao: 'Pernas cruzadas com sandália dourada de salto bloco e vestido off-white.' },
       { arquivo: 'robe-ancollie-cama.jpg', descricao: 'Deisyane de robe branco de cetim com renda Ancollie, sentada na cama segurando o celular.' },
+      { arquivo: 'raid-essencial-cozinha.jpg', descricao: 'Deisyane na cozinha segurando o spray Raid Essencial Multi Insetos perto do rosto.' },
+      { arquivo: 'lumy-creator-app.jpg', descricao: 'Deisyane sorrindo e mostrando o app Lumy Creator na tela do celular.' },
+      { arquivo: 'inoar-cacau-forte.jpg', descricao: 'Deisyane de roupão segurando o shampoo e o condicionador Inoar Cacau Forte.' },
       { arquivo: 'deisyane-triton.jpg', descricao: 'Deisyane apresenta uma garrafa Triton personalizada em ambiente externo.' },
       { arquivo: 'cuidados-cabelos-carrossel.webp', descricao: 'Deisyane apresenta um tratamento capilar.' },
       { arquivo: 'protetor-solar-carrossel.webp', descricao: 'Deisyane mostra um protetor solar facial.' },
