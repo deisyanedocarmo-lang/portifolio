@@ -63,5 +63,5 @@ html.tema-caderno #videos .video,
 html.tema-caderno #fotografias .foto-item { border-radius: 0 !important; }
 @media (min-width: 760px) {
   html.tema-caderno #videos .grade > li { display: flex; }
-  html.tema-caderno #videos .grade > li > .video { flex: 1; }
+  html.tema-caderno #videos .grade > li > .video { flex: 1; align-content: start; }
 }
