@@ -97,6 +97,7 @@ export default defineCreator({
     lista: [
       // Ordem (29/12/2026, pedido dela): trabalhos pagos primeiro, Amocianitas por último entre os pagos;
       // depois as permutas (Ancollie, Triton) e por fim os vídeos que ela fez pro portfólio.
+      // Ela pediu a sandália de strass (sentada à mesa) em 2º; o vídeo da Hobby entra em 1º quando ela mandar.
       {
         arquivo: 'sandalia-dourada-domidona.mp4',
         capa: 'sandalia-dourada-domidona-capa.jpg',
@@ -107,6 +108,15 @@ export default defineCreator({
         duracao: '0:32',
         // Repostado pela Domidona: 1,1 mil visualizações e 144 compartilhamentos (prints dela, 19/12/2026).
         resultado: 'Repostado pela marca · 144\u00a0compartilhamentos',
+      },
+      {
+        arquivo: 'sandalia-espiral-strass-domidona.mp4',
+        capa: 'sandalia-espiral-strass-domidona-capa.jpg',
+        marca: 'Domidona',
+        formato: 'Unboxing e lifestyle',
+        categoria: 'Moda e lifestyle',
+        nicho: 'Calçados',
+        duracao: '0:30',
       },
       {
         arquivo: 'ritmini-app-controle-parental.mp4',
@@ -125,15 +135,6 @@ export default defineCreator({
         categoria: 'Beleza e bem-estar',
         nicho: 'Cosméticos',
         duracao: '0:26',
-      },
-      {
-        arquivo: 'sandalia-espiral-strass-domidona.mp4',
-        capa: 'sandalia-espiral-strass-domidona-capa.jpg',
-        marca: 'Domidona',
-        formato: 'Unboxing e lifestyle',
-        categoria: 'Moda e lifestyle',
-        nicho: 'Calçados',
-        duracao: '0:30',
       },
       {
         arquivo: 'look-lifestyle-moda.mp4',
