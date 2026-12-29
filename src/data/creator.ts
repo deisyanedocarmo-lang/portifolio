@@ -97,7 +97,25 @@ export default defineCreator({
     lista: [
       // Ordem (29/12/2026, pedido dela): trabalhos pagos primeiro, Amocianitas por último entre os pagos;
       // depois as permutas (Ancollie, Triton) e por fim os vídeos que ela fez pro portfólio.
-      // Ela pediu a sandália de strass (sentada à mesa) em 2º; o vídeo da Hobby entra em 1º quando ela mandar.
+      // 29/12 à tarde ela pediu o robe Ancollie ("o robe") em 1º e a sandália de strass (sentada à mesa) em 2º.
+      {
+        arquivo: 'robe-cetim-ancollie.mp4',
+        capa: 'robe-cetim-ancollie-capa.jpg',
+        marca: 'Ancollie',
+        formato: 'Lifestyle',
+        categoria: 'Moda e lifestyle',
+        nicho: 'Roupas',
+        duracao: '0:31',
+      },
+      {
+        arquivo: 'sandalia-espiral-strass-domidona.mp4',
+        capa: 'sandalia-espiral-strass-domidona-capa.jpg',
+        marca: 'Domidona',
+        formato: 'Unboxing e lifestyle',
+        categoria: 'Moda e lifestyle',
+        nicho: 'Calçados',
+        duracao: '0:30',
+      },
       {
         arquivo: 'sandalia-dourada-domidona.mp4',
         capa: 'sandalia-dourada-domidona-capa.jpg',
@@ -108,15 +126,6 @@ export default defineCreator({
         duracao: '0:32',
         // Repostado pela Domidona: 1,1 mil visualizações e 144 compartilhamentos (prints dela, 19/12/2026).
         resultado: 'Repostado pela marca · 144\u00a0compartilhamentos',
-      },
-      {
-        arquivo: 'sandalia-espiral-strass-domidona.mp4',
-        capa: 'sandalia-espiral-strass-domidona-capa.jpg',
-        marca: 'Domidona',
-        formato: 'Unboxing e lifestyle',
-        categoria: 'Moda e lifestyle',
-        nicho: 'Calçados',
-        duracao: '0:30',
       },
       {
         arquivo: 'ritmini-app-controle-parental.mp4',
@@ -155,15 +164,6 @@ export default defineCreator({
         categoria: 'Moda e lifestyle',
         nicho: 'Roupas',
         duracao: '0:28',
-      },
-      {
-        arquivo: 'robe-cetim-ancollie.mp4',
-        capa: 'robe-cetim-ancollie-capa.jpg',
-        marca: 'Ancollie',
-        formato: 'Lifestyle',
-        categoria: 'Moda e lifestyle',
-        nicho: 'Roupas',
-        duracao: '0:31',
       },
       {
         arquivo: 'garrafa-triton.mp4',
