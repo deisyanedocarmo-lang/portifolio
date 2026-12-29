@@ -73,7 +73,7 @@ export const traducoes: Record<string, string> = {
 
   // Fotografias
   Fotografias: 'Photography',
-  'Imagens pensadas para apresentar produtos com leveza e autenticidade.': 'Images designed to present products with lightness and authenticity.',
+  'Imagens pensadas para apresentar produtos com leveza e naturalidade.': 'Images designed to present products in a light and natural way.',
   'Galeria de fotografias em faixas contínuas. Deslize para os lados para ver as imagens.':
     'Photo gallery in continuous strips. Swipe sideways to see the images.',
   'Pernas cruzadas com sandália dourada de salto bloco e vestido off-white.': 'Crossed legs wearing gold block-heel sandals and an off-white dress.',

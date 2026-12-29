@@ -107,7 +107,8 @@ const secoes = [
     )}
   </main>
   <footer class="recuo rodape">
-    <p>© {new Date().getFullYear()} {c.topo.nome}</p>
+    <p>© <span data-ano>{new Date().getFullYear()}</span> {c.topo.nome}</p>
+    <script is:inline>document.querySelectorAll('[data-ano]').forEach(function(e){e.textContent=new Date().getFullYear();});</script>
     {c.modoExemplo && <p>Portfólio de exemplo, com dados fictícios</p>}
   </footer>
   {!paraPlataformas && (

@@ -122,6 +122,8 @@ const nomesDosTemas: Record<string, string> = { caderno: 'Caderno', revista: 'Re
     <Font cssVariable="--fonte-bodoni" preload={[{ weight: 500, style: 'normal' }]} />
     <Font cssVariable="--fonte-dmSerif" preload={[{ weight: 400, style: 'normal' }]} />
     {visual.nome === 'caderno' && <Font cssVariable="--fonte-assinatura" preload={[{ weight: 400, style: 'normal' }]} />}
+    <!-- Ajustes visuais da análise de 29/12/2026: tirar esta linha volta o visual anterior. -->
+    <link rel="stylesheet" href={caminho('ajustes-visual.css')} />
   </head>
   <body>
     <a class="pular" href="#conteudo">Pular para o conteúdo</a>

@@ -1,0 +1,59 @@
+/* Ajustes visuais da análise de 29/12/2026 (pedido dela: "altera pra mim ver como vai ficar").
+   Tudo o que mudou no visual está só neste arquivo. Pra voltar ao visual anterior, basta tirar
+   a linha <link ... ajustes-visual.css> do <head> (Base.astro no código, e as 3 páginas no gh-pages). */
+
+/* 1. Canto reto em botões, caixinhas e molduras (regra dela de 15/12/2026). Ficam redondos só os
+   ícones (play, bolinhas, foto do botão do WhatsApp) e o botão fixo do WhatsApp, que ela escolheu assim. */
+html.tema-caderno .idioma, html.tema-caderno .idioma a,
+html.tema-caderno .menu-mobile summary, html.tema-caderno .links-mobile, html.tema-caderno .links-mobile a,
+html.tema-caderno nav a.nav-contato,
+html.tema-caderno #videos .va-sub, html.tema-caderno #videos .filtro,
+html.tema-caderno #videos .moldura, html.tema-caderno #videos video, html.tema-caderno #videos .moldura img,
+html.tema-caderno #resultados .rc-seta, html.tema-caderno #resultados .dt-seta, html.tema-caderno #resultados .seta,
+html.tema-caderno .print-lightbox, html.tema-caderno .lightbox-fechar, html.tema-caderno .lightbox-seta,
+html.tema-caderno #fotografias .foto-item figure, html.tema-caderno #fotografias .foto-item img,
+html.tema-caderno .foto-lightbox, html.tema-caderno .foto-fechar, html.tema-caderno .foto-seta,
+html.tema-caderno #contato .ct-campo input, html.tema-caderno #contato .ct-campo textarea,
+html.tema-caderno .campo input, html.tema-caderno .campo textarea, html.tema-caderno .enviar,
+html.tema-caderno .proposta, html.tema-caderno .proposta-caixa, html.tema-caderno .pacote-escolhido,
+html.tema-caderno .etiqueta, html.tema-caderno #sobre .foto, html.tema-caderno #sobre .foto img {
+  border-radius: 0 !important;
+}
+
+/* 2. Vídeos retos e sem fitinha: o caderno (fita, card tortinho) fica só nos depoimentos e nas fotos. */
+html.tema-caderno #videos .grade > li .video,
+html.tema-caderno #videos .grade > li:nth-child(odd) .video,
+html.tema-caderno #videos .grade > li:nth-child(even) .video { transform: none !important; }
+html.tema-caderno #videos .grade > li .video:hover { transform: translateY(-3px) !important; }
+html.tema-caderno #videos .grade > li .video::before { display: none !important; }
+
+/* 3. "Prazer, eu sou a Deisyane." na serifa itálica do site, no lugar da letra cursiva (lia mal no celular). */
+html.tema-caderno #sobre .prazer {
+  font-family: var(--fonte-bodoni), serif !important;
+  font-style: italic !important;
+  font-weight: 400;
+  font-size: clamp(1.45rem, 4.6vw, 1.75rem) !important;
+  line-height: 1.2;
+}
+
+/* 4. Texto cinza mais escuro e quente, pra ler bem em cima do creme sem mudar a paleta. */
+html.tema-caderno { --suave: #6B5E57; }
+html.tema-caderno #sobre .bio,
+html.tema-caderno #formatos .item p,
+html.tema-caderno #como-trabalho dd { font-weight: 400 !important; }
+
+/* 5. Abas de "Meus conteúdos" no celular: quebram em duas linhas, nenhuma fica cortada no canto. */
+@media (max-width: 759px) {
+  html.tema-caderno #videos .va-abas {
+    flex-wrap: wrap; column-gap: 1.15rem; row-gap: .2rem;
+    overflow: visible; margin-inline: 0 !important; padding-inline: 0 !important;
+  }
+}
+
+/* 6. Espaço no fim da página pro botão do WhatsApp não cobrir o rodapé nem o fim do formulário. */
+@media (max-width: 759px) {
+  html.tema-caderno .rodape { padding-bottom: 6rem !important; }
+}
+
+/* 7. Logos com o mesmo peso na faixa (o da Lumy aparecia pequeno). */
+html.tema-caderno #conteudo .logo-marca[title="Lumy Creator"] img { width: 100%; height: 100%; }
