@@ -58,10 +58,7 @@ html.tema-caderno #como-trabalho dd { font-weight: 400 !important; }
 /* 7. Logos com o mesmo peso na faixa (o da Lumy aparecia pequeno). */
 html.tema-caderno #conteudo .logo-marca[title="Lumy Creator"] img { width: 100%; height: 100%; }
 
-/* Cartão de cada vídeo também reto, e os cartões da mesma linha com a mesma altura no computador. */
+/* Cartão de cada vídeo também reto. */
 html.tema-caderno #videos .video,
 html.tema-caderno #fotografias .foto-item { border-radius: 0 !important; }
-@media (min-width: 760px) {
-  html.tema-caderno #videos .grade > li { display: flex; }
-  html.tema-caderno #videos .grade > li > .video { flex: 1; align-content: start; }
-}
+
