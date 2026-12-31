@@ -128,6 +128,16 @@ export default defineCreator({
         // Repostado pela Domidona: 1,1 mil visualizações e 144 compartilhamentos (prints dela, 19/12/2026).
         resultado: 'Repostado pela marca · 144\u00a0compartilhamentos',
       },
+      // Terramaris (31/12/2026): entra logo depois da sandália dourada, a pedido dela. Vídeo enviado por ela, sem recomprimir.
+      {
+        arquivo: 'terramaris.mp4',
+        capa: 'terramaris-capa.jpg',
+        marca: 'Terramaris',
+        formato: 'Storytelling',
+        categoria: 'Casa',
+        nicho: 'Imóveis',
+        duracao: '0:30',
+      },
       {
         arquivo: 'ritmini-app-controle-parental.mp4',
         capa: 'ritmini-app-controle-parental-capa.jpg',
