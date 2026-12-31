@@ -309,6 +309,8 @@ export default defineCreator({
       { nome: 'Época Cosméticos', logo: 'logo-epoca.png' },
       { nome: 'Ancollie', logo: 'logo-ancollie.png' },
       { nome: 'Ritmini', logo: 'logo-ritmini.png' },
+      // Terramaris (31/12/2026): só o desenho e o nome, sem "Fazenda Pastinho", a pedido dela.
+      { nome: 'Terramaris', logo: 'logo-terramaris.png' },
     ],
   },
 
