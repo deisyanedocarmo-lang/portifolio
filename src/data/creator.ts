@@ -98,7 +98,7 @@ export default defineCreator({
       // Ordem (29/12/2026, pedido dela): trabalhos pagos primeiro, Amocianitas por último entre os pagos;
       // depois as permutas (Ancollie, Triton) e por fim os vídeos que ela fez pro portfólio.
       // 29/12 à tarde: robe Ancollie em 1º e sandália de strass (sentada à mesa) em 2º.
-      // 31/12: Triton, Inoar e Raid antes da sandália preta de fivela (Lifestyle) e da camiseta Amocianitas, que foram os primeiros vídeos dela.
+      // 31/12: Triton, Inoar, Raid e o microfone Lark antes da sandália preta de fivela (Lifestyle) e da camiseta Amocianitas, que foram os primeiros vídeos dela.
       {
         arquivo: 'robe-cetim-ancollie.mp4',
         capa: 'robe-cetim-ancollie-capa.jpg',
@@ -174,6 +174,15 @@ export default defineCreator({
         duracao: '0:24',
       },
       {
+        arquivo: 'unboxing-lark-a1-hollyland.mp4',
+        capa: 'unboxing-lark-a1-hollyland-capa.jpg',
+        marca: 'Hollyland Lark A1',
+        formato: 'Unboxing',
+        categoria: 'Tech',
+        nicho: 'Acessórios de gravação',
+        duracao: '0:28',
+      },
+      {
         arquivo: 'look-lifestyle-moda.mp4',
         capa: 'look-lifestyle-moda-capa-v3.jpg',
         marca: 'Domidona',
@@ -191,15 +200,6 @@ export default defineCreator({
         formato: 'Review',
         categoria: 'Moda e lifestyle',
         nicho: 'Roupas',
-        duracao: '0:28',
-      },
-      {
-        arquivo: 'unboxing-lark-a1-hollyland.mp4',
-        capa: 'unboxing-lark-a1-hollyland-capa.jpg',
-        marca: 'Hollyland Lark A1',
-        formato: 'Unboxing',
-        categoria: 'Tech',
-        nicho: 'Acessórios de gravação',
         duracao: '0:28',
       },
       {
