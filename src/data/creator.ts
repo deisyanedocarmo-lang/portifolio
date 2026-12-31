@@ -97,7 +97,8 @@ export default defineCreator({
     lista: [
       // Ordem (29/12/2026, pedido dela): trabalhos pagos primeiro, Amocianitas por último entre os pagos;
       // depois as permutas (Ancollie, Triton) e por fim os vídeos que ela fez pro portfólio.
-      // 29/12 à tarde ela pediu o robe Ancollie ("o robe") em 1º e a sandália de strass (sentada à mesa) em 2º.
+      // 29/12 à tarde: robe Ancollie em 1º e sandália de strass (sentada à mesa) em 2º.
+      // 31/12: Triton, Inoar e Raid antes da sandália preta de fivela (Lifestyle) e da camiseta Amocianitas, que foram os primeiros vídeos dela.
       {
         arquivo: 'robe-cetim-ancollie.mp4',
         capa: 'robe-cetim-ancollie-capa.jpg',
@@ -146,26 +147,6 @@ export default defineCreator({
         duracao: '0:26',
       },
       {
-        arquivo: 'look-lifestyle-moda.mp4',
-        capa: 'look-lifestyle-moda-capa-v3.jpg',
-        marca: 'Domidona',
-        formato: 'Lifestyle',
-        categoria: 'Moda e lifestyle',
-        nicho: 'Calçados',
-        duracao: '0:33',
-        // Sandália preta com laço, repostada pela Domidona (prints dela, 19/12/2026).
-        resultado: 'Repostado pela marca',
-      },
-      {
-        arquivo: 'camiseta-rosa.mp4',
-        capa: 'camiseta-rosa-capa.jpg',
-        marca: 'Amocianitas',
-        formato: 'Review',
-        categoria: 'Moda e lifestyle',
-        nicho: 'Roupas',
-        duracao: '0:28',
-      },
-      {
         arquivo: 'garrafa-triton.mp4',
         capa: 'garrafa-triton-capa.jpg',
         marca: 'Triton',
@@ -191,6 +172,26 @@ export default defineCreator({
         categoria: 'Casa',
         nicho: 'Limpeza',
         duracao: '0:24',
+      },
+      {
+        arquivo: 'look-lifestyle-moda.mp4',
+        capa: 'look-lifestyle-moda-capa-v3.jpg',
+        marca: 'Domidona',
+        formato: 'Lifestyle',
+        categoria: 'Moda e lifestyle',
+        nicho: 'Calçados',
+        duracao: '0:33',
+        // Sandália preta com laço, repostada pela Domidona (prints dela, 19/12/2026).
+        resultado: 'Repostado pela marca',
+      },
+      {
+        arquivo: 'camiseta-rosa.mp4',
+        capa: 'camiseta-rosa-capa.jpg',
+        marca: 'Amocianitas',
+        formato: 'Review',
+        categoria: 'Moda e lifestyle',
+        nicho: 'Roupas',
+        duracao: '0:28',
       },
       {
         arquivo: 'unboxing-lark-a1-hollyland.mp4',
